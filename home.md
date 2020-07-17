@@ -1,1 +1,2 @@
-[Experience Manager](Experience-Manager)
+Component-level documentation for:
+* [Experience Manager](Experience-Manager)
