@@ -8,7 +8,11 @@ The ExperienceAPIService is a wrapper for the TinCan RemoteUnityLRS, encapsulati
 It makes dropping a statement to an xAPI learning record store (aka 'end point') as easy as pie:
 
 ```
-ServiceManager.GetService<ExperienceAPIService>().SendMessage(userName, "http://adlnet.gov/expapi/verbs/launched", "MirageXR");
+ServiceManager.GetService<ExperienceAPIService>().SendMessage(
+	userName, 
+	"http://adlnet.gov/expapi/verbs/launched", 
+	"MirageXR"
+);
 ```
 
 The ExperienceService binds the ExperienceAPIService to the MirageXR applications, setting callbacks to the EventManager for all key system events (activity loaded, start activity, activate augmentation, start action step, finish action step, activity completed, possibly more in the future).
