@@ -1,6 +1,6 @@
-# Allowing Git to Access this Gitlab instance
+# Set up Git to Access this Gitlab Instance
 
-Create an SSH key according to Gitlab's instructions https://docs.gitlab.com/ee/ssh/ and add it to the Gitlab account. After that, you can pull from the repository and push changes using Git.
+Create an SSH key according to [Gitlab's instructions](https://docs.gitlab.com/ee/ssh/) and add it to the Gitlab account. After that, you can pull from the repository and push changes using Git.
 
 # Git client
 
@@ -12,11 +12,11 @@ The general workflow is well described in the following book chapter: <https://c
 
 Here is the summary of the workflow that we are using:
 
-## Issues:
+## Issues
 
 Tasks are created as issues in the Gitlab repository. Every intent to change code in the repository (e.g. to add features) starts by filing an issue for it. Do not start implementing something if there is no issue that tracks the task. To make things transparent, it is a good idea to communicate on a topic by commenting on the issue. If you want to develop an issue, you need to assign yourself to the issue so that others see that you currently work on it and to avoid that two people work on the same problem. There are also the two tags "Todo" and "In Progress" which can be added to the issues to indicate their status. In case you you get stuck on a task and do not want to continue on it, un-assign yourself again and leave a note as a comment that describes where to find your implementation, what its current state is and which insights you have gained while working on the issue. This will help other developers to pick up the work where you left it. However, if possible, try to finish tasks before starting new ones.
 
-## Branches:
+## Branches
 
 After assigning yourself to the issue to develop the feature, you need to create a branch which is based on the develop branch. How you do this is up to you - you can create it using your Git client but there is also a button on each issue that can be used to generate the branch for you. The important part during the creation of the branch is that it should be based on the **develop** branch and not the master branch. Branches which introduce new features should have the prefix "features/" to group them. Implementations which are concerned with maintaining existing code can be given a "maintenance/" prefix. To indicate to which issue a branch belongs, you can start the name of the branch after the prefix with the issue's ID, followed by a short name of the issue. For instance, an issue with the ID 42 which states that a login solution should be implemented can be implemented on a branch "features/42-login-solution".
 
@@ -24,23 +24,26 @@ After assigning yourself to the issue to develop the feature, you need to create
 
 Provide clear commit messages which state exactly what you changed and why you changed it. This will speed up the review process and help developers understand the history of the project.
 
-## Testing Code Before Posting a Merge Request
+## Test Code Before Posting a Merge Request
 
 Code should be tested by the developer before posting a merge request. The absolut minimum are manual tests in the editor where you use the input simulation of the MRTK to navigate in the application. Preferrably, the feature should also be tested on the target device, too, before creating the merge request. For new features or new code, it would be awesome if you could already design them with unit tests in mind and create unit tests for your changes. Unit tests speed up the review process. Try to create unit tests during your implementation of a feature since it is difficult to add them to existing code at a later stage.
 
-## Merge Requests:
+## Create Merge Requests
 
-Once you completed the implementation of an issue, create a merge request that asks to merge into the **develop** branch again. You can also reference the number of the original issue - it will create a link between the issue and the merge request which helps with transparency. When you create the merge request, the CI pipeline will check your work to make sure it compiles. We generally only want to merge content where the CI pipeline works. Another thing that you should take care of are merge conflicts. If the merge request shows that it cannot be merged because of conflicts, resolve them by merging manually from the develop branch into your feature branch. This way, you essentially update your feature branch to the most current state of the project. After that, the merge request still needs to be merged. It should be the job of the developer to resolve the merge conflicts and not the job of the reviewer who looks at the merge request. If the conflict resolution is left to the reviewer that meanst that a person who is not familiar with the code changes has to try and resolve the conflicts which generally takes longer than if the developer does it him/herself.
+Once you completed the implementation of an issue, create a merge request that asks to merge your feature branch into the **develop** branch again. You can also reference the number of the original issue - it will create a link between the issue and the merge request which helps with transparency. When you create the merge request, the CI pipeline will check your work to make sure it compiles. We generally should only accept merge requests where the CI pipeline works.
 
+### Resolve Merge Conflicts
 
-## Reviewing Merge Requests:
+Another thing that you should take care of when creating a merge request are merge conflicts. If the merge request shows that it cannot be merged because of conflicts, resolve them by merging manually **from the develop branch into your feature branch** using your Git client. To do this, first go to the develop branch and pull all changes, then go back to your feature branch and merge the develop branch into your feature branch. This way, you essentially update your feature branch to the most current state of the project. It is the job of the developer who posts a merge request to make sure that the merge conflicts are resolved. Do not leave the conflict resolution to the reviewer because this means that a person who is not familiar with the code changes has to try and resolve the conflicts.
+
+## Review Merge Requests
 
 It is advisable to let a team member review the merge request so that they can check and accept it. There is a tag "In Review" which is added by the reviewer while they are looking at a merge request. If the reviewer is unhappy, they add the tag "Changes required" and leave a comment that explains what needs to be changed. It is the job of the developer of that branch to incorporate these changes. After that, the developer replaces the tag "Changes required" with the tag "Changes done". To speed up the review process, you can also add a comment which describes your changes. If the reviewer is happy with the changes, the reviewer clicks the merge button. It is also good practise to check the option to delete the feature branch so that we do not accumulate old branches. In the past of this project, the Scrum master has usually reviewed all merge requests.
 
 The review process is quite important and the reviewer should make sure that they actually pay attention to the proposed changes. The job of the reviewer is to try out the implemented feature on their PC. This e.g. helps to find local configurations that only worked on the developer's PC. Moreover, the reviewer should look for bugs bugs and assess the quality of the code.
 
 
-## Releasing a new version
+## Release a new Version
 
 The version on the master branch is the live version that is actually delivered to customers. Therefore, the application should be in its best possible state when merging into master. The entire workflow with the feature branches and merge reviews should ensure that no low-quality code or half-finished features end up on the master branch.
 
@@ -54,7 +57,7 @@ Sprints are time frames in which a fixed set of tasks are implemented by the dev
 
 An exception in this repository is the design sprint with the tasks for the designers and the SolAR breakout sprint. I left them as their own milestones and did not move them into sprint 4 since they are not part of the developer's day to day work.
 
-## Adding new Issues During a Sprint
+## Add new Issues During a Sprint
 
 In Scrum, the issues for a sprint are determined at the beginning of the sprint, so you should not dynamically add new issues to a sprint. Otherwise, this is a frustrating experience for the developers who cannot work through the tasks of a sprint with the prospect of being 100% done with the sprint's work at some point. It would be like emptying a bowl of water with a spoon while at the other end someone is constantly pouring in more water. Instead, new issues are added to the overall pool of issues (backlog) and can be added to the next sprint once it starts. An exception are really urgent or important tasks which can also be added to the current sprint.
 
