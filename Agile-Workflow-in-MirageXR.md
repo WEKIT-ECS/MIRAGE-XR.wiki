@@ -51,6 +51,8 @@ To create a new release, create a release branch based on the **develop** branch
 
 To create a formal release on the master branch, add a Git tag to the latest commit on the master branch and name it "v", followed by a version number. We use [semantic versioning](https://semver.org/), e.g. "v1.2.3", so make sure to look at the principles for incrementing the version numbers before creating a new release.
 
+After a new release is created, if the preview builds show an incorrect version, i.e. they show the previous tag version, try merging the master branch into the develop branch.
+
 # Sprints
 
 Sprints are time frames in which a fixed set of tasks are implemented by the development team. At the beginning of a sprint, the scope of tasks are agreed upon in a meeting. Sprints have a fixed start and end date. This also means that the Scrum master moves all unfinished tasks to the next sprint at the end of a sprint and then closes the sprint.
