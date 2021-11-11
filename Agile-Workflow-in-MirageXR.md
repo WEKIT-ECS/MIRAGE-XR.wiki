@@ -51,7 +51,7 @@ To create a new release, create a release branch based on the **develop** branch
 
 To create a formal release on the master branch, add a Git tag to the latest commit on the master branch and name it "v", followed by a version number. We use [semantic versioning](https://semver.org/), e.g. "v1.2.3", so make sure to look at the principles for incrementing the version numbers before creating a new release.
 
-After a new release is created, if the preview builds show an incorrect version, i.e. they show the previous tag version, try merging the master branch into the develop branch.
+After a new release is created, if the preview builds show an incorrect version, i.e. they show the previous tag version, try merging the master branch into the develop branch. Do not change the app version in unity player settings from "$AppData".
 
 # Sprints
 
