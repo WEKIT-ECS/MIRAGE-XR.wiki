@@ -1,6 +1,4 @@
 
-### UML
-
 ```mermaid
 graph TD;
   ActivityManager --> ActivityLoader;
@@ -18,4 +16,5 @@ graph TD;
 ```
 
 ### Events
+
 
