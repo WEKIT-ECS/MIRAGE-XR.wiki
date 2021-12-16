@@ -38,6 +38,29 @@ e.g. for lrs.wekit-ecs.com and learn.wekit-ecs.com:
 sudo certbot --nginx -d lrs.wekit-ecs.com -d learn.wekit-ecs.com
 ``` 
 
+Certbot should do the trick and manage the nginx configs: 
+
+```
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/learn.wekit-ecs.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/learn.wekit-ecs.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+```
+
+Also, we can configure auto-renewal: 
+
+```console
+crontab -e
+```
+
+and add the following line: 
+
+```
+0 12 * * * /usr/bin/certbot renew --quiet
+```
+
+ 
 ## Install and Configure Software
 
 Here 
