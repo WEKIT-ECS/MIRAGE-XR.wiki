@@ -1,4 +1,5 @@
 Component-level documentation for:
+* [Activity Manager](Activity-Manager)
 * [Experience Manager](Experience-Manager)
 
 Workflow documentation:
