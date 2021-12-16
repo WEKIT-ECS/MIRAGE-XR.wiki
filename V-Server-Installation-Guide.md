@@ -32,7 +32,11 @@ The following packages have to be installed in order to run the software.
 Certbot will handle all the certificate management. 
 We just need to specify which (sub)domains we have. 
 
-Todo...
+e.g. for lrs.wekit-ecs.com and learn.wekit-ecs.com: 
+
+```console
+sudo certbot --nginx -d lrs.wekit-ecs.com -d learn.wekit-ecs.com
+``` 
 
 ## Install and Configure Software
 
