@@ -33,12 +33,6 @@ graph TD;
 
 ### Classes
 
-@startuml
-
-class Foo1 {
-}
-
-@enduml
 
 ### Events
 
