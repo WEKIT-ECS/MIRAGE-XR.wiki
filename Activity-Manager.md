@@ -34,6 +34,7 @@ graph TD;
 ### Classes
 
 @startuml
+
 class Foo1 {
   You can use
   several lines
