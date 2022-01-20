@@ -11,8 +11,8 @@ Some of the tasks that this class currently has and which should all be separate
 - ```WorkplaceLoader```: provide different access methods for loading from file (or other) the workplace.json
 - ```WorkplaceParser```: parse the workplace
 - ```ActivityController```:arrow_up_down: 
--- Viewer: initialization; move back / next between action steps; resuming activities (```restoreState```); keeping track of the current action step; Handling the GameObject shifting to switch from one step to another ('Keep Alive')
--- Editing the activity: adding and removing activity steps; adding and removing augmentations for a step - or would we keep this with the ActivityController?
+** Viewer: initialization; move back / next between action steps; resuming activities (```restoreState```); keeping track of the current action step; Handling the GameObject shifting to switch from one step to another ('Keep Alive')
+** Editing the activity: adding and removing activity steps; adding and removing augmentations for a step - or would we keep this with the ActivityController?
 
 ### Diagram
 
@@ -24,11 +24,9 @@ graph TD;
   ActivityLoader --> ActivityParser;
   ActivityParser --> ActivityModel;
   ActivityManager --> ActivityViewerController;
-  ActivityViewerController --> ActivityView;
-  ActivityViewerController --> ActivityModel;
   ActivityManager --> ActivityEditorController;
-  ActivityEditorController --> ActivityView;
-  ActivityEditorController --> ActivityModel;
+  ActivityController --> ActivityView;
+  ActivityController --> ActivityModel;
   ActivityModel --> WorkplaceModel;
 ```
 
