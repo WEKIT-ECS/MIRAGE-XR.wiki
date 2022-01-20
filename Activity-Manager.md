@@ -13,7 +13,7 @@ Some of the tasks that this class currently has and which should all be separate
 - ```ActivityViewerController```: initialization; move back / next between action steps; resuming activities (```restoreState```); keeping track of the current action step; Handling the GameObject shifting to switch from one step to another ('Keep Alive')
 - ```ActivityEditorController```: Editing the activity: adding and removing activity steps; adding and removing augmentations for a step - or would we keep this with the ActivityController?
 
-### Diagramme
+### Diagram
 
 ```mermaid
 graph TD;
@@ -32,6 +32,7 @@ graph TD;
 ```
 
 ### Classes
+![ActivityManagerCD](uploads/cf2887f7315f2f6f3715a28e80061c8b/ActivityManagerCD.png)
 
 
 ### Events
