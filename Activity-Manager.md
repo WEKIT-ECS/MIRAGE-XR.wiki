@@ -10,8 +10,9 @@ Some of the tasks that this class currently has and which should all be separate
 - ```WorkplaceController```: Control workplace manager (this requires refactoring the WorkplaceManager as well - doing the same split between WorkplaceParser, may require WorkplaceSetup and WorkplaceController/ WorkplaceRecorderController)
 - ```WorkplaceLoader```: provide different access methods for loading from file (or other) the workplace.json
 - ```WorkplaceParser```: parse the workplace
-- ```ActivityViewerController```: initialization; move back / next between action steps; resuming activities (```restoreState```); keeping track of the current action step; Handling the GameObject shifting to switch from one step to another ('Keep Alive')
-- ```ActivityEditorController```: Editing the activity: adding and removing activity steps; adding and removing augmentations for a step - or would we keep this with the ActivityController?
+- ```ActivityController```:arrow_up_down: 
+-- Viewer: initialization; move back / next between action steps; resuming activities (```restoreState```); keeping track of the current action step; Handling the GameObject shifting to switch from one step to another ('Keep Alive')
+-- Editing the activity: adding and removing activity steps; adding and removing augmentations for a step - or would we keep this with the ActivityController?
 
 ### Diagram
 
