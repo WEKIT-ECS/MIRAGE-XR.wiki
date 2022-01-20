@@ -31,8 +31,7 @@ graph TD;
 ```
 
 ### Classes
-![ActivityManagerCD](uploads/cf2887f7315f2f6f3715a28e80061c8b/ActivityManagerCD.png)
-
+![ActivityManagerCD](uploads/7ba96ef996f5596d91bb185ccabbd4ef/ActivityManagerCD.png)
 
 ### Events
 
