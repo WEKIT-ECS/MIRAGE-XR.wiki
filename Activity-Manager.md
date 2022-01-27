@@ -28,6 +28,8 @@ graph TD;
   ActivityController --> ActivityView;
   ActivityController --> ActivityModel;
   ActivityModel --> WorkplaceModel;
+  ActivityManager --> WorkplaceLoader;
+  WorkplaceLoader --> WorkplaceModel;
 ```
 
 ### Classes
