@@ -37,4 +37,9 @@ graph TD;
 
 ### Events
 
+Workplace events:
+- loaded: when the json array is loaded to memory
+- deserialized: data model is instantiated (do we need to have this event at all or is this the same as 'loaded')
+- calibrated
+- staged (?)
 
