@@ -1,4 +1,3 @@
-### How to configure the MirageXR Unity project (developers)
 
 ## Mapping Table for Prefab Assets (Addressable)
 
