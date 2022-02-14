@@ -1,0 +1,24 @@
+### How to configure the MirageXR Unity project (developers)
+
+## Mapping Table for Prefab Assets (Addressable)
+
+
+
+## API keys
+
+
+
+## Theme
+
+Logo, Splashscreen, colours: The BrandConfiguration class (Assets/MirageXR/Editor/BrandConfiguration.cs) allows configuring all key UI elements centrally. The values are stored in Assets/MirageXR/Resources/MirageXRConfig.txt and will be filed in upon start of the app.
+
+### Default servers
+
+xAPI: The learning record store URL (LRS URL) is set in
+
+LMS: The URL to Moodle is set in...
+
+### End User License Agreement
+
+Terms of Use: The end user license agreement is stored in Assets/MirageXR/Resources/TermsOfUseDefault.txt and is filed in by the BrandConfiguration class.
+
