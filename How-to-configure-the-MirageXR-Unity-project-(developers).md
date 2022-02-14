@@ -1,3 +1,4 @@
+As developer, you will have to configure a few things before you are able to compile, and there are some additional optional settings that are good to know about.
 
 ## Mapping Table for Prefab Assets (Addressable)
 
