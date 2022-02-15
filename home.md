@@ -5,7 +5,7 @@ Component-level documentation for:
 
 Workflow documentation:
 * [Agile Workflow in MirageXR](Agile-Workflow-in-MirageXR)
-* [Configuring MirageXR](Developer-Configuration-for-MirageXR)
+* [Configuring MirageXR](How-to-configure-the-MirageXR-Unity-project-(developers))
 
 V-Server Setup Documentation: 
 * [Installation Guide](V-Server-Installation-Guide)
