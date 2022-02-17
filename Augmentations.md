@@ -121,13 +121,13 @@ and the IEEE P1589-2020 predicate identifier for the data model:
 
 We also need to declare the new augmentation primitive also to the editor in the [ActionEditor.cs](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Common/Scripts/CombinedEditor/ActionEditor.cs) class. 
 
-First, we create a new SerializeField to which we assign the according editor prefab in the inspector:
+First, we create a new ```SerializeField``` to which we assign the according editor prefab in the inspector:
 
 ```C#
 [SerializeField] private GameObject characterAugmentationPrefab;
 ```
 
-Then add the new augmentation in listOfPois.
+Then add the new augmentation in ```listOfPois```.
 
 ```C#
 #if UNITY_ANDROID || UNITY_IOS
@@ -140,6 +140,45 @@ Then add the new augmentation in listOfPois.
 
 #endif
 ```
+
+Then we add according code segments for instantiating the augmentation, editing the augmentation, and disabling all editors:
+
+```C#
+
+public void OnAnnotationAddItemSelected(ContentType type)
+    {
+    ...
+    case ContentType.LABEL:
+                labelEditor = LoadEditorPanel<LabelEditor>(TextEditorPrefab);
+                labelEditor.SetAnnotationStartingPoint(DefaultAugmentationStartingPoint);
+                labelEditor.Open(detailView.DisplayedAction, null);
+                break;
+    ...
+    }
+```
+
+```C#
+public void EditAnnotation(ToggleObject annotation)
+    {
+    ...
+    case "label":    
+                labelEditor = LoadEditorPanel<LabelEditor>(TextEditorPrefab);
+                labelEditor.Open(detailView.DisplayedAction, annotation);
+                break;
+    ...
+    }
+```
+
+```C#
+public void DisableAllPoiEditors()
+    {
+    ...
+        if (labelEditor)
+            labelEditor.Close();
+    ...
+    }
+```
+
 
 You need to edit these methods too and add the new augmentation into them in the same way the other augmentation is added. You can just copy and paste and change only the needed parts.
 OnAnnotationAddItemSelected, OnAnnotationHover, EditAnnotation, DisableAllPoiEditors
