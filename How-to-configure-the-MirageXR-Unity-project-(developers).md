@@ -2,7 +2,7 @@ As developer, you will have to configure a few things before you are able to com
 
 ## Mapping Table for Prefab Assets (Addressable)
 
-
+Unity will automatically prompt you to configure ("build") the mapping table. 
 
 ## API keys
 
