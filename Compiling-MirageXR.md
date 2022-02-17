@@ -10,7 +10,7 @@ Unity will automatically prompt you to configure ("build") a mapping table for w
 
 * IBM Watson: you need to put a non-tracked ibm-credentials.env file into the root folder to be able to build the natural language processing capabilities for the character models. You will need to add the API secret key credentials for the following IBM Watson services: Tone Analyzer, Assistant, Speech-to-text, Text-to-speech, and the language translator (optional) services. The file is listed below, just replace the %KEY% values.
 
----
+```bash
 TONE_ANALYZER_APIKEY=%KEY%
 TONE_ANALYZER_IAM_APIKEY=%KEY%
 TONE_ANALYZER_URL=https://api.eu-gb.tone-analyzer.watson.cloud.ibm.com/instances/5f989edc-233e-42a0-98c5-9e1cefcf36c5
@@ -31,7 +31,7 @@ LANGUAGE_TRANSLATOR_APIKEY=%KEY%
 LANGUAGE_TRANSLATOR_IAM_APIKEY=%KEY%
 LANGUAGE_TRANSLATOR_URL=https://api.eu-gb.language-translator.watson.cloud.ibm.com/instances/a1d20d77-8dae-49db-9aa3-5604e9d07753
 LANGUAGE_TRANSLATOR_AUTH_TYPE=iam
----
+```
 
 ## Theme
 
