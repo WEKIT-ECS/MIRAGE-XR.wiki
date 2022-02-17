@@ -1,5 +1,7 @@
 As developer, you will have to configure a few things before you are able to compile, and there are some additional optional settings that are good to know about.
 
+# Configure
+
 ## Mapping Table for Prefab Assets (Addressable)
 
 Unity will automatically prompt you to configure ("build") a mapping table for where to load asset prefabs from. 
@@ -51,3 +53,6 @@ LMS: The URL to Moodle is set in...
 
 Terms of Use: The end user license agreement is stored in Assets/MirageXR/Resources/TermsOfUseDefault.txt and is filed in by the BrandConfiguration class.
 
+# Build
+
+Once all is configured, you switch the build target to either iOS, Android, or Universal Windows (target: Hololens) and build.
