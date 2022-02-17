@@ -6,7 +6,11 @@ Unity will automatically prompt you to configure ("build") a mapping table for w
 
 ## API keys
 
-* @Alex: can you update?
+The development team has API keys that we share in the development. If you have been invited to contribute, you should have received these keys or should have been granted access. 
+
+@Alex: can you update?
+
+* [Sketchfab](https://sketchfab.com/developers) API secret: now in the Unity credentials system, or alternatively to be placed into a file.
 
 * IBM Watson: you need to put a non-tracked ibm-credentials.env file into the root folder to be able to build the natural language processing capabilities for the character models. You will need to add the API secret key credentials for the following IBM Watson services: Tone Analyzer, Assistant, Speech-to-text, Text-to-speech, and the language translator (optional) services. The file is listed below, just replace the %KEY% values with the according API secrets for each service provided by the IBM Watson dashboard.
 
