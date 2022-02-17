@@ -16,7 +16,7 @@ Currently, the following augmentations are supported by MirageXR:
 
 ## 1) Register the new augmentation (mobile)
 
-First, you need to add a new content type to the ContentType class: 
+First, you need to add a new content type to the [ContentType](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Common/Scripts/DataModel/ContentType.cs) class: 
 
 ```C#
 public enum ContentType
