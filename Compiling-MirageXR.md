@@ -2,11 +2,36 @@ As developer, you will have to configure a few things before you are able to com
 
 ## Mapping Table for Prefab Assets (Addressable)
 
-Unity will automatically prompt you to configure ("build") the mapping table. 
+Unity will automatically prompt you to configure ("build") a mapping table for where to load asset prefabs from. 
 
 ## API keys
 
+* @Alex: can you update?
 
+* IBM Watson: you need to put a non-tracked ibm-credentials.env file into the root folder to be able to build the natural language processing capabilities for the character models. You will need to add the API secret key credentials for the following IBM Watson services: Tone Analyzer, Assistant, Speech-to-text, Text-to-speech, and the language translator (optional) services. The file is listed below, just replace the %KEY% values.
+
+---
+TONE_ANALYZER_APIKEY=%KEY%
+TONE_ANALYZER_IAM_APIKEY=%KEY%
+TONE_ANALYZER_URL=https://api.eu-gb.tone-analyzer.watson.cloud.ibm.com/instances/5f989edc-233e-42a0-98c5-9e1cefcf36c5
+TONE_ANALYZER_AUTH_TYPE=iam
+ASSISTANT_APIKEY=%KEY%
+ASSISTANT_IAM_APIKEY=%KEY%
+ASSISTANT_URL=https://api.eu-gb.assistant.watson.cloud.ibm.com/instances/7ca75d0a-966f-4350-91b8-06fb0e882de5
+ASSISTANT_AUTH_TYPE=iam
+SPEECH_TO_TEXT_APIKEY=%KEY%
+SPEECH_TO_TEXT_IAM_APIKEY=%KEY%
+SPEECH_TO_TEXT_URL=https://api.eu-gb.speech-to-text.watson.cloud.ibm.com/instances/00f5f658-9d9d-4b76-9505-d07885513919
+SPEECH_TO_TEXT_AUTH_TYPE=iam
+TEXT_TO_SPEECH_APIKEY=%KEY%
+TEXT_TO_SPEECH_IAM_APIKEY=%KEY%
+TEXT_TO_SPEECH_URL=https://api.eu-gb.text-to-speech.watson.cloud.ibm.com/instances/a597ad6c-b7a1-479f-a592-4fde6d504b2a
+TEXT_TO_SPEECH_AUTH_TYPE=iam
+LANGUAGE_TRANSLATOR_APIKEY=%KEY%
+LANGUAGE_TRANSLATOR_IAM_APIKEY=%KEY%
+LANGUAGE_TRANSLATOR_URL=https://api.eu-gb.language-translator.watson.cloud.ibm.com/instances/a1d20d77-8dae-49db-9aa3-5604e9d07753
+LANGUAGE_TRANSLATOR_AUTH_TYPE=iam
+---
 
 ## Theme
 
