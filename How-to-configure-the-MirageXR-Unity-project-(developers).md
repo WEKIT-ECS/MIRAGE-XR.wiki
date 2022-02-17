@@ -14,7 +14,7 @@ Logo, Splashscreen, colours: The BrandConfiguration class (Assets/MirageXR/Edito
 
 ### Default servers
 
-xAPI: The learning record store URL (LRS URL) is set in
+xAPI: The learning record store URL (LRS URL) is set in MirageXRServiceBootstrapper.cs
 
 LMS: The URL to Moodle is set in...
 
