@@ -14,7 +14,7 @@ Currently, the following augmentations are supported by MirageXR:
 
 # Creating a new augmentation type
 
-## 1) Register the new augmentation
+## 1) Register the new augmentation with the data model
 
 First, you need to add a new content type to the [ContentType](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Common/Scripts/DataModel/ContentType.cs) class: 
 
@@ -75,7 +75,7 @@ And add the according type description here:
     private const string DRAWING_HINT = "Draw in 3d space";
 ```
 
-Add the path to the mobile (screenspace UI) icon:
+Add the path to the mobile (screen space UI) icon:
 
 ```C#
     private const string IMAGE_IMAGE_PATH = "Materials/Textures/imageeditor";
@@ -117,7 +117,7 @@ and the IEEE P1589-2020 predicate identifier for the data model:
 
 ```
 
-### 2) Register new augmentation type with the world space editor
+### 2) Register new augmentation type with the editor
 
 We also need to declare the new augmentation primitive also to the editor in the [ActionEditor.cs](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Common/Scripts/CombinedEditor/ActionEditor.cs) class. 
 
@@ -173,21 +173,49 @@ public void EditAnnotation(ToggleObject annotation)
 public void DisableAllPoiEditors()
     {
     ...
-        if (labelEditor)
-            labelEditor.Close();
+    if (labelEditor)
+              labelEditor.Close();
     ...
     }
 ```
 
+### 3) Register the augmentation type with the Player
 
-You need to edit these methods too and add the new augmentation into them in the same way the other augmentation is added. You can just copy and paste and change only the needed parts.
-OnAnnotationAddItemSelected, OnAnnotationHover, EditAnnotation, DisableAllPoiEditors
+The instantiation of the augmentations happens in the object factory [ObjectFactory.cs](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Player/Scripts/Managers/ObjectFactory.cs), where the info from the activity data model is processed, and the according augmentation game objects are instantiated and destroyed.
 
-Next we need to inform the object factory ObjectFactory.cs: This class is responsible for instantiating and destroying the augmentation gameobjects. You need to add the new augmentation in the methods Toggle() and DestroyPrefab.
-If you need to add a component at runtime when the gameobject is instantiated you can use AddExtraComponents method.
-ActivityManager.cs: If your augmentation need to save some extra data as a for example JSON file you can create a method and hook it into the SaveData() method in ActivityManager().
+WARNING: since the IEEE P1589-2020 data model allows several ways of instantiating augmentations (directly, or attached to a 'tangible'), the way your new augmentation is expressed in the data model may vary - and, consequently, its instantiation.
 
-Also, for deleting the extra data (when a user deletes the augmentation), you need to add your delete() method in DeleteAnnotation(). Remember to call delete method in last line of this method.
+You need to register the new augmentation to the ```Toggle``` method. Here is an example (REMEMBER: can vary, depending on use of IEEE P1589-2020):
 
+```C#
+private static void Toggle(ToggleObject obj, bool isActivating)
+    {
+        ...
+        case "label":
+           if (isActivating)
+              ActivatePrefab("LabelPrefab", obj);
+           else
+              DestroyPrefab(obj);
+           break;
+        ...
+    }
+```
 
-}}
+And with ```DestroyPrefab```. Here is an example (REMEMBER: can vary, depending on use of IEEE P1589-2020):
+
+```C#
+private static void DestroyPrefab(ToggleObject obj)
+   {
+   ...
+   case "label":
+      temp = GameObject.Find(path + "label_" + obj.text.Split(' ')[0]);
+   break;
+   ...
+   }
+```
+
+### Register for saving / deleting data events
+
+If your augmentation need to save some extra data as a for example JSON file you can create a method and hook it into the ```SaveData()``` method in the [ActivityManager](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Player/Scripts/Managers/ActivityManager.cs). Soon to be replaced with a new event based system.
+
+Consequently, deleting extra data needs to be implemented for when a user deletes the augmentation. At the moment, you need to add your data deletion in ```DeleteAnnotation()```. Soon to be replaced with callbacks and new event based system.
