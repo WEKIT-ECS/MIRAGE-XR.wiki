@@ -14,7 +14,7 @@ Currently, the following augmentations are supported by MirageXR:
 
 # Creating a new augmentation type
 
-## 1) Register the new augmentation (mobile)
+## 1) Register the new augmentation
 
 First, you need to add a new content type to the [ContentType](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Common/Scripts/DataModel/ContentType.cs) class: 
 
@@ -117,3 +117,38 @@ and the IEEE P1589-2020 predicate identifier for the data model:
 
 ```
 
+### 2) Register new augmentation type with the world space editor
+
+We also need to declare the new augmentation primitive also to the editor in the [ActionEditor.cs](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Common/Scripts/CombinedEditor/ActionEditor.cs) class. 
+
+First, we create a new SerializeField to which we assign the according editor prefab in the inspector:
+
+```C#
+[SerializeField] private GameObject characterAugmentationPrefab;
+```
+
+Then add the new augmentation in listOfPois.
+
+```C#
+#if UNITY_ANDROID || UNITY_IOS
+
+    private readonly string[] listOfPois = { "image", "video", "audio", "ghost", "label", "act", "vfx",  "model", "character", "pick&place", "image marker", "plugins" };
+
+#else
+
+    private readonly string[] listOfPois = { "image", "video", "audio", "ghost", "label", "act", "vfx", "model", "character", "pick&place", "image marker", "plugins", "drawing" };
+
+#endif
+```
+
+You need to edit these methods too and add the new augmentation into them in the same way the other augmentation is added. You can just copy and paste and change only the needed parts.
+OnAnnotationAddItemSelected, OnAnnotationHover, EditAnnotation, DisableAllPoiEditors
+
+Next we need to inform the object factory ObjectFactory.cs: This class is responsible for instantiating and destroying the augmentation gameobjects. You need to add the new augmentation in the methods Toggle() and DestroyPrefab.
+If you need to add a component at runtime when the gameobject is instantiated you can use AddExtraComponents method.
+ActivityManager.cs: If your augmentation need to save some extra data as a for example JSON file you can create a method and hook it into the SaveData() method in ActivityManager().
+
+Also, for deleting the extra data (when a user deletes the augmentation), you need to add your delete() method in DeleteAnnotation(). Remember to call delete method in last line of this method.
+
+
+}}
