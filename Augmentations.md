@@ -1,18 +1,14 @@
-Currently, the following augmentations are supported by MirageXR:
-* Image
-* Video
-* Audio
-* Ghost
-* Label
-* Action
-* VFX
-* Model
-* Character
-* Pick and place
-* Image marker
-* Plugin
+The IEEE standard P1589-2020 defines an augmentation as the "digital representation of effector outputs that serve to stimulate the sensory experience of the user, including output to visual, audio, haptic, and other modalities". Typically, this means an augmentation is a hologram or spatial audio output, or both. Few systems currently support other modalities.
+
+The standard further foresees augmentation types (in the wording of the standard: so-called "augmentation primitives"). These are types of annotations, the most basic ones are an image, a video, audio, a 3D model, or a label.
+
+MirageXR implements the basic mandatory types of the standard, but has an additional range of useful augmentation types for various purposes. Most notably, this includes a GhostTrack, where a trainer hologram can be recorded from body movement and voice of the trainer to then be replayed independently by the user. The full list of augmentation types is described [elsewhere](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/tree/master/Documentation/manual/Augmentations).
 
 # Creating a new augmentation type
+
+When you want to extend the augmentation types available, you will have to take care of registering the new type in various places, which has to be implementated using specific classes to ensure editor, player, data storage, etc. know what to do.
+
+## Registering
 
 ## 1) Register the new augmentation with the data model
 
@@ -219,3 +215,43 @@ private static void DestroyPrefab(ToggleObject obj)
 If your augmentation need to save some extra data as a for example JSON file you can create a method and hook it into the ```SaveData()``` method in the [ActivityManager](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Player/Scripts/Managers/ActivityManager.cs). Soon to be replaced with a new event based system.
 
 Consequently, deleting extra data needs to be implemented for when a user deletes the augmentation. At the moment, you need to add your data deletion in ```DeleteAnnotation()```. Soon to be replaced with callbacks and new event based system.
+
+## Programming your new augmentation type
+
+### 1) Editor Panel Prefab
+
+First, create the user interface for the editor and store this as a prefab:
+
+%% IMAGE MISSING %%
+
+This user interface is for the author and producer of a new learning experience. It will list all options that the user can set. 
+
+A sensible name for this prefab is ‘augmentationNameEditor’, where augmentationName is replaced by the new augmentation name (e.g. ‘characterEditor’). 
+
+### 2) Editor View Class
+
+Next, we need to create the corresponding editor class. In our example here, this class is called ‘CharacterEditor’ and assign it to the CharacterEditor prefab in step 1. This class contains the common methods that all augmentations should have including close(), open(Open(Action action, ToggleObject annotation) , and Create().
+
+```C#
+close(): Close the editor panel
+open(): Open the editor panel
+create(): Create the augmentation
+```
+
+The new editor class must inherit from the PopupEditorBase class and contain an implementation of the OnAccept() method and the editorForType property.
+
+OnAccept(): this method that is called when the content being created is saved.
+
+In the create() method you will define the type and the name of the augmentation. This string which will be stored on in ToggleObject.predicate and will be displayed on the annotation augmentation button (e.g. char:Alla), and also you will need it often to specific your augmentation. For example for instantiate of destroy the augmentation's gameobject. (see Step 6).
+
+Next we create the controller class, ‘CharacterController’. This class will be assigned to the instantiated augmentation prefabs that represent the augmentation - which will be instantiated at runtime. For instance, it will be attached to the character model for character augmentation and or to the label prefab for the label augmentation. You can implement all needed methods in this class, but of course additional classes can be linked if complexity requires it.
+
+### 3) 
+
+In the body of this method you need to deactivate the old content if there was one and fill it with new data and activate it.
+
+Old content is inserted as an argument to call the popup window
+
+editorForType - property on the basis of which the name and icon for the popup window will be set
+
+The created prefab must be nested in the list of editors of the ContentListView  class in the View prefab
