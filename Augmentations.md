@@ -1,8 +1,23 @@
-The IEEE standard P1589-2020 defines an augmentation as the "digital representation of effector outputs that serve to stimulate the sensory experience of the user, including output to visual, audio, haptic, and other modalities". Typically, this means an augmentation is a hologram or spatial audio output, or both. Few systems currently support other modalities.
+What are augmentations? The IEEE standard P1589-2020 defines an augmentation as the "digital representation of effector outputs that serve to stimulate the sensory experience of the user, including output to visual, audio, haptic, and other modalities". Typically, this means an augmentation is a hologram or spatial audio output, or both. Few systems currently support other modalities.
 
-The standard further foresees augmentation types (in the wording of the standard: so-called "augmentation primitives"). These are types of annotations, the most basic ones are an image, a video, audio, a 3D model, or a label.
+The IEEE standard defines further specific augmentation types (in the wording of the standard: so-called "augmentation primitives"). These are types of annotations, the most basic ones are: an image, a video, audio, a 3D model, or a label.
 
-MirageXR implements the basic mandatory types of the standard, but has an additional range of useful augmentation types for various purposes. Most notably, this includes a GhostTrack, where a trainer hologram can be recorded from body movement and voice of the trainer to then be replayed independently by the user. The full list of augmentation types is described [elsewhere](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/tree/master/Documentation/manual/Augmentations).
+MirageXR implements all basic mandatory types of the IEEE standard, but provides a range of additional augmentation types. Most notably, this includes a GhostTrack, where a trainer hologram can be recorded from body movement and voice of the trainer to then be replayed independently by the user. 
+
+This is the full list of augmentation types supported by MirageXR:
+* [Audio](Augmentation-Audio)
+* [Image](Augmentation-Image)
+* [Video](Augmentation-Video)
+* [GhostTrack](Augmentation-Ghost)
+* [Label](Augmentation-Label)
+* [Visual Effects](Augmentation-Vfx)
+* [Action Glyphs](Augmentation-Act)
+* [3D Model](Augmentation-Model)
+* [Character](Augmentation-Character)
+* [Pick & Place](Augmentation-Pickandplace)
+* [Image Marker](Augmentation-Imagemarker)
+* [Plugin](Augmentation-Plugin)
+* [Drawing](Augmentation-Drawing)
 
 # Creating a new augmentation type
 
