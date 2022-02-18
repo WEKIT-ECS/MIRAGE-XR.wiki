@@ -5,7 +5,7 @@ which can do different behaviors including following a path or the player,
 talk and play different types of animations. All behaviors are configurable
 in all action steps. 
 
-![Annotation Overview](../resources/Recorder/character_settings.jpg)
+![character_settings](uploads/2759d3e1d72332bbe186a4b70f1e5027/character_settings.jpg)
 
 ## Save and load
 
