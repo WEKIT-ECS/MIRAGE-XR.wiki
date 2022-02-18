@@ -130,7 +130,7 @@ and the IEEE P1589-2020 predicate identifier for the data model:
 
 ### 2) Register new augmentation type with the editor
 
-We also need to declare the new augmentation primitive also to the editor in the [ActionEditor.cs](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Common/Scripts/CombinedEditor/ActionEditor.cs) class. 
+We also need to declare the new augmentation primitive also to the editor subsystem in the [ActionEditor.cs](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Common/Scripts/CombinedEditor/ActionEditor.cs) class. 
 
 First, we create a new ```SerializeField``` to which we assign the according editor prefab in the inspector:
 
@@ -243,7 +243,7 @@ This user interface is for the author and producer of a new learning experience.
 
 A sensible name for this prefab is ‘augmentationNameEditor’, where augmentationName is replaced by the new augmentation name (e.g. ‘characterEditor’). 
 
-### 2) Editor View Class
+### 2) Editor View Class (Worldspace UI)
 
 Next, we need to create the corresponding editor class. In our example here, this class is called ‘CharacterEditor’ and assign it to the CharacterEditor prefab in step 1. This class contains the common methods that all augmentations should have including close(), open(Open(Action action, ToggleObject annotation) , and Create().
 
@@ -253,20 +253,66 @@ open(): Open the editor panel
 create(): Create the augmentation
 ```
 
+In the create() method you will define the type and the name of the augmentation. This string which will be stored on in ToggleObject.predicate and will be displayed on the annotation augmentation button (e.g. char:Alla), and also you will need it often to specific your augmentation. For example for instantiate of destroy the augmentation's gameobject. (see Step 6).
+
+### 3) Editor View Class (Mobile UI)
+
 The new editor class must inherit from the PopupEditorBase class and contain an implementation of the OnAccept() method and the editorForType property.
 
 OnAccept(): this method that is called when the content being created is saved.
 
-In the create() method you will define the type and the name of the augmentation. This string which will be stored on in ToggleObject.predicate and will be displayed on the annotation augmentation button (e.g. char:Alla), and also you will need it often to specific your augmentation. For example for instantiate of destroy the augmentation's gameobject. (see Step 6).
-
-Next we create the controller class, ‘CharacterController’. This class will be assigned to the instantiated augmentation prefabs that represent the augmentation - which will be instantiated at runtime. For instance, it will be attached to the character model for character augmentation and or to the label prefab for the label augmentation. You can implement all needed methods in this class, but of course additional classes can be linked if complexity requires it.
-
-### 3) 
-
 In the body of this method you need to deactivate the old content if there was one and fill it with new data and activate it.
 
-Old content is inserted as an argument to call the popup window
+```C#
+protected override void OnAccept()
+    {
+        if (_content != null)
+        {
+            EventManager.DeactivateObject(_content);
+        }
+        else
+        {
+            _content = ActivityManager.Instance.AddAnnotation(_step, GetOffset());
+        }
 
-editorForType - property on the basis of which the name and icon for the popup window will be set
+        _content.predicate = $"char:{_prefabName}";
+        EventManager.ActivateObject(_content);
+        EventManager.NotifyActionModified(_step);
 
-The created prefab must be nested in the list of editors of the ContentListView  class in the View prefab
+        SetupCharacter();
+        Close();
+    }
+```
+
+Old content is inserted as an argument to call the popup window:
+
+```C#
+QUESTION TO ALEX: this seems not to exist anymore
+This listed a method
+OnContentTypeSelected
+
+The closest I can find is in the ContetListView class:
+    private void OnAddContent()
+    {
+        PopupsViewer.Instance.Show(_contentSelectorViewPrefab, _editors, _currentStep);
+    }
+
+```
+
+You will have to set the editorForType, which is the property on the basis of which  name and icon for the popup window will be set.
+
+```C#
+    public override ContentType editorForType => ContentType.CHARACTER;
+```
+
+The created prefab must be nested in the list of editors of the ```ContentListView``` class in the View prefab.
+
+```C#
+    [SerializeField] private PopupEditorBase[] _editors;
+```
+
+QUESTON TO ALEX: why don't we get this editor list now automatically from the listOfPois that now moved to BrandManager?
+
+### 4) Controller class
+
+Next we create the controller class, ‘CharacterController’. This class will be assigned to the instantiated augmentation prefabs that represent the augmentation - which will be instantiated at runtime. For instance, it will be attached to the character model for character augmentation and or to the label prefab for the label augmentation. You can implement all needed methods in this class, but of course additional classes can be linked if complexity requires it.
