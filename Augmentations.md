@@ -287,16 +287,17 @@ protected override void OnAccept()
 Old content is inserted as an argument to call the popup window:
 
 ```C#
-QUESTION TO ALEX: this seems not to exist anymore
-This listed a method
-OnContentTypeSelected
-
-The closest I can find is in the ContetListView class:
-    private void OnAddContent()
+    private void OnContentClick()
     {
-        PopupsViewer.Instance.Show(_contentSelectorViewPrefab, _editors, _currentStep);
+        var type = ContentTypeExtenstion.ParsePredicate(_content.predicate);
+        var editor = _parentView.editors.FirstOrDefault(t => t.editorForType == type);
+        if (editor == null)
+        {
+            Debug.LogError($"there is no editor for the type {type}");
+            return;
+        }
+        PopupsViewer.Instance.Show(editor, _parentView.currentStep, _content);
     }
-
 ```
 
 You will have to set the editorForType, which is the property on the basis of which  name and icon for the popup window will be set.
