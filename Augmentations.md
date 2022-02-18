@@ -5,19 +5,19 @@ The IEEE standard defines further specific augmentation types (in the wording of
 MirageXR implements all basic mandatory types of the IEEE standard, but provides a range of additional augmentation types. Most notably, this includes a GhostTrack, where a trainer hologram can be recorded from body movement and voice of the trainer to then be replayed independently by the user. 
 
 This is the full list of augmentation types supported by MirageXR:
-* [Audio](Augmentation: Audio)
-* [Image](Augmentation: Image)
-* [Video](Augmentation: Video)
-* [GhostTrack](Augmentation: Ghost)
-* [Label](Augmentation: Label)
-* [Visual Effects](Augmentation: Vfx)
-* [Action Glyphs](Augmentation: Act)
-* [3D Model](Augmentation: Model)
-* [Character](Augmentation: Character)
-* [Pick & Place](Augmentation: Pickandplace)
-* [Image Marker](Augmentation: Imagemarker)
-* [Plugin](Augmentation: Plugin)
-* [Drawing](Augmentation: Drawing)
+* [Audio](Augmentation:-Audio)
+* [Image](Augmentation:-Image)
+* [Video](Augmentation:-Video)
+* [GhostTrack](Augmentation:-Ghost)
+* [Label](Augmentation:-Label)
+* [Visual Effects](Augmentation:-Vfx)
+* [Action Glyphs](Augmentation:-Act)
+* [3D Model](Augmentation:-Model)
+* [Character](Augmentation:-Character)
+* [Pick & Place](Augmentation:-Pickandplace)
+* [Image Marker](Augmentation:-Imagemarker)
+* [Plugin](Augmentation:-Plugin)
+* [Drawing](Augmentation:-Drawing)
 
 # Creating a new augmentation type
 
