@@ -2,7 +2,7 @@ Component-level documentation for:
 * [Activity Manager](Activity-Manager)
 * [Experience Manager](Experience-Manager)
 * [Augmentations](Augmentations)
-** [Audio](Augmentations-Audio)
+* * [Audio](Augmentations-Audio)
 ** [Image](Augmentations-Image)
 ** [Video](Augmentations-Video)
 ** [GhostTrack](Augmentations-Ghost)
