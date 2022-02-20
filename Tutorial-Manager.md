@@ -12,7 +12,7 @@ In terms of architecture, the main goal was to create a way of showing the user 
 
 Translating this into a class structure means that the Tutorial Manager would be responsible for executing these steps. Therefore the manager creates and stores individual steps, which are defined in separate classes.
 
-![Tutorial Manager Class Diagram](uploads/7ce1eccf498f613b2dacc24adf1a4214/TutorialStepCD.svg)
+![Tutorial Manager Class Diagram](uploads/1c9f7d9bfe7e5ba774719fbba1570a6a/Documentation_manual_Tutorial_Manager_TutorialManagerCD.svg)
 
 The Tutorial Manager is responsible for setting itself up and creating all intended Steps (*StartTutorial()*), as well executing them in order (*NextStep()*). *EndTutorial()* and *CloseTutorial()* are to be used when the Tutorial has finished all steps or was stopped in the middle of a step, respectively.
 
@@ -20,7 +20,7 @@ The Tutorial Manager is responsible for setting itself up and creating all inten
 
 *TutorialStep* is an abstract class, which is inherited by all concrete Steps. A tutorial Step must be able to set itself up, whatever that may include (*EnterStep()*) and then also undo its actions in order to set the scene for the next step (*ExitStep()*) or remove itself from the scene in case there is an error or the user has exited the tutorial (*CloseStep()*). The *highlightedObject* is the object in focus on the screen, the object which the Tutorial is now explaining.
 
-![Tutorial Step Class Diagram](uploads/74450f6784b223ab6075829111b3cc31/TutorialStepCD.svg)
+![Tutorial Step Class Diagram](uploads/56d2d76eb71d52d19a47d1dfa4d98571/Documentation_manual_Tutorial_Manager_TutorialStepCD.svg)
 
 Going into more detail, the TutorialStep was envisioned to be a basis for all steps but for this first instance of the Tutorial, mainly one existing prefab was used (*Tutorial3DArrow.prefab*). For this reason the *ArrowHighlightingTutorialStep* is used as a template for all steps that use this prefab. It includes:
 - *instructionText* - The text that will be shown to the user, relevant to the Step.
@@ -39,7 +39,7 @@ While *SetupArrow()* and *RemoveArrow()* are largely the same for most *Concrete
 
 In the start it was intended that the *TutorialArrowFactory* would create arrows for both 2D (Mobile UI) and 3D (Hololens) environments. Once *CreateArrow()* is called by a Step, the factory is responsible for assessing which arrow is needed based on the environment and creating a child of *TutorialArrow* to match it. So far, only the 3DArrow has been implemented.
 
-![Tutorial Arrow Class Diagram](uploads/23da76dfc361509aea94a745baf96501/TutorialArrowCD.svg)
+![Tutorial Arrow Class Diagram](uploads/83543813bd02f2917d6e120f2ebd8c66/Documentation_manual_Tutorial_Manager_TutorialArrowCD.svg)
 
 *TutorialArrow* itself is an abstract class which inherits from MonoBehaviour, in order for it to be able to handle the instantiated prefab object. Its field, *instructionText* is the text that will be shown to the user. *PointTo(target, instructionText)* directs the arrow object to the *target*, showing the *instructionText*. *Dissapear()* makes the arrow dissables the arrow's gameobject.
 
@@ -49,7 +49,7 @@ In the start it was intended that the *TutorialArrowFactory* would create arrows
 
 Below is a Sequence Diagram showing how the *TutorialManager* works with two steps.
 
-![Tutorial Arrow Class Diagram](uploads/b770b6d7aff71a51dedc98bd8a81f90b/TutorialManagerSequenceDiagram.svg)
+![Tutorial Arrow Class Diagram](uploads/d96ebda87eac052fc7d8e57795821780/Documentation_manual_Tutorial_Manager_TutorialManagerSequenceDiagram.svg)
 
 The *TutorialManager* is started when the user clicks the *TutorialButton*. The manager first creates all predetermined steps, in this case steps 1 and 2. Once it is done creating steps it starts its first *NextStep*() call, which starts the first step by calling its *EnterStep*(). *EnterStep* first calls the step's *Init*() method, which connects its listeners to perceived exit events. Then, *SetupArrow*() starts, calling the *TutorialArrowFactory*'s *CreateArrow*() method, which creates a *Tutorial3DArrow* instance, placing it in an instantiated GameObject based on the prefab. The arrow is then set to point to the highlightedObject, with the instructionText. This segment then ends, while waiting for the step's exit event (set up in *Init*()) to occur.
 
