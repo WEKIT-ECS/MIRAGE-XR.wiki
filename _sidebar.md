@@ -8,4 +8,4 @@ Code:
 * [New Activity Manager](Activity-Manager)
 
 Servers:
-* [Server Installation Guide](Installation-Guide)
+* [Server Installation Guide](V-Server-Installation-Guide)
