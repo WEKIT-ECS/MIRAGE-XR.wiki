@@ -6,6 +6,7 @@ Code:
 * [Augmentations](Augmentations)
 * [Experience Manager](Experience-Manager)
 * [New Activity Manager](Activity-Manager)
+* [Tutorial Manager](Tutorial-Manager)
 
 Servers:
 * [Server Installation Guide](V-Server-Installation-Guide)
