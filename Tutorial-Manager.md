@@ -1,6 +1,6 @@
 This is a guide to the structure and intended use of the MirageXR Tutorial Manager.
 
-[TOC]
+[[_TOC_]]
 
 The purpose of the Tutorial is to provide an insight to a new user into how to work with the MirageXR environment and provide an introduction to its various functionalities. This in itself is another functionality which the Tutorial Manager is responsible for enabling.
 
