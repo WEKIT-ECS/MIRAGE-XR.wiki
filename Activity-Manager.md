@@ -2,7 +2,7 @@
 
 Some of the tasks that this class currently has and which should all be separated into own classes:
 
-- ```ActivityModel```: rename ```Activity.cs``` to ```ActivitModel.cs```; this is the data model, already exists
+- ```ActivityModel```: rename ```Activity.cs``` to ```ActivityModel.cs```; this is the data model, already exists
 - ```ActivityLoader```: provide different access methods for loading from web or file no matter whether ARLEM zip or activity.json
 - ```ActivityParser```: Parse activity: Split this into the actual data parsing and into logic that applies data to the scene (ActivitySetup). One of the main things that makes this method problematic is that you cannot just parse the activity on a data level and, e.g., inspect in the code what it contains. By calling the current method ```ActivityParser()```, immediately everything changes in the scene, setting up all necessary GameObjects, manipulating the user interfaces, etc.
 - ```ActivityView```: once the data model is parsed, the view receives the data translated by the ```ActivitySceneManager``` as gameobjects
