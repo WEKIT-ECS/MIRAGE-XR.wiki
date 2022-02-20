@@ -252,7 +252,7 @@ This user interface is for the author and producer of a new learning experience.
 
 A sensible name for this prefab is ‘augmentationNameEditor’, where augmentationName is replaced by the new augmentation name (e.g. ‘characterEditor’). 
 
-### Editor View Class (Worldspace UI)
+### Editor View Class (Spatial UI, e.g. Hololens)
 
 Next, we need to create the corresponding editor class. In our example here, this class is called ‘CharacterEditor’ and assign it to the CharacterEditor prefab in step 1. This class contains the common methods that all augmentations should have including close(), open(Open(Action action, ToggleObject annotation) , and Create().
 
@@ -264,7 +264,7 @@ create(): Create the augmentation
 
 In the create() method you will define the type and the name of the augmentation. This string which will be stored on in ToggleObject.predicate and will be displayed on the annotation augmentation button (e.g. char:Alla), and also you will need it often to specific your augmentation. For example for instantiate of destroy the augmentation's gameobject. (see Step 6).
 
-### Editor View Class (Mobile UI)
+### Editor View Class (Mobile UI, e.g. Android and iOS)
 
 The new editor class must inherit from the PopupEditorBase class and contain an implementation of the OnAccept() method and the editorForType property.
 
