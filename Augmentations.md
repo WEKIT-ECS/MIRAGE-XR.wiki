@@ -4,7 +4,12 @@ The IEEE standard defines further specific augmentation types (in the wording of
 
 MirageXR implements all basic mandatory types of the IEEE standard, but provides a range of additional augmentation types. Most notably, this includes a GhostTrack, where a trainer hologram can be recorded from body movement and voice of the trainer to then be replayed independently by the user. 
 
+[[_TOC_]]
+
+# Implemented Augmentation Types
+
 This is the full list of augmentation types supported by MirageXR:
+
 * [Audio](Augmentations-Audio)
 * [Image](Augmentations-Image)
 * [Video](Augmentations-Video)
