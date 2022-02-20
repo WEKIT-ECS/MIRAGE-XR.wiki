@@ -1,3 +1,8 @@
+Development workflow documentation:
+
+* [Agile Workflow in MirageXR](Agile-Workflow-in-MirageXR)
+* [Compiling MirageXR](Compiling MirageXR)
+
 Component-level documentation for:
 
 * [Activity Manager](Activity-Manager)
@@ -18,9 +23,6 @@ Component-level documentation for:
   * [Drawing](Augmentations-Drawing)
 * [Tutorial Manager](Tutorial-Manager)
 
-Workflow documentation:
-* [Agile Workflow in MirageXR](Agile-Workflow-in-MirageXR)
-* [Compiling MirageXR](Compiling MirageXR)
-
 V-Server Setup Documentation: 
+
 * [Installation Guide](V-Server-Installation-Guide)
