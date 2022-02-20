@@ -1,13 +1,11 @@
 Development Process:
-
-[Agile Workflow](Agile-Workflow-in-MirageXR)
-
-[Compiling](Compiling-MirageXR)
+* [Agile Workflow](Agile-Workflow-in-MirageXR)
+* [Compiling](Compiling-MirageXR)
 
 Code:
-[Augmentations](Augmentations)
-[Experience Manager](Experience-Manager)
-[New Activity Manager](Activity-Manager)
+* [Augmentations](Augmentations)
+* [Experience Manager](Experience-Manager)
+* [New Activity Manager](Activity-Manager)
 
 Servers:
-[Server Installation Guide](V-Server-Installation-Guide)
+* [Server Installation Guide](V-Server-Installation-Guide)
