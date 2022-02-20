@@ -1,14 +1,14 @@
-Development Process:
+**Development Process**
 * [Agile Workflow](Agile-Workflow-in-MirageXR)
 * [Compiling](Compiling-MirageXR)
 
-Code:
+**Code**
 * [Augmentations](Augmentations)
 * [Experience Manager](Experience-Manager)
 * [New Activity Manager](Activity-Manager)
 * [Tutorial Manager](Tutorial-Manager)
 
-Servers:
+**Servers**
 * [Server Installation Guide](V-Server-Installation-Guide)
 
 [Index](pages)
