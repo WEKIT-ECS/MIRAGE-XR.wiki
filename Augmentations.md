@@ -30,7 +30,9 @@ When you want to extend the augmentation types available, you will have to take 
 
 ## Registering
 
-## 1) Register the new augmentation with the data model
+The new augmentation type needs to be added in several places: to the Data Model, the viewer classes for EditMode and PlayMode, 
+
+## Register the new augmentation with the data model
 
 First, you need to add a new content type to the [ContentType](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Common/Scripts/DataModel/ContentType.cs) class: 
 
@@ -133,7 +135,7 @@ and the IEEE P1589-2020 predicate identifier for the data model:
 
 ```
 
-### 2) Register new augmentation type with the editor
+## Register new augmentation type with the editor
 
 We also need to declare the new augmentation primitive also to the editor subsystem in the [ActionEditor.cs](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Common/Scripts/CombinedEditor/ActionEditor.cs) class. 
 
@@ -195,7 +197,7 @@ public void DisableAllPoiEditors()
     }
 ```
 
-### 3) Register the augmentation type with the Player
+## Register the augmentation type with the Player
 
 The instantiation of the augmentations happens in the object factory [ObjectFactory.cs](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Player/Scripts/Managers/ObjectFactory.cs), where the info from the activity data model is processed, and the according augmentation game objects are instantiated and destroyed.
 
@@ -230,15 +232,17 @@ private static void DestroyPrefab(ToggleObject obj)
    }
 ```
 
-### Register for saving / deleting data events
+## Register for saving / deleting data events
 
 If your augmentation need to save some extra data as a for example JSON file you can create a method and hook it into the ```SaveData()``` method in the [ActivityManager](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Player/Scripts/Managers/ActivityManager.cs). Soon to be replaced with a new event based system.
 
-Consequently, deleting extra data needs to be implemented for when a user deletes the augmentation. At the moment, you need to add your data deletion in ```DeleteAnnotation()```. Soon to be replaced with callbacks and new event based system.
+Consequently, deleting extra data needs to be implemented for when a user deletes the augmentation. At the moment, you need to add your data deletion in ```DeleteAnnotation()```. 
 
-## Programming your new augmentation type
+This will soon to be replaced with the new class system, and the ActivityController will accept registration of callbacks for the new event-based system.
 
-### 1) Editor Panel Prefab
+# Programming your new augmentation type
+
+## Editor Panel Prefab
 
 First, create the user interface for the editor and store this as a prefab:
 
@@ -260,7 +264,7 @@ create(): Create the augmentation
 
 In the create() method you will define the type and the name of the augmentation. This string which will be stored on in ToggleObject.predicate and will be displayed on the annotation augmentation button (e.g. char:Alla), and also you will need it often to specific your augmentation. For example for instantiate of destroy the augmentation's gameobject. (see Step 6).
 
-### 3) Editor View Class (Mobile UI)
+## Editor View Class (Mobile UI)
 
 The new editor class must inherit from the PopupEditorBase class and contain an implementation of the OnAccept() method and the editorForType property.
 
@@ -319,6 +323,6 @@ The created prefab must be nested in the list of editors of the ```ContentListVi
 
 QUESTON TO ALEX: why don't we get this editor list now automatically from the listOfPois that now moved to BrandManager?
 
-### 4) Controller class
+## Controller Class
 
 Next we create the controller class, ‘CharacterController’. This class will be assigned to the instantiated augmentation prefabs that represent the augmentation - which will be instantiated at runtime. For instance, it will be attached to the character model for character augmentation and or to the label prefab for the label augmentation. You can implement all needed methods in this class, but of course additional classes can be linked if complexity requires it.
