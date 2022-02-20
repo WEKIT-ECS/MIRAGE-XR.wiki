@@ -16,6 +16,7 @@ Component-level documentation for:
   * [Image Marker](Augmentations-Imagemarker)
   * [Plugin](Augmentations-Plugin)
   * [Drawing](Augmentations-Drawing)
+* [Tutorial Manager](Tutorial-Manager)
 
 Workflow documentation:
 * [Agile Workflow in MirageXR](Agile-Workflow-in-MirageXR)
