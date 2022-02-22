@@ -1,37 +1,46 @@
-Two parts: YAML script and additional scripts under ./ci/
+The pipelines for continuous integration (CI) are stored in two places: the [CI YAML script](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/.gitlab-ci.yml) in the root and additional scripts in the [ci folder](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/tree/master/ci).
 
-There are github actions available for many of the below, which should allow to do this already.
+For the migration: There are GitHub native actions available for many of the below scripts, which should allow doing this already.
 
 [[_TOC_]]
 
-# YAML
+# YAML root script for CI pipelines
 
-three stages:
-- activation: licenses for docker, unity
-- test: testing suite for editmode and playmode tests
-- build: build for the different platforms (HL1, hL2, android in prep, ios in prep)
+Four stages are defined in the YAML script:
+- activation: fetch licenses for docker and unity
+- test: run testing suite for EditMode and PlayMode tests, and generate reports about results
+- build: build for the different platforms (HL1, HL2, Android in prep, iOs in prep)
+- deploy: send notifications to slack about development builds and releases
 
-variables:
-- version numbers and name, license keyes, docker image, path
+There are several key variables in the script used across the stages in various places. These include:
 
-before_script:
-- write out watson keys, and license keys
+- version number
+- app name
+- license keys 
+- docker image
+- build path
 
-determine-version:
-- fetch last tag from git and then append commit number as minor release version
-(tag: 1.2 + commits=12 = 1.2.12)
+## before_script
 
-tests:
+Write out IBM Watson keys (from CI secret environment variable) and the Unity license key for the build process. All the other API keys used have already been moved, we should probably clean up the IBM Watson keys in a similar way.
+
+## determine-version
+
+Fetches the last tag from git and then appends the commit number as minor release version: e.g., last tag is "1.2" and there are 12 commits = "1.2.12".
+
+## activation
+
+Fetches a new activation file from Unity servers. Currently commented out for the different platforms, only manually executed.
+
+## tests
+
 - how to call unity in docker image and how to parse results
 - script for translating unity specific NUnit.xml to JUnit.xml (may not be required anymore on github)
 - read coverage
 - this basis test is then executed for playmode and editmode
 
-activation:
-- currently commented out for the different platforms, manually executed
-- fetch a new activation file
+## build scripts
 
-build scripts:
 - determine version and save job ID (for slack build/release notice)
 - HL1: 
  - set platform to UWP and amd64
@@ -43,17 +52,19 @@ build scripts:
 - build check: used for testing if app can be compiled
 - expire the files can be set to 1sec (currently 1 day) and gitlab is configured to keep the last job's files
 
-prerelease-notification:
+## deploy
+
+### prerelease-notification:
 - notify slack about preview development version build
 
-release-notification:
+### release-notification:
 - same just different slack channel
 
-pages:
+### pages:
 - build documentation with docfx (retire this - we have moved to wiki)
 - docfx: write out in-code documentation
 - but: we should keep in code documentation generation, which currently is not here
 
 # further CI scripts
 
-in the folder
+In the folder. They are called from the pipeline.
