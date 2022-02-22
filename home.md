@@ -2,6 +2,7 @@ Development workflow documentation:
 
 * [Agile Workflow in MirageXR](Agile-Workflow-in-MirageXR)
 * [Compiling MirageXR](Compiling MirageXR)
+* [Pipelines](CI-pipelines)
 
 Component-level documentation for:
 
