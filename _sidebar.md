@@ -1,6 +1,7 @@
 **Development Process**
 * [Agile Workflow](Agile-Workflow-in-MirageXR)
 * [Compiling](Compiling-MirageXR)
+* [Pipelines](CI-pipelines)
 
 **Code**
 * [Augmentations](Augmentations)
