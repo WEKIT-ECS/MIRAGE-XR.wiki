@@ -1,6 +1,14 @@
 Developers have to configure a few things before being able to compile, and there are some additional optional settings that are good to know about. 
 
-The system utilises several APIs which require API secrets to be configured. This includes IBM Watson and SketchFab. 
+The system utilises several APIs which require API secrets to be configured. This includes IBM Watson and SketchFab.
+
+The user interface and app presentation can be skinned via config files and mapping tables.
+
+Default server URLs can be changed.
+
+Terms and conditions of use can be specified via a text file.
+
+[[_TOC_]]
 
 # Assets Mapping Table
 
