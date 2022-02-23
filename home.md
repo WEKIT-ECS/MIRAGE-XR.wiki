@@ -8,7 +8,7 @@ Component-level documentation for:
 
 * [Activity Manager](Activity-Manager)
 * [Experience Manager](Experience-Manager)
-* [Workplace](Workplace)
+* [Workplaces](Workplaces)
 * [Augmentations](Augmentations)
   * [Audio](Augmentations-Audio)
   * [Image](Augmentations-Image)
