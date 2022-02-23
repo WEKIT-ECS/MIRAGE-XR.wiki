@@ -39,7 +39,9 @@ LANGUAGE_TRANSLATOR_AUTH_TYPE=iam
 
 ## Brand Manager
 
-Logo, Splashscreen, colours: The BrandConfiguration class (Assets/MirageXR/Editor/BrandConfiguration.cs) allows configuring all key UI elements centrally. The values are stored in Assets/MirageXR/Resources/MirageXRConfig.txt and will be filed in upon start of the app.
+MirageXR supports white labelling. This is implemented via the [BrandManager](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Player/Scripts/Managers/BrandManager.cs) class and the BrandConfiguration Editor window class, which determine key corporate design elements from settings in a configuration file. Most notably, this includes: app name,  version number, splash screen image, logo image, and a set of primary colours.
+
+These classes allow configuring all key UI elements centrally. The values are stored in Assets/MirageXR/Resources/MirageXRConfig.txt and will be filed in upon start of the app.
 
 ```C#
 companyName:WEKIT
