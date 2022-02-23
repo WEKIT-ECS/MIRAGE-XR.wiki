@@ -34,13 +34,3 @@ graph TD;
 
 ### Classes
 ![ActivityManagerCD](uploads/7ba96ef996f5596d91bb185ccabbd4ef/ActivityManagerCD.png)
-
-### Events
-
-Workplace events:
-- loaded: when the json array is loaded to memory
-- deserialized: data model is instantiated (do we need to have this event at all or is this the same as 'loaded')
-- calibrate: a new world origin has been set and now all workplace locations need to be adjusted accordingly
-- calibrated: all positions have been adjusted (relative to the world origin = centre of the calibration marker)
-- staged (?)
-
