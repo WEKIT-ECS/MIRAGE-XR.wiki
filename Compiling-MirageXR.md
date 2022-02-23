@@ -10,10 +10,6 @@ Terms and conditions of use can be specified via a text file.
 
 [[_TOC_]]
 
-# Assets Mapping Table
-
-Moreover, there are asset mapping tables to be set up which allow reducing resource load in  the application. As a side effect, this allows rapid adaptation of the UI on a deep level. To set up this required mapping table for prefab assets (using the addressable methods), Unity will automatically prompt developers to configure ("build") a mapping table for where to load asset prefabs from.
-
 # API keys
 
 The development team has API keys that we share in the development. If you have been invited to contribute, you should have received these keys or should have been granted access. 
@@ -66,6 +62,10 @@ taskStationColor:#FF9F1CFF
 pathColor:#FFFFFFB5
 nextPathColor:#00FFE7C8
 ```
+
+# Assets Mapping Table
+
+Moreover, there are asset mapping tables to be set up which allow reducing resource load in  the application. As a side effect, this allows rapid adaptation of the UI on a deep level. To set up this required mapping table for prefab assets (using the addressable methods), Unity will automatically prompt developers to configure ("build") a mapping table for where to load asset prefabs from.
 
 # Default servers
 
