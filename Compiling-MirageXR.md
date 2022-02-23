@@ -1,12 +1,12 @@
-As developer, you will have to configure a few things before you are able to compile, and there are some additional optional settings that are good to know about.
+Developers have to configure a few things before being able to compile, and there are some additional optional settings that are good to know about. 
 
-# Configure
+The system utilises several APIs which require API secrets to be configured. This includes IBM Watson and SketchFab. 
 
-## Mapping Table for Prefab Assets (Addressable)
+# Assets Mapping Table
 
-Unity will automatically prompt you to configure ("build") a mapping table for where to load asset prefabs from. 
+Moreover, there are asset mapping tables to be set up which allow reducing resource load in  the application. As a side effect, this allows rapid adaptation of the UI on a deep level. To set up this required mapping table for prefab assets (using the addressable methods), Unity will automatically prompt developers to configure ("build") a mapping table for where to load asset prefabs from.
 
-## API keys
+# API keys
 
 The development team has API keys that we share in the development. If you have been invited to contribute, you should have received these keys or should have been granted access. 
 
@@ -37,9 +37,9 @@ LANGUAGE_TRANSLATOR_URL=https://api.eu-gb.language-translator.watson.cloud.ibm.c
 LANGUAGE_TRANSLATOR_AUTH_TYPE=iam
 ```
 
-## Brand Manager
+# Configure Corporate Design and Identity with the BrandManager
 
-MirageXR supports white labelling. This is implemented via the [BrandManager](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Player/Scripts/Managers/BrandManager.cs) class and the BrandConfiguration Editor window class, which determine key corporate design elements from settings in a configuration file. Most notably, this includes: app name,  version number, splash screen image, logo image, and a set of primary colours.
+MirageXR supports white-labelling. This is implemented via the [BrandManager](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Player/Scripts/Managers/BrandManager.cs) class and the BrandConfiguration Editor window class, which determine key corporate design elements from settings in a configuration file. Most notably, this includes: app name,  version number, splash screen image, logo image, and a set of primary colours.
 
 These classes allow configuring all key UI elements centrally. The values are stored in Assets/MirageXR/Resources/MirageXRConfig.txt and will be filed in upon start of the app.
 
@@ -59,13 +59,12 @@ pathColor:#FFFFFFB5
 nextPathColor:#00FFE7C8
 ```
 
-### Default servers
+# Default servers
 
-xAPI: The learning record store URL (LRS URL) is set in MirageXRServiceBootstrapper.cs
+* xAPI: The learning record store URL (LRS URL) is set in MirageXRServiceBootstrapper.cs
+* LMS: The URL to Moodle is set
 
-LMS: The URL to Moodle is set in...
-
-### End User License Agreement
+# End User License Agreement
 
 Terms of Use: The end user license agreement is stored in Assets/MirageXR/Resources/TermsOfUseDefault.txt and is filed in by the BrandConfiguration class.
 
