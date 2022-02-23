@@ -10,8 +10,6 @@ Unity will automatically prompt you to configure ("build") a mapping table for w
 
 The development team has API keys that we share in the development. If you have been invited to contribute, you should have received these keys or should have been granted access. 
 
-@Alex: can you update?
-
 * [Sketchfab](https://sketchfab.com/developers) API secret: now in the Unity credentials system, or alternatively to be placed into a file.
 
 * IBM Watson: you need to put a non-tracked ibm-credentials.env file into the root folder to be able to build the natural language processing capabilities for the character models. You will need to add the API secret key credentials for the following IBM Watson services: Tone Analyzer, Assistant, Speech-to-text, Text-to-speech, and the language translator (optional) services. The file is listed below, just replace the %KEY% values with the according API secrets for each service provided by the IBM Watson dashboard.
@@ -39,9 +37,25 @@ LANGUAGE_TRANSLATOR_URL=https://api.eu-gb.language-translator.watson.cloud.ibm.c
 LANGUAGE_TRANSLATOR_AUTH_TYPE=iam
 ```
 
-## Theme
+## Brand Manager
 
 Logo, Splashscreen, colours: The BrandConfiguration class (Assets/MirageXR/Editor/BrandConfiguration.cs) allows configuring all key UI elements centrally. The values are stored in Assets/MirageXR/Resources/MirageXRConfig.txt and will be filed in upon start of the app.
+
+```C#
+companyName:WEKIT
+productName:MirageXR
+version:$appVersion
+splashScreen:Assets/MirageXR/Logo/wekit-logo-v7.png
+logo:Assets/MirageXR/Logo/wekit-logo-v7_620x620.png
+SplashBackgroundColor:#000000FF
+primaryColor:#2EC4B6FF
+secondaryColor:#FF9F1CFF
+textColor:#FFFFFFFF
+iconColor:#FFFFFFC8
+taskStationColor:#FF9F1CFF
+pathColor:#FFFFFFB5
+nextPathColor:#00FFE7C8
+```
 
 ### Default servers
 
