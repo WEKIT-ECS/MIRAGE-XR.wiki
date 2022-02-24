@@ -25,7 +25,7 @@ Component-level documentation for:
   * [Drawing](Augmentations-Drawing)
 * [Tutorial Manager](Tutorial-Manager)
 
-Class documentation:
+Code Documentation (class-level, generated with DocFX by a CI pipeline):
 * https://wekit-ecs.pages.xr4all.eu/mirage-xr/api/Global.html
 
 V-Server Setup Documentation: 
