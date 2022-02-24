@@ -25,6 +25,9 @@ Component-level documentation for:
   * [Drawing](Augmentations-Drawing)
 * [Tutorial Manager](Tutorial-Manager)
 
+Class documentation:
+* https://wekit-ecs.pages.xr4all.eu/mirage-xr/api/Global.html
+
 V-Server Setup Documentation: 
 
 * [Installation Guide](V-Server-Installation-Guide)
