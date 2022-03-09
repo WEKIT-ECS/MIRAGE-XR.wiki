@@ -24,6 +24,7 @@ Component-level documentation for:
   * [Plugin](Augmentations-Plugin)
   * [Drawing](Augmentations-Drawing)
 * [Tutorial Manager](Tutorial-Manager)
+* [Orkestration](orkestra)
 
 Code Documentation (class-level, generated with DocFX by a CI pipeline):
 * https://wekit-ecs.pages.xr4all.eu/mirage-xr/api/Global.html
