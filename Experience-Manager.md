@@ -1,7 +1,4 @@
-ExperienceManager
-=================
-
-The ExperienceManager resides under /Assets/MirageXR/Common/ExperienceAPI and consists three parts: the ExperienceService, the ExperienceAPIService, and the RemoteUnityLRS.
+The ExperienceManager resides under [https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/tree/master/Assets/MirageXR/Common/Scripts/ExperienceAPI](/Assets/MirageXR/Common/Scripts/ExperienceAPI) and consists of three parts: the ExperienceService, the ExperienceAPIService, and the RemoteUnityLRS.
 
 The ExperienceAPIService is a wrapper for the TinCan RemoteUnityLRS, encapsulating its complexity to make sending xAPI statements as easy as possible (= one line of code).
 
