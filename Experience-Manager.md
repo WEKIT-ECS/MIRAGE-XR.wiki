@@ -1,18 +1,21 @@
-The ExperienceManager resides under [https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/tree/master/Assets/MirageXR/Common/Scripts/ExperienceAPI](/Assets/MirageXR/Common/Scripts/ExperienceAPI) and consists of three parts: the ExperienceService, the ExperienceAPIService, and the RemoteUnityLRS.
+The Experience Manager resides under [Common/Scripts/ExperienceAPI](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/tree/master/Assets/MirageXR/Common/Scripts/ExperienceAPI) and conceptually consists of the ExperienceService and the [ExperienceAPI](https://rwth-acis.github.io/i5-Toolkit-for-Unity/upm/manual/Experience-API.html) service. The latter has now moved to the i5 toolkit and has been significantly extended.
 
-The ExperienceAPIService is a wrapper for the TinCan RemoteUnityLRS, encapsulating its complexity to make sending xAPI statements as easy as possible (= one line of code).
+## Calling the xAPI
 
-It makes dropping a statement to an xAPI learning record store (aka 'end point') as easy as pie:
+The ExperienceAPI service is a wrapper for logging users' behavioural traces, communicating with an ExperienceAPIclient, encapsulating its complexity to make the sending of xAPI statements as easy as possible.
+
+To drop a log statement to an xAPI learning record store (aka 'end point') the main functionality is:
 
 ```
-ServiceManager.GetService<ExperienceAPIService>().SendMessage(
-	userName, 
-	"http://adlnet.gov/expapi/verbs/launched", 
-	"MirageXR"
-);
+Verb verb = new Verb("http://activitystrea.ms/schema/1.0/complete");
+verb.displayLanguageDictionary.Add("en-us", "completed");
+XApiObject obj = new XApiObject(mirageIRIroot + "/ActivityID=" + ActivityManager.Instance.Activity.id);
+obj.AddName(ActivityManager.Instance.Activity.name);
+Statement statement = GenerateStatement(verb, obj);
+await xAPIClient.SendStatementAsync(statement);
 ```
 
-The ExperienceService binds the ExperienceAPIService to the MirageXR applications, setting callbacks to the EventManager for all key system events (activity loaded, start activity, activate augmentation, start action step, finish action step, activity completed, possibly more in the future).
+The ExperienceService binds the ExperienceAPI service to the MirageXR applications, setting callbacks to the EventManager for all key system events (activity loaded, start activity, activate augmentation, start action step, finish action step, activity completed). Moreover, a measureCompleted event stores values from the measurement glyph - every time the user takes a measure.
 
 ## xAPI Vocabulary Profile
 
