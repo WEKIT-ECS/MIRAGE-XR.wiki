@@ -12,7 +12,7 @@ This example creates the connection with the Orkestra Server and registers all t
 
 The most important steps are the following: 
 
-##### Connection with Orkestra 
+## Connection with Orkestra 
 
     - Subscribe to the user channel: The user event channel is used when a message is sent to a specific user. The subscriber allows to recibe messages though that channel.
     - Subscribe to the application channel: The application event channel is used when a message is sent in a broadcast way, to all the users connected to the same session. The subscriber allows to recibe messages though that channel.
