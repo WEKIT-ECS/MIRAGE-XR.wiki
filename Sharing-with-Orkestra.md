@@ -4,7 +4,7 @@ The scene using orkestra can be found at:
 
 /OrkestraLib/Example/OrkestraScene.unity 
 
-This scene includes the ExampleOrkestra.cs script. This script includes a simple example using orkestra and can be found at:
+This scene includes the ExampleOrkestra.cs script which includes a simple example using Orkestra and can be found at:
 
 /OrkestraLib/Example/ExampleOrkestra.cs 
 
