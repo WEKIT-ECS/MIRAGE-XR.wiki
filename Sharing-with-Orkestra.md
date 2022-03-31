@@ -1,4 +1,4 @@
-## Example scene with Orkestra implementation inside MirageXR. 
+## Example of a scene with Orkestra implementation inside MirageXR. 
 
 The scene using orkestra can be found at:
 
@@ -14,8 +14,8 @@ The most important steps are the following:
 
 ## Connection with Orkestra 
 
-    - Subscribe to the user channel: The user event channel is used when a message is sent to a specific user. The subscriber allows to recibe messages though that channel.
-    - Subscribe to the application channel: The application event channel is used when a message is sent in a broadcast way, to all the users connected to the same session. The subscriber allows to recibe messages though that channel.
+    * Subscribe to the user channel: The user event channel is used when a message is sent to a specific user. The subscriber allows to recibe messages though that channel.
+    * Subscribe to the application channel: The application event channel is used when a message is sent in a broadcast way, to all the users connected to the same session. The subscriber allows to recibe messages though that channel.
     - Register the type of message that the app would manage: Orkestra allows to define different structures to be shared as messages. Those messages have to be registered.
     - Install the socket library: H.Socket.IO(https://github.com/HavenDV/H.Socket.IO) library is the one that works best.
     - Create the connection with the server: The Connect method establishes the connection with Orkestra Server. In order to do that, three parameters are needed. The room, which is the name of the session to the one the users are going to be connected. The agentId, which is the user ID. And the url, which is the url where the server is hosted. In the example these three parameters are inherited from the Orkestra class in /OrkestraLib/Script/Orkestra.cs script. However, they can be configured through the unity interface when the ExampleOrkestra.cs script is included in the scene.
