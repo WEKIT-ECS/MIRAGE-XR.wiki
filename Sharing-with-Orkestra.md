@@ -164,7 +164,7 @@ namespace OrkestraLib
         { 
             public string message; 
             public ExampleOrkestraMessage(string json) : base(json) { } 
-            public ExampleOrkestraMessage(string userId, string message) : 		base(typeof(ExampleOrkestraMessage).Name, userId) 
+            public ExampleOrkestraMessage(string userId, string message) : base(typeof(ExampleOrkestraMessage).Name, userId) 
             { 
                 this.message = message; 
             } 
