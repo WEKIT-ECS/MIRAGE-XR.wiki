@@ -8,7 +8,7 @@ This scene includes the ExampleOrkestra.cs script which includes a simple exampl
 
 /OrkestraLib/Example/ExampleOrkestra.cs 
 
-This example creates the connection with the Orkestra Server and registers all the necessary messages and events to be able to send messages to a specific user or to all the users connected at the same session. 
+This example creates the connection with the Orkestra Server and registers all the necessary messages and events to be able to send messages to a specific user or to all the users connected to the same session. 
 
 The most important steps are the following: 
 
