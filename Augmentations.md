@@ -4,7 +4,18 @@ The IEEE standard defines further specific augmentation types (in the wording of
 
 MirageXR implements all basic mandatory types of the IEEE standard, but provides a range of additional augmentation types. Most notably, this includes a GhostTrack, where a trainer hologram can be recorded from body movement and voice of the trainer to then be replayed independently by the user. 
 
-[[_TOC_]]
+- [Implemented Augmentation Types](#implemented-augmentation-types)
+- [Implementing a new Augmentation Type](#implementing-a-new-augmentation-type)
+  - [Register with Model, View, and Controller](#register-with-model-view-and-controller)
+    - [Register the new augmentation with the Data Model](#register-the-new-augmentation-with-the-data-model)
+    - [Register new augmentation type with the editor](#register-new-augmentation-type-with-the-editor)
+    - [Register the augmentation type with the Player](#register-the-augmentation-type-with-the-player)
+    - [Register for saving / deleting data events](#register-for-saving--deleting-data-events)
+  - [Programming your new augmentation type](#programming-your-new-augmentation-type)
+    - [Editor Panel Prefab](#editor-panel-prefab)
+    - [Editor View Class (Spatial UI, e.g. Hololens)](#editor-view-class-spatial-ui-eg-hololens)
+    - [Editor View Class (Mobile UI, e.g. Android and iOS)](#editor-view-class-mobile-ui-eg-android-and-ios)
+    - [Controller Class](#controller-class)
 
 # Implemented Augmentation Types
 

@@ -2,7 +2,17 @@ The pipelines for continuous integration (CI) are stored in two places: the [CI 
 
 For the migration: There are GitHub native actions available for many of the below scripts, which should allow doing this already.
 
-[[_TOC_]]
+- [YAML root script for CI pipelines](#yaml-root-script-for-ci-pipelines)
+  - [before_script](#before_script)
+  - [determine-version](#determine-version)
+  - [activation](#activation)
+  - [tests](#tests)
+  - [build scripts](#build-scripts)
+  - [deploy](#deploy)
+    - [prerelease-notification:](#prerelease-notification)
+    - [release-notification:](#release-notification)
+    - [pages:](#pages)
+- [further CI scripts](#further-ci-scripts)
 
 # YAML root script for CI pipelines
 
