@@ -8,6 +8,12 @@ Default server URLs can be changed.
 
 Terms and conditions of use can be specified via a text file.
 
+- [API keys](#api-keys)
+- [Configure Corporate Design and Identity with the BrandManager](#configure-corporate-design-and-identity-with-the-brandmanager)
+- [Assets Mapping Table](#assets-mapping-table)
+- [Default servers](#default-servers)
+- [End User License Agreement](#end-user-license-agreement)
+- [Build](#build)
 
 # API keys
 
