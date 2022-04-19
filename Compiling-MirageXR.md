@@ -8,7 +8,6 @@ Default server URLs can be changed.
 
 Terms and conditions of use can be specified via a text file.
 
-__TOC__
 
 # API keys
 
