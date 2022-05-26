@@ -54,3 +54,13 @@ The ExperienceService binds the ExperienceAPI service to the MirageXR applicatio
 |     http://activitystrea.ms/schema/1.0/complete      |     completed      |     activity   - completed        |
 |     http://activitystrea.ms/schema/1.0/start         |     started        |     step   - activated            |
 |     http://activitystrea.ms/schema/1.0/experience    |     experienced    |     step   - deactivated          |
+
+
+## xAPI Client Configuration
+To configure the connection to a Learning Record Store, the following is required:
+1. The LRS endpoint for statements.
+2. An authorisation token for the intended store (with the needed roles).
+3. The xAPI version. (We use 1.0.3)
+
+Currently the endpoint and version are configured [here](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/56ba34e6aaf1d35acdc8ccd4ead5e90f20869ca9/Assets/MirageXR/Common/Scripts/Services/MirageXRServiceBootstrapper.cs#L30).
+The auth token can be inputed through the Unity Inspector in [this](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/56ba34e6aaf1d35acdc8ccd4ead5e90f20869ca9/Assets/MirageXR%20xAPI%20Client.asset) file. To do it manually, change [this](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/56ba34e6aaf1d35acdc8ccd4ead5e90f20869ca9/Assets/MirageXR%20xAPI%20Client.asset#L15) line.
