@@ -156,19 +156,23 @@ First, we create a new ```SerializeField``` to which we assign the according edi
 [SerializeField] private GameObject characterAugmentationPrefab;
 ```
 
-Then add the new augmentation in ```listOfPois```.
+Then add the new augmentation in ```spareListOfAugmentations``` in the 
+We also need to declare the new augmentation primitive also to the editor subsystem in the [ActionEditor.cs](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Editor/BrandConfiguration.cs) class.
 
 ```C#
 #if UNITY_ANDROID || UNITY_IOS
 
-    private readonly string[] listOfPois = { "image", "video", "audio", "ghost", "label", "act", "vfx",  "model", "character", "pick&place", "image marker", "plugins" };
-
+    private readonly string[] spareListOfAugmentations = { "image", "video", "audio", "ghost", "label", "act", "vfx",  "model", "character", "pick&place", "image marker", "plugin" };
+    private const string augmentationsListFile = "MobileAugmentationListFile";
 #else
-
-    private readonly string[] listOfPois = { "image", "video", "audio", "ghost", "label", "act", "vfx", "model", "character", "pick&place", "image marker", "plugins", "drawing" };
-
+    private readonly string[] spareListOfAugmentations = { "image", "video", "audio", "ghost", "label", "act", "vfx", "model", "character", "pick&place", "image marker", "plugin", "drawing" };
+    private const string augmentationsListFile = "HololensAugmentationListFile";
 #endif
 ```
+
+Please note that it is possible to overwrite this setting using the configuration files [MobileAugmentationListFile.txt](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Resource/MobileAugmentationListFile.txt) and [HololensAugmentationListFile.txt](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Resource/HololensAugmentationListFile.txt). If this two non-tracked configuration files exist in your local branch, they define the subset of augmentations your local branch will build. To return to the default selection, simply delete these two files. These can also be conveniently ticked via the editor panel:
+
+![image](https://user-images.githubusercontent.com/183296/170689285-f5ecb728-5c2d-4566-a187-f175b4c0428c.png)
 
 Then we add according code segments for instantiating the augmentation, editing the augmentation, and disabling all editors:
 
