@@ -41,7 +41,9 @@ When you want to extend the augmentation types available, you will have to take 
 
 ## Register with Model, View, and Controller
 
-The new augmentation type needs to be added in several places: to the Data Model, the viewer classes for EditMode and PlayMode, 
+The new augmentation type needs to be added in several places: to the Data Model, the relevant classes for EditMode and PlayMode, and the relevant prefabs must be updated in the addressables mapping table[^1].
+
+[^1]: If this is not updated for each platform (!), the build will link against the cached prefab version, causing havoc.
 
 ### Register the new augmentation with the Data Model
 
