@@ -41,7 +41,7 @@ When you want to extend the augmentation types available, you will have to take 
 
 ## Register with Model, View, and Controller
 
-The new augmentation type needs to be added in several places: to the Data Model, the relevant classes for EditMode and PlayMode, and the relevant prefabs must be updated in the addressables mapping table. [^1]
+The new augmentation type needs to be added in several places: to the Data Model, the relevant classes for EditMode and PlayMode, and the relevant prefabs must be updated in the addressables mapping table[^1].
 
 [^1]: If this is not updated for each platform (!), the build will link against the cached prefab version, causing havoc.
 
@@ -261,9 +261,9 @@ This will soon to be replaced with the new class system, and the ActivityControl
 
 ### Editor Panel Prefab
 
-First, create the user interface for the editor and store this as a prefab:
+First, create the user interface for the editor and store this as a prefab.
 
-%% IMAGE MISSING %%
+
 
 This user interface is for the author and producer of a new learning experience. It will list all options that the user can set. 
 
