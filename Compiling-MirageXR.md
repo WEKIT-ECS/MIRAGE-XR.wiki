@@ -19,7 +19,9 @@ Terms and conditions of use can be specified via a text file.
 
 The development team has API keys that we share in the development. If you have been invited to contribute, you should have received these keys or should have been granted access. 
 
-* [Sketchfab](https://sketchfab.com/developers) API secret: now in the Unity credentials system, or alternatively to be placed into a file.
+* [Sketchfab](https://sketchfab.com/developers) The API id and secret need to be stored. This involves copying three files into this folder (which is in .gitignore and will not be syndicated!): ```/Assets/MirageXR/Common/Resources/Credentials'''. The three files are: ```SketchfabClient.asset''', ```SketchfabClient.json''', and ```SketchfabClientWithPassword.asset'''. Subsquently, the sketchfab data object and the sketchfab login with password data object need to be assigned:
+
+![sketchfab-setup](https://user-images.githubusercontent.com/183296/172896678-f5b5ea91-83c7-40a1-9352-96dd0d68723e.png)
 
 * IBM Watson: you need to put a non-tracked ibm-credentials.env file into the root folder to be able to build the natural language processing capabilities for the character models. You will need to add the API secret key credentials for the following IBM Watson services: Tone Analyzer, Assistant, Speech-to-text, Text-to-speech, and the language translator (optional) services. The file is listed below, just replace the %KEY% values with the according API secrets for each service provided by the IBM Watson dashboard.
 
