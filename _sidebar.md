@@ -9,6 +9,9 @@
 * [New Activity Manager](Activity-Manager)
 * [Tutorial Manager](Tutorial-Manager)
 
+**UI**
+* [New-UI-2.0](New UI 2.0)
+
 **Servers**
 * [Server Installation Guide](V-Server-Installation-Guide)
 
