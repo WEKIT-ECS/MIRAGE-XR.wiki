@@ -10,7 +10,7 @@
 * [Tutorial Manager](Tutorial-Manager)
 
 **UI**
-* [UI2](New UI 2.0)
+* [New UI 2.0](UI2)
 
 **Servers**
 * [Server Installation Guide](V-Server-Installation-Guide)
