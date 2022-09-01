@@ -25,6 +25,7 @@ Component-level documentation for:
   * [Drawing](Augmentations-Drawing)
 * [Tutorial Manager](Tutorial-Manager)
 * [Sharing with Orkestra](Sharing-with-Orkestra)
+* [New UI 2.0](UI2)
 
 Code Documentation (class-level, generated with DocFX by a CI pipeline):
 * https://wekit-ecs.pages.xr4all.eu/mirage-xr/api/Global.html
