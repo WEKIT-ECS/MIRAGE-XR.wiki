@@ -1,3 +1,6 @@
+** This wiki page has been moved to CONTRIBUTING.md in the root directory (as per GitHub community standards) **
+** The content of this page will soon be removed and a link will be set to the root file CONTRIBUTING.md **
+
 # Set up Git to Access this Gitlab Instance
 
 Create an SSH key according to [Gitlab's instructions](https://docs.gitlab.com/ee/ssh/) and add it to the Gitlab account. After that, you can pull from the repository and push changes using Git.
