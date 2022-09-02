@@ -1,5 +1,6 @@
 
 | **This wiki page has been moved to [CONTRIBUTING.md](../blob/develop/CONTRIBUTING.md) in the root directory (as per GitHub community standards)** |
+
 | **The content of this page will soon be removed and a link will be set to the root file CONTRIBUTING.md** |
 
 
