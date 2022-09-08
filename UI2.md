@@ -1,5 +1,7 @@
 ## # Dialog
 
+A class for displaying a dialog box. Animated.
+
 The `Dialog` can be accessed through the `RootView` instance.
 
 `RootView_v2.Instance.dialog`
