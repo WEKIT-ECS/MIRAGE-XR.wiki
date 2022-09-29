@@ -126,9 +126,27 @@ The `isWarning` parameter is used to highlight the answer choice.
 
 Can display an input box and two buttons.
 
-The description parameter will be displayed as placeholder.
+The `description` parameter will be displayed as **placeholder**.
 
 The `canBeClosedByOutTap` parameter indicates whether the window can be closed when clicked outside the dialog box boundary.
+
+
+```
+    RootView_v2.Instance.dialog.ShowBottomInputField(
+        "Bottom Multiline Dialog Test!",
+        "Description",
+        "Left", t => Debug.Log($"Item Left - click! Text: {t}"),
+        "Right", t => Debug.Log($"Item Right - click! Text: {t}"));
+        isCanBeClosedByOutTap);
+```
+
+```
+    public void ShowBottomInputField(string label, string description, string textLeft, Action<string> onClickLeft, string textRight, Action<string> onClickRight, bool canBeClosedByOutTap = false)
+    {
+        var contents = new List<DialogButtonContent> { new DialogButtonContent(textLeft, onClickLeft), new DialogButtonContent(textRight, onClickRight) };
+        Show(DialogType.BottomInputField, label, description, contents, canBeClosedByOutTap);
+    }
+```
 
 ![bottom_i](https://user-images.githubusercontent.com/20320355/193014226-c14f2664-b1eb-4eee-82ff-efd8733b8491.gif)
 
