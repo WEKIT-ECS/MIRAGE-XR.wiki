@@ -122,6 +122,16 @@ The `isWarning` parameter is used to highlight the answer choice.
 
 ![bottom_m](https://user-images.githubusercontent.com/20320355/189007065-41527fac-46bf-4bf7-946e-1117c4f6f8d0.gif)
 
+* **Bottom InputField**
+
+Can display an input box and two buttons.
+
+The description parameter will be displayed as placeholder.
+
+The `canBeClosedByOutTap` parameter indicates whether the window can be closed when clicked outside the dialog box boundary.
+
+![bottom_i](https://user-images.githubusercontent.com/20320355/193014226-c14f2664-b1eb-4eee-82ff-efd8733b8491.gif)
+
 You can see an example of `Dialog` operation in the `DialogTest` scene.
 
 ***
