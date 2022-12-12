@@ -24,6 +24,7 @@ Component-level documentation for:
   * [Plugin](Augmentations-Plugin)
   * [Drawing](Augmentations-Drawing)
 * [Tutorial Manager](Tutorial-Manager)
+* [Tutorial Manager UI](TutorialManager-dialogue-system)
 * [Sharing with Orkestra](Sharing-with-Orkestra)
 * [New UI 2.0](UI2)
 
