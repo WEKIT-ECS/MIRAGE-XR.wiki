@@ -48,7 +48,7 @@ Fetches a new activation file from Unity servers. This activation must be manual
 - script for translating unity specific NUnit.xml to JUnit.xml (may not be required anymore on github)
 - read coverage
 - this basis test is then executed for playmode and editmode
-- unused pipeline code for [DornyReports](Dorny Reports)
+- unused pipeline code for [Dorny Reports](DornyReports)
 
 ## build scripts
 
