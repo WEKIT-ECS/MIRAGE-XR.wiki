@@ -1,4 +1,4 @@
-The Experience Manager resides under [Common/Scripts/ExperienceAPI](https://github.com/WEKIT-ECS/MIRAGE-XR/master/Assets/MirageXR/Common/Scripts/ExperienceAPI) and conceptually consists of the ExperienceService and the [ExperienceAPI](https://rwth-acis.github.io/i5-Toolkit-for-Unity/upm/manual/Experience-API.html) service. The latter has now moved to the i5 toolkit and has been significantly extended.
+The Experience Manager resides under [Common/Scripts/ExperienceAPI](https://github.com/WEKIT-ECS/MIRAGE-XR/Assets/MirageXR/Common/Scripts/ExperienceAPI) and conceptually consists of the ExperienceService and the [ExperienceAPI](https://rwth-acis.github.io/i5-Toolkit-for-Unity/upm/manual/Experience-API.html) service. The latter has now moved to the i5 toolkit and has been significantly extended.
 
 The ExperienceService is responsible for the following:
 1. It is subscribing to the events that are of interest for xAPI logging.
