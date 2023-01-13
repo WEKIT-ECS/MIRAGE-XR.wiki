@@ -1,5 +1,10 @@
 The Experience Manager resides under [Common/Scripts/ExperienceAPI](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/tree/master/Assets/MirageXR/Common/Scripts/ExperienceAPI) and conceptually consists of the ExperienceService and the [ExperienceAPI](https://rwth-acis.github.io/i5-Toolkit-for-Unity/upm/manual/Experience-API.html) service. The latter has now moved to the i5 toolkit and has been significantly extended.
 
+The ExperienceService is responsible for the following:
+1. It is subscribing to the events that are of interest for xAPI logging.
+2. It is generating xAPI statements based on the events.
+3. It is sending the generated statements to the xAPI server.
+
 ## Calling the xAPI
 
 The ExperienceAPI service is a wrapper for logging users' behavioural traces, communicating with an ExperienceAPIclient, encapsulating its complexity to make the sending of xAPI statements as easy as possible.
