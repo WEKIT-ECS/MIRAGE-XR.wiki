@@ -60,6 +60,8 @@ To create a formal release on the master branch, add a Git tag to the latest com
 
 After a new release is created, if the preview builds show an incorrect version, i.e. they show the previous tag version, try merging the master branch into the develop branch. Do not change the app version in unity player settings from "$appVersion".
 
+[Here](https://github.com/WEKIT-ECS/MIRAGE-XR/wiki/Making-a-new-Changelog.md) are some instructions on how to generate a tab separated value file (for spreadsheet import) of all closed/merged pull requests and all closed issues.
+
 # Sprints
 
 Sprints are time frames in which a fixed set of tasks are implemented by the development team. At the beginning of a sprint, the scope of tasks are agreed upon in a meeting. Sprints have a fixed start and end date. This also means that the Scrum master moves all unfinished tasks to the next sprint at the end of a sprint and then closes the sprint.
