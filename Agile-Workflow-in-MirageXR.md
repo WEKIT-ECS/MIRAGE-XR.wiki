@@ -35,6 +35,8 @@ Provide clear commit messages which state exactly what you changed and why you c
 
 Code should be tested by the developer before posting a merge request. The absolut minimum are manual tests in the editor where you use the input simulation of the MRTK to navigate in the application. Preferrably, the feature should also be tested on the target device, too, before creating the merge request. For new features or new code, it would be awesome if you could already design them with unit tests in mind and create unit tests for your changes. Unit tests speed up the review process. Try to create unit tests during your implementation of a feature since it is difficult to add them to existing code at a later stage.
 
+TIP: If the Android build pipeline fails with a signing error (```UnityException: Can not sign the application```), just untick the "custom keystore" checkbox in player publishing settings, and the apk will be signed with an ad hoc development key!
+
 ## Create Merge Requests
 
 Once you completed the implementation of an issue, create a merge request that asks to merge your feature branch into the **develop** branch again. You can also reference the number of the original issue - it will create a link between the issue and the merge request which helps with transparency. When you create the merge request, the CI pipeline will check your work to make sure it compiles. We generally should only accept merge requests where the CI pipeline works.
