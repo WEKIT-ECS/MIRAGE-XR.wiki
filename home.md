@@ -1,6 +1,7 @@
 Development workflow documentation:
 
-* [Agile Workflow in MirageXR](Agile-Workflow-in-MirageXR)
+* [Agile Workflow in MirageXR](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/CONTRIBUTING.md)
+* OLD wiki page (retired):[Agile Workflow in MirageXR](Agile-Workflow-in-MirageXR)
 * [Compiling MirageXR](Compiling-MirageXR)
 * [Pipelines](CI-pipelines)
 
