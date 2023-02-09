@@ -1,5 +1,5 @@
 **Development Process**
-* [Agile Workflow](Agile-Workflow-in-MirageXR)
+* [Agile Workflow](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/CONTRIBUTING.md)
 * [Compiling](Compiling-MirageXR)
 * [Pipelines](CI-pipelines)
 
