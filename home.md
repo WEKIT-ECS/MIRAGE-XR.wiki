@@ -26,6 +26,7 @@ Component-level documentation for:
   * [Drawing](Augmentations-Drawing)
 * [Tutorial Manager](Tutorial-Manager)
 * [Tutorial Manager UI](TutorialManager-dialogue-system)
+* [Image Target Manager](ImageTargetManager)
 * [Sharing with Orkestra](Sharing-with-Orkestra)
 * [New UI 2.0](UI2)
 
