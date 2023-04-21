@@ -30,6 +30,10 @@ Component-level documentation for:
 * [Sharing with Orkestra](Sharing-with-Orkestra)
 * [New UI 2.0](UI2)
 
+Style guides:
+
+* [command line tools for gardening](cmd-gardening)
+
 Unfiltered thoughts:
 
 * [oldies but goldies: closed issue tickets that still have some relevance](Unfiltered-ideas)
