@@ -33,6 +33,9 @@ Component-level documentation for:
 Code Documentation (class-level, generated with DocFX by a CI pipeline):
 * https://wekit-ecs.pages.xr4all.eu/mirage-xr/api/Global.html
 
+Unfiltered thoughts
+* [oldies but goldies: closed issue tickets that still have some relevance](Unfiltered-ideas)
+
 V-Server Setup Documentation: 
 
 * [Installation Guide](V-Server-Installation-Guide)
