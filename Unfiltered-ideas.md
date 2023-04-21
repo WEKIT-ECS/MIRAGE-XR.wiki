@@ -8,3 +8,6 @@ Use human faces/bodies as task station anchor:
 * https://github.com/WEKIT-ECS/MIRAGE-XR/issues/221
 * https://github.com/WEKIT-ECS/MIRAGE-XR/issues/178
 * https://github.com/WEKIT-ECS/MIRAGE-XR/issues/175
+
+Room data:
+* https://github.com/WEKIT-ECS/MIRAGE-XR/issues/383
