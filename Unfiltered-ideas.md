@@ -18,3 +18,6 @@ Use cases:
 
 Collaboration and sharing:
 * https://github.com/WEKIT-ECS/MIRAGE-XR/issues/607
+
+xAPI:
+* https://github.com/WEKIT-ECS/MIRAGE-XR/issues/534
