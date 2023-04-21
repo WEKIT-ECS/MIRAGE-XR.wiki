@@ -11,3 +11,6 @@ Use human faces/bodies as task station anchor:
 
 Room data:
 * https://github.com/WEKIT-ECS/MIRAGE-XR/issues/383
+
+Use cases:
+* https://github.com/WEKIT-ECS/MIRAGE-XR/issues/370 (Forensics)
