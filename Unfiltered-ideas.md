@@ -14,3 +14,4 @@ Room data:
 
 Use cases:
 * https://github.com/WEKIT-ECS/MIRAGE-XR/issues/370 (Forensics)
+* https://github.com/WEKIT-ECS/MIRAGE-XR/issues/613 (Luvmi plugin)
