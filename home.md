@@ -30,10 +30,8 @@ Component-level documentation for:
 * [Sharing with Orkestra](Sharing-with-Orkestra)
 * [New UI 2.0](UI2)
 
-Code Documentation (class-level, generated with DocFX by a CI pipeline):
-* https://wekit-ecs.pages.xr4all.eu/mirage-xr/api/Global.html
+Unfiltered thoughts:
 
-Unfiltered thoughts
 * [oldies but goldies: closed issue tickets that still have some relevance](Unfiltered-ideas)
 
 V-Server Setup Documentation: 
