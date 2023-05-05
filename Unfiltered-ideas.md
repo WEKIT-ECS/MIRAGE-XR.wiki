@@ -21,3 +21,6 @@ Collaboration and sharing:
 
 xAPI:
 * https://github.com/WEKIT-ECS/MIRAGE-XR/issues/534
+
+Evaluation:
+* https://github.com/WEKIT-ECS/MIRAGE-XR/issues/312
