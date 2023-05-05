@@ -2,6 +2,7 @@ This page holds links to old issue tickets that turned out to be more difficult,
 
 AI mode related:
 * https://github.com/WEKIT-ECS/MIRAGE-XR/issues/245 (learn the dialogue)
+* https://github.com/WEKIT-ECS/MIRAGE-XR/issues/895 (dialogue injection via ARLEM)
 * https://github.com/WEKIT-ECS/MIRAGE-XR/issues/244 (whiteboard)
 
 Use human faces/bodies as task station anchor:
