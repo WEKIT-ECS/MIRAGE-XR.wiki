@@ -85,7 +85,7 @@ Moreover, there are asset mapping tables to be set up which allow reducing resou
 
 # End User License Agreement
 
-Terms of Use: The end user license agreement is stored in Assets/MirageXR/Resources/TermsOfUseDefault.txt and is filed in by the BrandConfiguration class.
+Terms of Use: The end user license agreement is stored in [Assets/MirageXR/Resources/TermsOfUseDefault.txt](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/master/Assets/MirageXR/Resources/TermsOfUseDefault.txt) and is filed in by the BrandConfiguration class.
 
 # Build
 
