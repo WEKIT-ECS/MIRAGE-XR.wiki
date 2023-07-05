@@ -50,16 +50,18 @@ LANGUAGE_TRANSLATOR_AUTH_TYPE=iam
 
 # Configure Corporate Design and Identity with the BrandManager
 
-MirageXR supports white-labelling. This is implemented via the [BrandManager](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/Assets/MirageXR/Player/Scripts/Managers/BrandManager.cs) class and the BrandConfiguration Editor window class, which determine key corporate design elements from settings in a configuration file. Most notably, this includes: app name,  version number, splash screen image, logo image, and a set of primary colours.
+MirageXR supports white-labelling. This is implemented via the [BrandManager](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/master/Assets/MirageXR/Player/Scripts/Managers/BrandManager.cs) class and the BrandConfiguration Editor window class, which determine key corporate design elements from settings in a configuration file. Most notably, this includes: app name, version number, splash screen image, logo image, a set of primary colours, servers set (Moodle, xAPI LRS), calibration marker file (both for screen and as printable PDF).
 
-These classes allow configuring all key UI elements centrally. The values are stored in Assets/MirageXR/Resources/MirageXRConfig.txt and will be filed in upon start of the app.
+These classes allow configuring all key UI elements centrally. The values are stored in [Assets/MirageXR/Resources/MirageXRConfig.txt](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/Assets/MirageXR/Resources/MirageXRConfig.txt) and will be filed in upon start of the app.
 
 ```C#
-companyName:WEKIT
+companyName:WEKIT ECS
 productName:MirageXR
+moodleUrl:learn.wekit-ecs.com
+xApiUrl:lrs.wekit-ecs.com/data/xAPI
 version:$appVersion
 splashScreen:Assets/MirageXR/Logo/wekit-logo-v7.png
-logo:Assets/MirageXR/Logo/wekit-logo-v7_620x620.png
+logo:Assets/MirageXR/Logo/wekit-logo-v7.png
 SplashBackgroundColor:#000000FF
 primaryColor:#2EC4B6FF
 secondaryColor:#FF9F1CFF
@@ -68,6 +70,8 @@ iconColor:#FFFFFFC8
 taskStationColor:#FF9F1CFF
 pathColor:#FFFFFFB5
 nextPathColor:#00FFE7C8
+calibrationMarker:Assets/MirageXR/Player/Resources/CalibrationImage/target.png
+pdfCalibrationMarker:Assets/MirageXR/Player/Resources/CalibrationImage/MirageXR_calibration_image_pdf.bytes
 ```
 
 # Assets Mapping Table
