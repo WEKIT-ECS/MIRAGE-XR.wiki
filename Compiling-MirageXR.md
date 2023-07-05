@@ -1,10 +1,14 @@
 Developers have to configure a few things before being able to compile, and there are some additional optional settings that are good to know about. 
 
-The system utilises several APIs which require API secrets to be configured. This includes IBM Watson and SketchFab.
+The system utilises several APIs which require API secrets to be configured. This includes IBM Watson and SketchFab. 
+
+```diff````
+If these are not configured, the character and the model augmentation will not work properly: characters cannot use AI mode and model search will not work.
+```
 
 The user interface and app presentation can be skinned via config files and mapping tables.
 
-Default server URLs can be changed.
+Default server URLs for learning management can be changed.
 
 Terms and conditions of use can be specified via a text file.
 
@@ -17,7 +21,11 @@ Terms and conditions of use can be specified via a text file.
 
 # API keys
 
-The development team has API keys that we share in the development. If you have been invited to contribute, you should have received these keys or should have been granted access. 
+The development team has API keys that we share in the development. 
+
+```diff````
+If you have been invited to contribute, you should have received these keys or should have been granted access. 
+```
 
 * SketchFab: The API id and secret need to be stored. To see how to generate these, see [API documentation](https://sketchfab.com/developers). You have to copy over three files you can obtain from the project team into this folder (which is in .gitignore and will not be syndicated!): ```/Assets/MirageXR/Common/Resources/Credentials```. The three files are: ```SketchfabClient.asset```, ```SketchfabClient.json```, and ```SketchfabClientWithPassword.asset```. Subsequently, the ```sketchfab data object``` and the ```sketchfab login with password data``` object need to be assigned:
 
@@ -50,7 +58,7 @@ LANGUAGE_TRANSLATOR_AUTH_TYPE=iam
 
 # Configure Corporate Design and Identity with the BrandManager
 
-MirageXR supports white-labelling. This is implemented via the [BrandManager](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/master/Assets/MirageXR/Player/Scripts/Managers/BrandManager.cs) class and the BrandConfiguration Editor window class, which determine key corporate design elements from settings in a configuration file. Most notably, this includes: app name, version number, splash screen image, logo image, a set of primary colours, servers set (Moodle, xAPI LRS), calibration marker file (both for screen and as printable PDF).
+MirageXR supports white labelling. This is implemented via the [BrandManager](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/master/Assets/MirageXR/Player/Scripts/Managers/BrandManager.cs) class and the BrandConfiguration Editor window class, which determine key corporate design elements from settings in a configuration file. Most notably, this includes: app name, version number, splash screen image, logo image, a set of primary colours, servers set (Moodle, xAPI LRS), calibration marker file (both for screen and as printable PDF).
 
 These classes allow configuring all key UI elements centrally. The values are stored in [Assets/MirageXR/Resources/MirageXRConfig.txt](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/Assets/MirageXR/Resources/MirageXRConfig.txt) and will be filed in upon start of the app.
 
