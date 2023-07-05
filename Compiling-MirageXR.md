@@ -80,6 +80,8 @@ Moreover, there are asset mapping tables to be set up which allow reducing resou
 
 # Default servers
 
+The servers are set via the BrandManager (see above). This includes:
+
 * xAPI: The learning record store URL (LRS URL) is set in MirageXRServiceBootstrapper.cs
 * LMS: The URL to Moodle is set
 
