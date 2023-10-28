@@ -2,9 +2,7 @@ Developers have to configure a few things before being able to compile, and ther
 
 The system utilises several APIs which require API secrets to be configured. This includes IBM Watson and SketchFab. 
 
-```diff````
 If these are not configured, the character and the model augmentation will not work properly: characters cannot use AI mode and model search will not work.
-```
 
 The user interface and app presentation can be skinned via config files and mapping tables.
 
