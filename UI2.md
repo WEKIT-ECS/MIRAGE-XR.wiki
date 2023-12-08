@@ -1,17 +1,18 @@
 ## # Dialog
 
-A class for displaying a dialog box. Animated.
+A class for displaying an (animated) dialogue box.
 
-The `Dialog` can be accessed through the `RootView` instance.
+The `Dialog` instance can be accessed via the `RootView` instance.
 
 `RootView_v2.Instance.dialog`
 
-`Dialog` has three different forms of display:
+There are three display options for `Dialog`:
+
 * **Middle**
 
-Can display a **description** and has a **close button**, but has only **two choices**.
+Displays **title** and **description**, has a **close button**, offers only **two choices**.
 
-The `canBeClosedByOutTap` parameter indicates whether the window can be closed when clicked outside the dialog box boundary.
+The `canBeClosedByOutTap` parameter indicates whether the window can be closed when tapping outside the dialogue box boundary.
 
 ```
     RootView_v2.Instance.dialog.ShowMiddle(
@@ -21,6 +22,8 @@ The `canBeClosedByOutTap` parameter indicates whether the window can be closed w
         "Right", () => Debug.Log("Right - click!"),
         isCanBeClosedByOutTap);
 ```
+
+This is how it is implemented:
 
 ```
     public void ShowMiddle(string label, string description, string textLeft, Action onClickLeft, string textRight, Action onClickRight, bool canBeClosedByOutTap = true)
@@ -34,9 +37,9 @@ The `canBeClosedByOutTap` parameter indicates whether the window can be closed w
 
 * **Middle Multiline**
 
-Can display **multiple answer choices** and **highlight them**, but does not have a **close button** and **description**.
+Displays **multiple choices** and **highlights them**, but does not have a **close button** nor **description**.
 
-The `canBeClosedByOutTap` parameter indicates whether the window can be closed when clicked outside the dialog box boundary.
+The `canBeClosedByOutTap` parameter indicates whether the window can be closed when clicking outside the dialogue box boundary.
 
 The `isWarning` parameter is used to highlight the answer choice.
 ```
@@ -47,6 +50,8 @@ The `isWarning` parameter is used to highlight the answer choice.
         ("Item 2", () => Debug.Log("Item 2 - click!"), false),
         ("Item 3", () => Debug.Log("Item 3 - click!"), true));
 ```
+
+This is how it is implemented:
 
 ```
     public void ShowMiddleMultiline(string label, params (string text, Action onClick, bool isWarning)[] buttonContents)
@@ -78,9 +83,9 @@ The `isWarning` parameter is used to highlight the answer choice.
 
 * **Bottom Multiline**
 
-Can display **multiple answer choices** and **highlight them**, but does not have a **description**.
+Display **multiple choices** and **highlights them**, but does not have a **description**.
 
-The `canBeClosedByOutTap` parameter indicates whether the window can be closed when clicked outside the dialog box boundary.
+The `canBeClosedByOutTap` parameter indicates whether the window can be closed when clicking outside the dialogue box boundary.
 
 The `isWarning` parameter is used to highlight the answer choice.
 
@@ -93,6 +98,8 @@ The `isWarning` parameter is used to highlight the answer choice.
         ("Item 3", () => Debug.Log("Item 3 - click!"), true),
         ("Item 4", () => Debug.Log("Item 4 - click!"), true));
 ```
+
+This is how it is implemented:
 
 ```
     public void ShowBottomMultiline(string label, params (string text, Action onClick, bool isWarning)[] buttonContents)
@@ -124,12 +131,11 @@ The `isWarning` parameter is used to highlight the answer choice.
 
 * **Bottom InputField**
 
-Can display an input box and two buttons.
+Display an input box and two buttons in a bottom curtain.
 
 The `description` parameter will be displayed as **placeholder**.
 
-The `canBeClosedByOutTap` parameter indicates whether the window can be closed when clicked outside the dialog box boundary.
-
+The `canBeClosedByOutTap` parameter indicates whether the window can be closed when clicking outside the dialogue box boundary.
 
 ```
     RootView_v2.Instance.dialog.ShowBottomInputField(
@@ -139,6 +145,8 @@ The `canBeClosedByOutTap` parameter indicates whether the window can be closed w
         "Right", t => Debug.Log($"Item Right - click! Text: {t}"));
         isCanBeClosedByOutTap);
 ```
+
+This is how it is implemented:
 
 ```
     public void ShowBottomInputField(string label, string description, string textLeft, Action<string> onClickLeft, string textRight, Action<string> onClickRight, bool canBeClosedByOutTap = false)
