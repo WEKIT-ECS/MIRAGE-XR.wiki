@@ -1,4 +1,4 @@
-## # `ExceptionManager`: Global notification of exceptions, publishing to Sentry.io
+## `ExceptionManager`: Global notification of exceptions, publishing to Sentry.io
 
 The `ExceptionManager` class registers in `Awake()` a hook to method `LogCaughtException` for Application.logMessageReceived, capturing error exceptions (including Null Reference, Divide by Zero, Out of Memory, Index Out of Range):
 
