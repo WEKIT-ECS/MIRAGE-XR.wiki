@@ -6,7 +6,7 @@ The `ExceptionManager` class registers in `Awake()` a hook to method `LogCaughtE
    Application.logMessageReceived += LogCaughtException;
 ```
 
-It then uses the (Sentry Unity lite)[https://github.com/getsentry/sentry-unity-lite/] implementation version 1.0.4 (MIT License, thus included) to notify the online performance monitoring tool Sentry.io to log the error that appeared so as to inform the development team:
+It then uses the [Sentry Unity lite](https://github.com/getsentry/sentry-unity-lite/) implementation version 1.0.4 (MIT License, thus included) to notify the online performance monitoring tool [Sentry.io](https://wekit-ecs.sentry.io/issues/) to log the error that appeared, so as to inform the development team:
 
 ```
    SentrySdk.CaptureMessage("ExceptionManager: ["+logType+"]" + logText + ", trace: " + stackTrace);
