@@ -8,6 +8,7 @@
 * [Experience Manager](Experience-Manager)
 * [New Activity Manager](Activity-Manager)
 * [Tutorial Manager](Tutorial-Manager)
+* [Exception Manager](ExceptionManager)
 
 **UI**
 * [New UI 2.0](UI2)
