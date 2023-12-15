@@ -24,7 +24,8 @@ These are the key events used in MirageXR, ordered by when they appear.
 |```ActivityUploadButtonClicked()```|User pressed publish to cloud button||
 |```OnEditModeChanged(bool editModeActive)```|User switched between edit mode and view mode||
 |```OnEditorUnloaded()```|Editor successfully unloaded|Is this ever called? Just before player loads?|
-|----------------|----------------|-------|
+
+
 |Player Events         |Description     | Comment |
 |----------------|----------------|-------|
 |```ViewSelectorClicked()```||Is this 'open activity to /view/'?
