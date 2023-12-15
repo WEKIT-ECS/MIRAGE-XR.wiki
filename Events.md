@@ -1,6 +1,6 @@
 ## # Key Events
 
-These are the key events used in MirageXR
+These are the key events used in MirageXR, ordered by when they appear.
 
 |Recorder Events           |Description     | Comment |
 |----------------|----------------|-------|
