@@ -4,6 +4,7 @@
 * [Pipelines](CI-pipelines)
 
 **Code**
+* [Events](Events)
 * [Augmentations](Augmentations)
 * [Experience Manager](Experience-Manager)
 * [New Activity Manager](Activity-Manager)
