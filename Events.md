@@ -2,7 +2,7 @@
 
 These are the key events used in MirageXR
 
-|Event           |Description     | Comment |
+|Recorder Events           |Description     | Comment |
 |----------------|----------------|-------|
 |```NewActivityCreationButtonPressed()```|User pressed the '+' button for adding a new activity||
 |```OnEditorLoaded()```|Loading of the editor has finished||
@@ -24,7 +24,9 @@ These are the key events used in MirageXR
 |```ActivityUploadButtonClicked()```|User pressed publish to cloud button||
 |```OnEditModeChanged(bool editModeActive)```|User switched between edit mode and view mode||
 |```OnEditorUnloaded()```|Editor successfully unloaded|Is this ever called? Just before player loads?|
-
+|----------------|----------------|-------|
+|Player Events         |Description     | Comment |
+|----------------|----------------|-------|
 |```ViewSelectorClicked()```||Is this 'open activity to /view/'?
 |```OnWorkplaceLoaded()```|Loading of the workplace data model successfully concluded||
 |```OnActivityLoadedStamp()```|Loading of activity data model successfully concluded||
