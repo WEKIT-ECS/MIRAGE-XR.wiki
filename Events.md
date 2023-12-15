@@ -1,6 +1,6 @@
-## # Key Events
+### Key Events in the Editor
 
-These are the key events used in MirageXR, ordered by when they appear.
+These are the key events used in MirageXR for the editor, ordered by when they appear.
 
 |Recorder Events           |Description     | Comment |
 |----------------|----------------|-------|
@@ -25,6 +25,9 @@ These are the key events used in MirageXR, ordered by when they appear.
 |```OnEditModeChanged(bool editModeActive)```|User switched between edit mode and view mode||
 |```OnEditorUnloaded()```|Editor successfully unloaded|Is this ever called? Just before player loads?|
 
+### Key Events in the viewer
+
+These are the key events used in MirageXR for the viewer, ordered by when they appear.
 
 |Player Events         |Description     | Comment |
 |----------------|----------------|-------|
