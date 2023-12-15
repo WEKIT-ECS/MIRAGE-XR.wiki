@@ -3,7 +3,7 @@
 * [Compiling](Compiling-MirageXR)
 * [Pipelines](CI-pipelines)
 
-**Code**
+**Functional logic**
 * [Events](Events)
 * [Augmentations](Augmentations)
 * [Experience Manager](Experience-Manager)
