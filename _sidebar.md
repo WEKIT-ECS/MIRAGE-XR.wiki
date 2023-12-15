@@ -11,7 +11,7 @@
 * [Tutorial Manager](Tutorial-Manager)
 * [Exception Manager](ExceptionManager)
 
-**UI**
+**User Interface**
 * [New UI 2.0](UI2)
 
 **Servers**
