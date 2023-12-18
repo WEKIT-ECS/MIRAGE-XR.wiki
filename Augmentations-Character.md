@@ -49,5 +49,5 @@ Select the WatsonServices gameobject:
 Select OpenAI instead of Watson from the AI dropdown:
 ![image](https://github.com/WEKIT-ECS/MIRAGE-XR/assets/183296/9821a6ac-d5da-4bbd-9417-f5087bfee435)
 
-[!IMPORTANT]  
+> [!IMPORTANT]  
 Don't forget to place the ```.openai``` credentials file into the root folder of the Unity project.
