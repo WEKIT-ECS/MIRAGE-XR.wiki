@@ -7,9 +7,9 @@ in all action steps.
 
 ![character_settings](uploads/2759d3e1d72332bbe186a4b70f1e5027/character_settings.jpg)
 
-## Save and load
+## Data Model
 
-All settings for all steps will be saved in a separate JSON data file in the "characterinfo" folder of the activity. Each character will create a separate JSON data file in this folder with the character augmentation (poi) id as file name. 
+All settings for all steps will be saved in a separate JSON data file in the ```characterinfo``` folder of the activity. Each character augmentation has a separate JSON data file in this folder, using the character augmentation (poi) ID as file name.
 
 At the start of each step, a method "ParseCharacters" is called, loading the character and its settings for that step.
 
@@ -21,13 +21,13 @@ Some character behaviours come into action only in PlayMode. For example, only i
 
 ## Classes
 
-1. CharacterAugmentation: Create the character and the first node. Common methods with other augmentations are implemented here.
+```CharacterAugmentation```: Create the character and the first node. Common methods with other augmentations are implemented here.
 
-2. CharacterController: Responsible for all behaviours and also loading and saving the data. This is the main class of the characters.
+```CharacterController```: Responsible for all behaviours and also loading and saving the data. This is the main class of the characters.
 
-3. Destination: Control the path nodes. Each node has a destination component attached.
+```Destination```: Control the path nodes. Each node has a destination component attached.
 
-4. CharacterSettings: Holds the character settings
+```CharacterSettings```: Holds the character settings
 
 ## AI mode
 
