@@ -28,3 +28,26 @@ Some character behaviours come into action only in PlayMode. For example, only i
 3. Destination: Control the path nodes. Each node has a destination component attached.
 
 4. CharacterSettings: Holds the character settings
+
+## AI mode
+
+The AI mode is using the following [services](https://github.com/WEKIT-ECS/MIRAGE-XR/tree/develop/Assets/MirageXR/Services/IBM-Watson):
+* DialogueService.cs (IBM Watson and OpenAI chatGPT wrapper)
+* SpeechInputService.cs (IBM Watson wrapper)
+* SpeechOutputService.cs (IBM Watson wrapper)
+* it currently does not use LangTransService.cs (IBM Watson machine translation)
+* and there is a rudimentary implementation for user profile extraction and an example of a decision tree implemented (UserProfile.cs and ExerciseController)
+
+To change the service from IBM Watson to OpenAI chatGPT:
+
+Open the IBMWatsonAssistant.prefab:
+![image](https://github.com/WEKIT-ECS/MIRAGE-XR/assets/183296/b72e2238-0f46-406e-8889-9b09551c5581)
+
+Select the WatsonServices gameobject:
+![image](https://github.com/WEKIT-ECS/MIRAGE-XR/assets/183296/fe620458-8eaa-4c39-8ac5-1120ceb24840)
+
+Select OpenAI instead of Watson from the AI dropdown:
+![image](https://github.com/WEKIT-ECS/MIRAGE-XR/assets/183296/9821a6ac-d5da-4bbd-9417-f5087bfee435)
+
+[!IMPORTANT]  
+Don't forget to place the ```.openai``` credentials file into the root folder of the Unity project.
