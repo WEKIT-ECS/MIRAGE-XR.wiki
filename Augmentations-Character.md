@@ -51,3 +51,4 @@ Select OpenAI instead of Watson from the AI dropdown:
 
 > [!IMPORTANT]  
 Don't forget to place the ```.openai``` credentials file into the root folder of the Unity project.
+Don't forget to place the ```ibm-credentials.env``` credentials file into the root folder of the Unity project.
