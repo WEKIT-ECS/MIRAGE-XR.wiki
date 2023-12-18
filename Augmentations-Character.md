@@ -1,4 +1,4 @@
-# Character Augmentation
+### Character Augmentation
 
 Character augmentation allows the user to create an intelligent avatar 
 which can do different behaviors including following a path or the player, 
