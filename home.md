@@ -19,7 +19,7 @@ Component-level documentation for:
   * [Visual Effects](Augmentations-Vfx)
   * [Action Glyphs](Augmentations-Act)
   * [3D Model](Augmentations-Model)
-  * [Character](Augmentations:-Character)
+  * [Character](Augmentations\:-Character)
   * [Pick & Place](Augmentations-Pickandplace)
   * [Image Marker](Augmentations-Imagemarker)
   * [Plugin](Augmentations-Plugin)
