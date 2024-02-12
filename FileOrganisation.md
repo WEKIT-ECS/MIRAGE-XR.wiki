@@ -27,7 +27,6 @@ We also need to pay attention when renaming the folders as some need to have spe
 | Tests |  |
 | Tiltbrush |  |
 | Tutorial |  |
-|----|----|
 
 
 # old files are now relocated as follows
