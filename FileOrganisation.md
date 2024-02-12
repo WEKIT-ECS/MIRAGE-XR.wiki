@@ -1,16 +1,33 @@
 # Top-level structure
 
-* Scenes
-* Config
-* Content-types
-* General-media
-* Logo
-* Managers
-* Services
-* Data-model
-* Tests
-* Controllers
-* Tutorial
+The Editor folder is also a bit ambiguous as Unity also uses this special name.
+
+One thing that we need to be careful about is the placement of the asmdef files as they determine into which DLL the script is compiled. All scripts in the same folder as the asmdef file or in child folders are grouped together for the compilation.
+
+We also need to pay attention when renaming the folders as some need to have special names for Unity to pick them up. For instance, objects in a Resources folder are loadable by script with a special method but these assets are also always compiled into the build, no matter whether we use them or not. So, we should evaluate whether assets which are currently in a Resources folder actually need to be in it. The ones which are still used can be put into a subfolder called Resources somewhere within the reorganized structure. The other assets can be put directly into the reorganized structure. This means that a distinction is required for the contents for Common/Resources and Player/Resources.
+
++---------------+---------------+
+| Common |  |
+| Config |  |
+| ContentTypes |  |
+| Controllers |  |
+| DataModel |  |
+| Design |  |
+| GeneralMedia |  |
+| Logo |  |
+| Managers |  |
+| Player |  |
+| Prefabs |  |
+| Resources |  |
+| Scenes |  |
+| Scripts |  |
+| Search |  |
+| Services |  |
+| Tests |  |
+| Tiltbrush |  |
+| Tutorial |  |
++---------------+---------------+
+
 
 # old files are now relocated as follows
 
