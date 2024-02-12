@@ -1,4 +1,4 @@
-** Top-level structure **
+# Top-level structure
 
 * Scenes
 * Config
@@ -12,7 +12,8 @@
 * Controllers
 * Tutorial
 
-** old files are now relocated as follows **
+# old files are now relocated as follows
+
 
 editor/icons -> logo/app-icons
 editor/* -> config
