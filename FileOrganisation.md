@@ -29,7 +29,7 @@ We paid close attention to renaming folders, as some need to have special names 
 
 # old files are now relocated as follows
 
-
+```
 editor/icons -> logo/app-icons
 editor/* -> config
 editor/Logo -> logo/app-icons (consider renaming files to specify whether hololens or ios or android)
@@ -101,3 +101,4 @@ Players/Scripts/Utilities/MeasureTool.cs -> content type glyph folder
 Players/Scripts/Tutorial -> tutorial
 Players/Scripts/ARfoundation -> managers/calibration
 Players/Scripts/Managers/BrandCustomizer.cs and BrandManager.cs -> config/
+```
