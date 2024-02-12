@@ -6,7 +6,9 @@ One thing that we need to be careful about is the placement of the asmdef files 
 
 We also need to pay attention when renaming the folders as some need to have special names for Unity to pick them up. For instance, objects in a Resources folder are loadable by script with a special method but these assets are also always compiled into the build, no matter whether we use them or not. So, we should evaluate whether assets which are currently in a Resources folder actually need to be in it. The ones which are still used can be put into a subfolder called Resources somewhere within the reorganized structure. The other assets can be put directly into the reorganized structure. This means that a distinction is required for the contents for Common/Resources and Player/Resources.
 
-+---------------+---------------+
+|----|----|
+| File | Description |
+|----|----|
 | Common |  |
 | Config |  |
 | ContentTypes |  |
@@ -26,7 +28,7 @@ We also need to pay attention when renaming the folders as some need to have spe
 | Tests |  |
 | Tiltbrush |  |
 | Tutorial |  |
-+---------------+---------------+
+|----|----|
 
 
 # old files are now relocated as follows
