@@ -20,7 +20,9 @@ Terms and conditions of use can be specified via a text file.
 # API keys
 
 > [!CAUTION]
-> The development team has API keys that we share in the development. If you have been invited to contribute, you should have received these keys or should have been granted access. 
+> For all APIs to work when compiling, you will require the keys to be set up accordingly. If you have been invited to contribute, you should have received these keys as files, or should have been granted access to the files. 
+
+The API keys need to be set up as follows:
 
 * SketchFab: The API id and secret need to be stored. To see how to generate these, see [API documentation](https://sketchfab.com/developers). You have to copy over three files you can obtain from the project team into this folder (which is in .gitignore and will not be syndicated!): ```/Assets/MirageXR/Common/Resources/Credentials```. The three files are: ```SketchfabClient.asset```, ```SketchfabClient.json```, and ```SketchfabClientWithPassword.asset```. Subsequently, the ```sketchfab data object``` and the ```sketchfab login with password data``` object need to be assigned: ![sketchfab-setup](https://user-images.githubusercontent.com/183296/172896678-f5b5ea91-83c7-40a1-9352-96dd0d68723e.png)
 
