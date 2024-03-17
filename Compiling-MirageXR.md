@@ -52,6 +52,14 @@ LANGUAGE_TRANSLATOR_URL=https://api.eu-gb.language-translator.watson.cloud.ibm.c
 LANGUAGE_TRANSLATOR_AUTH_TYPE=iam
 ```
 
+* OpenAI: place file openai.txt into the folder Assets/Resources/ folder which contains the following
+
+```
+OPENAI_KEY=
+OPENAI_API_KEY=
+OPENAI_ORGANIZATION=
+```
+
 # Configure Corporate Design and Identity with the BrandManager
 
 MirageXR supports white labelling. This is implemented via the [BrandManager](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/master/Assets/MirageXR/Player/Scripts/Managers/BrandManager.cs) class and the BrandConfiguration Editor window class, which determine key corporate design elements from settings in a configuration file. Most notably, this includes: app name, version number, splash screen image, logo image, a set of primary colours, servers set (Moodle, xAPI LRS), calibration marker file (both for screen and as printable PDF).
