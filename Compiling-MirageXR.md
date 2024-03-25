@@ -58,7 +58,7 @@ OPENAI_API_KEY=
 OPENAI_ORGANIZATION=
 ```
 
-* Sentry: place the SentryOptions.asset into the folder Assets/Resources/Sentry/
+* Sentry: place the SentryOptions.asset into the folder Assets/Resources/Sentry/ so that the settings are loaded correctly. If you are creating the Sentry configuration by hand, make sure you set a valid DSN and turn off debug logging, so that no in-editor error messages get tracked through to Sentry.
 
 # Configure Corporate Design and Identity with the BrandManager
 
