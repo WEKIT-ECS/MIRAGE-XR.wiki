@@ -59,9 +59,12 @@ OPENAI_ORGANIZATION=
 ```
 
 * Sentry: place the `SentryOptions.asset` into the folder `Assets/Resources/Sentry/` so that the settings are loaded correctly. If you are creating the Sentry configuration by hand, make sure you set a valid DSN and turn off debug logging, so that no in-editor error messages get tracked through to Sentry. Once the file has been added, you can check that its settings were correctly read by opening `Tools>Sentry` - if this shows a DSN, then Sentry is correctly configured:
+
 ![sentry-dsn](https://github.com/WEKIT-ECS/MIRAGE-XR/assets/183296/04c866f6-8f52-4bdc-8ccc-871963a791f5)
 
-* Sentry client token: Place the file `SentryCliOptions.asset` into the folder `Assets/Plugins/Sentry/`. It seems that you could potentially do a lot with the auth token, depending on the allowed scopes that were checked when generating it, e.g., changing settings in the workspace or reading the error logs (see also https://github.com/expo/sentry-expo/issues/321#issuecomment-1464335081). We therefore have excluded this file as well via the .gitignore and you will have to place it as `Assets/Plugins/Sentry/SentryCliOptions.asset` manually. Once the file has been added, you can validate that its settings were correctly read by opening `Tools>Sentry` and checking if it shows an Auth token: ![sentry-authtoken](https://github.com/WEKIT-ECS/MIRAGE-XR/assets/183296/bfffd45a-42ec-4a20-96b0-8b357cb5e41e)
+* Sentry client token: Place the file `SentryCliOptions.asset` into the folder `Assets/Plugins/Sentry/`. It seems that you could potentially do a lot with the auth token, depending on the allowed scopes that were checked when generating it, e.g., changing settings in the workspace or reading the error logs (see also https://github.com/expo/sentry-expo/issues/321#issuecomment-1464335081). We therefore have excluded this file as well via the .gitignore and you will have to place it as `Assets/Plugins/Sentry/SentryCliOptions.asset` manually. Once the file has been added, you can validate that its settings were correctly read by opening `Tools>Sentry` and checking if it shows an Auth token: 
+
+![sentry-authtoken](https://github.com/WEKIT-ECS/MIRAGE-XR/assets/183296/bfffd45a-42ec-4a20-96b0-8b357cb5e41e)
 
 
 # Configure Corporate Design and Identity with the BrandManager
