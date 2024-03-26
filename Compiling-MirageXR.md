@@ -60,6 +60,8 @@ OPENAI_ORGANIZATION=
 
 * Sentry: place the `SentryOptions.asset` into the folder `Assets/Resources/Sentry/` so that the settings are loaded correctly. If you are creating the Sentry configuration by hand, make sure you set a valid DSN and turn off debug logging, so that no in-editor error messages get tracked through to Sentry.
 
+* Sentry client token: It seems that you could potentially do a lot with the auth token, depending on the allowed scopes that were checked when generating it, e.g., changing settings in the workspace or reading the error logs (see also https://github.com/expo/sentry-expo/issues/321#issuecomment-1464335081). You will have to place the `Assets/Plugins/Sentry/SentryCliOptions.asset` file again manually into its folder.
+
 # Configure Corporate Design and Identity with the BrandManager
 
 MirageXR supports white labelling. This is implemented via the [BrandManager](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/master/Assets/MirageXR/Player/Scripts/Managers/BrandManager.cs) class and the BrandConfiguration Editor window class, which determine key corporate design elements from settings in a configuration file. Most notably, this includes: app name, version number, splash screen image, logo image, a set of primary colours, servers set (Moodle, xAPI LRS), calibration marker file (both for screen and as printable PDF).
