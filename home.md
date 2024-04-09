@@ -1,10 +1,12 @@
-Development workflow documentation:
+# MirageXR
+
+## Development workflow documentation:
 
 * [Agile Workflow in MirageXR](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/CONTRIBUTING.md)
 * [Compiling MirageXR](Compiling-MirageXR)
 * [Pipelines](CI-pipelines)
 
-Component-level documentation for:
+## Component-level documentation for:
 
 * [Activity Manager](Activity-Manager)
 * [Experience Manager](Experience-Manager)
@@ -29,14 +31,14 @@ Component-level documentation for:
 * [Sharing with Orkestra](Sharing-with-Orkestra)
 * [New UI 2.0](UI2)
 
-Style guides:
+## Code Sanitizing and Maintenance:
 
-* [Tools for Code Santizing and Maintenance](cmd-gardening)
+* [Tools for Code Sanitizing and Maintenance](cmd-gardening)
 
-Unfiltered thoughts:
+## Unfiltered thoughts:
 
 * [oldies but goldies: closed issue tickets that still have some relevance](Unfiltered-ideas)
 
-V-Server Setup Documentation: 
+## Complementary server setup
 
 * [Installation Guide](V-Server-Installation-Guide)
