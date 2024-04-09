@@ -16,8 +16,11 @@ The big report is available via `Tools > Dependencies Hunter`.
 
 ## Find soon to be deprecated legacy code (and other)
 
-Find all occurrences of:
-```git grep -n GameObject.Find```
+Find all occurrences of `GameObject.Find`:
+
+```
+git grep -n GameObject.Find
+```
 
 ## Some Stats
 
