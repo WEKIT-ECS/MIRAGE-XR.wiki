@@ -40,6 +40,9 @@ Fetches the last tag from git and then appends the commit number as minor releas
 
 ## activation
 
+> [!WARNING]  
+> Activation is now handled in a different way by Unity and the games-ci actions. Essentially, you fetch the .ulf file from your desktop UnityHub and place them into the github secrets.
+
 Fetches a new activation file from Unity servers. This activation must be manually executed by going to Actions > Select one of the two activation workflows > run (on the develop branch). This will produce a license activation file (a zip file containing a .alf file). The unzipped .alf file must be uploaded here: [https://license.unity3d.com/manual](https://license.unity3d.com/manual), which then allows to download a .ulf file. The content of the .ulf file then must be stored into the Action secrets (Settings > Secrets > Actions).
 
 ## tests
