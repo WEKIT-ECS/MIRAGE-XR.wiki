@@ -1,4 +1,4 @@
-The pipelines for continuous integration (CI) are stored in two places: the [CI YAML script](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/blob/master/.gitlab-ci.yml) in the root and additional scripts in the [ci folder](https://platform.xr4all.eu/wekit-ecs/mirage-xr/-/tree/master/ci).
+The pipelines for continuous integration (CI) are stored in two places: the [ci yaml script](https://github.com/WEKIT-ECS/MIRAGE-XR/tree/develop/.github/workflows) in the root and additional scripts in the [ci folder with additional batch and shell scripts](https://github.com/WEKIT-ECS/MIRAGE-XR/tree/develop/ci).
 
 For the migration: There are GitHub native actions available for many of the below scripts, which should allow doing this already.
 
