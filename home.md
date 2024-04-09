@@ -32,7 +32,7 @@ Component-level documentation for:
 
 Style guides:
 
-* [command line tools for gardening](cmd-gardening)
+* [Tools for Code Santizing and Maintenance](cmd-gardening)
 
 Unfiltered thoughts:
 
