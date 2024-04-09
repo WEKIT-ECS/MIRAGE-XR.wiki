@@ -39,6 +39,6 @@
 
 * [oldies but goldies: closed issue tickets that still have some relevance](Unfiltered-ideas)
 
-## Complementary server setup
+## Complementary Server Setup
 
 * [Installation Guide](V-Server-Installation-Guide)
