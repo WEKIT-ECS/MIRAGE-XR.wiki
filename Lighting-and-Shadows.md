@@ -10,4 +10,4 @@ The `FakeFloor` prefab has now a new material for the mesh, `PlaneWithShadows`, 
 
 Shadows are configured in both the directional light GameObject settings, settings shadows to `hard`.
 
-Additionally, the `Universal Render Pipeline Asset` prefab has been configured to set the `Max Distance` to 10, the smallest value that had a reasonable amount of shadows for the given lighting conditions.
+Additionally, the `Universal Render Pipeline Asset` prefab has been configured to set the `Max Distance` to 5, the smallest value that had a reasonable amount of shadows for the given lighting conditions.
