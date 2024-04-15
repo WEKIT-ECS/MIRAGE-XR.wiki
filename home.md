@@ -10,7 +10,7 @@
 
 * [Activity Manager](Activity-Manager)
 * [Experience Manager](Experience-Manager)
-* [Lighting and Shadows] (Lighting-and-Shadows)
+* [Lighting-and-Shadows] (Lighting and Shadows)
 * [Workplaces](Workplaces)
 * [Augmentations](Augmentations)
   * [Audio](Augmentations-Audio)
