@@ -6,7 +6,7 @@ There are two lights in the scene:
 
 # Shadows
 
-The `FakeFloor` prefab has now a new material for the mesh, `PlaneWithShadows`, which uses the shader `Shader Graphs/ARURPShadowReceiver`.
+The `FakeFloor` prefab has now a new material for the mesh, `PlaneWithShadows`, which uses the shader `Shader Graphs/ARURPShadowReceiver` from the directory `Assets/MirageXR/Managers/Shadows/`.
 
 Shadows are configured in both the directional light GameObject settings, settings shadows to `hard`.
 
