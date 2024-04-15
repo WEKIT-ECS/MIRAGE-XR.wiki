@@ -10,7 +10,7 @@
 
 * [Activity Manager](Activity-Manager)
 * [Experience Manager](Experience-Manager)
-* [Lighting and Shadows] (https://github.com/WEKIT-ECS/MIRAGE-XR/wiki/Lighting-and-Shadows)
+* [Lighting and Shadows](https://github.com/WEKIT-ECS/MIRAGE-XR/wiki/Lighting-and-Shadows)
 * [Workplaces](Workplaces)
 * [Augmentations](Augmentations)
   * [Audio](Augmentations-Audio)
