@@ -1,5 +1,7 @@
 # MirageXR
 
+MirageXR is an experience engine built for creating and executing AR learning experience models. The overarching working principle is that of author > serialize > transmit > deserialise > play. One user authors an AR learning experience, an activity consisting of action steps, their augmentations, and the logic how these unveil in the real world. This experience is serialised into IEEE P1589-2020, ARLEM, and transmitted to a server back-end, Moodle. Another user (or the same user) can download and deserialise this experience from the server and then play it, with MirageXR executing the action steps following the defined logic to superimpose augmentations over the real world, and to react to digital as well as analog triggers.
+
 ## Development workflow documentation:
 
 * [Agile Workflow in MirageXR](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/CONTRIBUTING.md)
