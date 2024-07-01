@@ -16,7 +16,7 @@ flowchart LR
 * [Compiling MirageXR](Compiling-MirageXR)
 * [Pipelines](CI-pipelines)
 
-## Key components
+## Components
 
 * [Activity Manager](Activity-Manager)
 * [Experience Manager](Experience-Manager)
