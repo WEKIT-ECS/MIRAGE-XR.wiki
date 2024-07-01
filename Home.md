@@ -15,7 +15,7 @@ flowchart LR
 * [Agile Workflow in MirageXR](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/CONTRIBUTING.md) (CONTRIBUTING.md)
 * [Compiling MirageXR](Compiling-MirageXR)
 * [Pipelines](CI-pipelines)
-* [Git commands for changelog summary](Making a new Changelog.md)
+* [Git commands for changelog summary](Making-a-new-Changelog.md)
 
 ## Components
 
