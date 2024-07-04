@@ -19,6 +19,8 @@ UI_Kit_Spatial is an addition to the mobile version of UI_Kit. It is intended fo
     * SidebarSectionToggle_Spatial: is a toggle group consisting of individual toggle items of SidebarItem_Spatial type. Use with the script `TwoStateButton_Sidebar.cs`. 
     * SidebarItem_Spatial
 <img width="270" alt="Screenshot 2024-07-04 at 01 56 23" src="https://github.com/WEKIT-ECS/MIRAGE-XR/assets/34060044/b41d1677-a95d-4281-b175-5304d709672c">
+<img width="439" alt="Screenshot 2024-07-04 at 02 29 21" src="https://github.com/WEKIT-ECS/MIRAGE-XR/assets/34060044/5b970969-dc0e-4e4e-b842-a7021d0e84cb">
+
 
 4. Slider_closed: A collapsed version of Sidebar_Spatial.
 <img width="125" alt="Screenshot 2024-07-04 at 02 00 29" src="https://github.com/WEKIT-ECS/MIRAGE-XR/assets/34060044/dec0ef51-cbeb-457f-9356-39bc1763e96a">
