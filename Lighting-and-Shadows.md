@@ -4,6 +4,8 @@ There are two lights in the scene:
 * `Directional Light`: This is the above the scene hovering light facing downwards
 * `UserTorchLight`: This is a directional light attached to the camera, so it always points where the user looks
 
+Rendering time is reduced, if non-point lights are used, as only the set direction of the light needs to be evaluated.
+
 # Shadows
 
 The PlaneManager `ARFoundationPlaneBehaviour.cs` has now a new shadow material, set to `AdditionalDirectionalShadowReceiver`, which uses the shader graph for receiving shadows from the DevDunkStudio package.
