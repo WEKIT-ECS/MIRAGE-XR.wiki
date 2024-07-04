@@ -10,7 +10,9 @@ flowchart LR
     deserialize-->play;
 ```
 
-## Development workflow
+# Development workflow
+
+Software is only as good as the team that makes it, so we have adopted an agile development process to help an open community in developing MirageXR, its systems, and components. In this section, we describe what you need to do to contribute, compile, integrate, and release code in our repository. Compiling requires several config files to be set up (or shared from the core development team) with API keys, credentials, etc. to allow all services to run successfully. MirageXR will still run in editor (and probably compile), though it will gracefully degrade and switch off some of its core services.
 
 * [Agile Workflow in MirageXR](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/CONTRIBUTING.md) (= CONTRIBUTING.md)
 * [Compiling MirageXR](Compiling-MirageXR)
@@ -18,7 +20,7 @@ flowchart LR
 * [Generate Changelog](Making-a-new-Changelog.md)
 * [Tools for Code Sanitizing and Maintenance](cmd-gardening)
 
-## Components
+# Components
 
 * [Activity Manager](Activity-Manager)
 * [Experience Manager](Experience-Manager)
@@ -29,17 +31,17 @@ flowchart LR
 * [Image Target Manager](ImageTargetManager)
 * [Sharing with Orkestra](Sharing-with-Orkestra)
 
-## UI/Ux
+# UI/Ux
 
 * [Mobile UI ToolKit 2.0](UI2)
 * [Spatial UI Toolkit](Spatial-UI-ToolKit)
 * [Lighting and Shadows](Lighting-and-Shadows)
 
-## Unfiltered thoughts
+# Unfiltered thoughts
 
 * [oldies but goldies: closed issue tickets that still have some relevance](Unfiltered-ideas)
 
-## Complementary server
+# Complementary server
 
 For those, who have different privacy and security needs, the community server may not be the right solution, as it is shared with others. In this case, we recommend to set up your own infrastructure.
 
