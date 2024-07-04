@@ -36,7 +36,7 @@ flowchart LR
 
 * [oldies but goldies: closed issue tickets that still have some relevance](Unfiltered-ideas)
 
-## Complementary back-end server
+## Complementary server
 
 For those, who have different privacy and security needs, the community server may not be the right solution, as it is shared with others. In this case, we recommend to set up your own infrastructure.
 
