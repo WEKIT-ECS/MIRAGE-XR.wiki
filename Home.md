@@ -12,7 +12,7 @@ flowchart LR
 
 ## Development workflow
 
-* [Agile Workflow in MirageXR](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/CONTRIBUTING.md) (CONTRIBUTING.md)
+* [Agile Workflow in MirageXR](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/CONTRIBUTING.md) (= CONTRIBUTING.md)
 * [Compiling MirageXR](Compiling-MirageXR)
 * [CI Pipelines explained](CI-pipelines)
 * [Generate Changelog](Making-a-new-Changelog.md)
