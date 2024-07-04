@@ -22,15 +22,18 @@ flowchart LR
 
 * [Activity Manager](Activity-Manager)
 * [Experience Manager](Experience-Manager)
-* [Lighting and Shadows](https://github.com/WEKIT-ECS/MIRAGE-XR/wiki/Lighting-and-Shadows)
 * [Workplaces](Workplaces)
 * [Augmentations](Augmentations)
 * [Tutorial Manager](Tutorial-Manager)
 * [Tutorial Manager UI](TutorialManager-dialogue-system)
 * [Image Target Manager](ImageTargetManager)
 * [Sharing with Orkestra](Sharing-with-Orkestra)
+
+## UI/Ux
+
 * [Mobile UI ToolKit 2.0](UI2)
 * [Spatial UI Toolkit](Spatial-UI-ToolKit)
+* [Lighting and Shadows](Lighting-and-Shadows)
 
 ## Unfiltered thoughts
 
