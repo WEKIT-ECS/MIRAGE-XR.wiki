@@ -16,7 +16,7 @@ UI_Kit_Spatial is an addition to the mobile version of UI_Kit. It is intended fo
     * TitleText_Spatial
     * MainLabelText_Spatial
     * Button_Round_Simple_Spatial
-    * SidebarSectionToggle_Spatial: Use with the script `TwoStateButton_Sidebar.cs`.
+    * SidebarSectionToggle_Spatial: is a toggle group consisting of individual toggle items of SidebarItem_Spatial type. Use with the script `TwoStateButton_Sidebar.cs`. 
     * SidebarItem_Spatial
 <img width="270" alt="Screenshot 2024-07-04 at 01 56 23" src="https://github.com/WEKIT-ECS/MIRAGE-XR/assets/34060044/b41d1677-a95d-4281-b175-5304d709672c">
 
