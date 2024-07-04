@@ -28,7 +28,8 @@ flowchart LR
 * [Tutorial Manager UI](TutorialManager-dialogue-system)
 * [Image Target Manager](ImageTargetManager)
 * [Sharing with Orkestra](Sharing-with-Orkestra)
-* [New UI 2.0](UI2)
+* [New mobile UI 2.0](UI2)
+* [Spatial UI Toolkit](Spatial-UI-ToolKit)
 
 ## Code sanitizing and maintenance
 
