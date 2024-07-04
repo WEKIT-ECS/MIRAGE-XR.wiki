@@ -16,6 +16,7 @@ flowchart LR
 * [Compiling MirageXR](Compiling-MirageXR)
 * [CI Pipelines explained](CI-pipelines)
 * [Generate Changelog](Making-a-new-Changelog.md)
+* [Tools for Code Sanitizing and Maintenance](cmd-gardening)
 
 ## Components
 
@@ -30,10 +31,6 @@ flowchart LR
 * [Sharing with Orkestra](Sharing-with-Orkestra)
 * [Mobile UI ToolKit 2.0](UI2)
 * [Spatial UI Toolkit](Spatial-UI-ToolKit)
-
-## Code sanitizing and maintenance
-
-* [Tools for Code Sanitizing and Maintenance](cmd-gardening)
 
 ## Unfiltered thoughts
 
