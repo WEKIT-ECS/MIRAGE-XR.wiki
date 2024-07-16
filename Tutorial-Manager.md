@@ -1,62 +1,63 @@
-This is a guide to the structure and intended use of the MirageXR Tutorial Manager.
+# Tutorial Manager [v2.0]
+The Tutorial Manager (TM for short) is responsible for the following major functionalities:
+1.  Facilitating multi-step tutorials for all supported platforms.
+2.  Providing context-relevant help for users.
+3.  Showing shorter guides for specific actions. [WIP]
+4.  Prompting the user with sporadic tutorial-like hints. [WIP]
 
-- [Class Structure and Architecture](#class-structure-and-architecture)
-  - [TutorialManager](#tutorialmanager)
-  - [TutorialStep](#tutorialstep)
-  - [Tutorial Arrow](#tutorial-arrow)
-- [Behaviour](#behaviour)
+# Tutorial Data Model
+Tutorials are stored in the MirageXR/Resources folder as JSON objects. They are loaded on demand by the Tutorial Manager. A tutorial mainly consists of its steps, as shown on the UML Class Diagram below:
 
-The purpose of the Tutorial is to provide an insight to a new user into how to work with the MirageXR environment and provide an introduction to its various functionalities. This in itself is another functionality which the Tutorial Manager is responsible for enabling.
+![Tutorial CD-Page-1 drawio](https://github.com/user-attachments/assets/f027baa5-243c-4bcb-b59d-4ad55e0fb6dd)
 
-## Class Structure and Architecture
+Aside from its steps, it also has a **Name** and a defined **IntendedPlatform** (mobile, hololens,...) for which it is meant. These two are there mostly for readability as these files are directly referenced in code anyway.
 
-In terms of architecture, the main goal was to create a way of showing the user the functions of Mirage in a lightweight manner. First of all a Tutorial Scenario was created, which is a document that defines what steps a user should be taking in the tutorial. A tutorial would then consist of these steps, which would be executed in order, one after the other.
+The main data for tutorials is in its steps. TutorialStepModel is an abstract class which defines the necessary items for each tutorial step:
 
-### TutorialManager
++ **StepType** - This field holds the information on the step type through an enum. It is necessary for JSON readability as well as converting to the correct type by the NewtonsoftJSON library.
++ **DelayInMilliseconds** - Defines a delay **before** the step is set up. Mostly used when waiting for certain UI or world-space items to appear.
++ **IsValid()** - Each step type defines which fields and/or other requirements are necessary for a step to be valid.
 
-Translating this into a class structure means that the Tutorial Manager would be responsible for executing these steps. Therefore the manager creates and stores individual steps, which are defined in separate classes.
+## World-space Steps
+These steps are intended for use in World-space environments, i.e. mostly in conjuction with augmentations and AR UI. They have the following relevant fields:
 
-![Tutorial Manager Class Diagram](uploads/1c9f7d9bfe7e5ba774719fbba1570a6a/Documentation_manual_Tutorial_Manager_TutorialManagerCD.svg)
++ **FocusObject** - This is the ID of the object in focus, so that we can find the (Game)object through GameObject.Find(). This will then be the target of the step's intended interaction.
++ **ActualTarget** - If defined, it should be a child object of the FocusObject. This is used in cases where a sub-element of an object fits better as the primary target. Also, can be used to better navigate the object tree, as sometimes objects are named the same.
++ **Message** - The instruction text to show the user.
++ **ArrowType** - The term "Arrow" is slightly there for legacy reasons, but serves as a good name for the World-space UI element used to highlight the target. The "Type" defines which kind of Arrow should be used. Currently there is only the default arrow; the field is mostly there for future-proofing.
++ **ArrowPositionOffset** and **ArrowRotationOffset** - Offsets for the position and rotation of the arrow relative to the target. Useful, as the arrow doesn't always show up as you'd expect it; improves readability.
++ **FinishEvent** - Defines the event which finishes the step. Interacts with the TutorialManager's event system.
++ **CloseEvents** - Defines events that, when they occur, should close the tutorial. Interacts with the TutorialManager's event system.
 
-The Tutorial Manager is responsible for setting itself up and creating all intended Steps (*StartTutorial()*), as well executing them in order (*NextStep()*). *EndTutorial()* and *CloseTutorial()* are to be used when the Tutorial has finished all steps or was stopped in the middle of a step, respectively.
+## UI Steps
+These steps work in the context of the MirageXR's mobile user interface. They have the following relevant fields:
 
-### TutorialStep
++ **Id** - Defined ID of the UI element, defined by the TutorialMessageView component.
++ **Message** - The instruction text to show the user.
++ **Position** - Currently there are three possible positions, based on verticality in the UI: Top, Middle, or Bottom.
++ **BtnText** - Defines what text is shown on the popup dialog's button. Default is "Cancel".
 
-*TutorialStep* is an abstract class, which is inherited by all concrete Steps. A tutorial Step must be able to set itself up, whatever that may include (*EnterStep()*) and then also undo its actions in order to set the scene for the next step (*ExitStep()*) or remove itself from the scene in case there is an error or the user has exited the tutorial (*CloseStep()*). The *highlightedObject* is the object in focus on the screen, the object which the Tutorial is now explaining.
+## Event-only Steps
+These steps are "non-interactable", i.e. there is no UI element that shows these steps to the users, they only wait for an action to be completed through **FinishEvent**. This step type is used mostly in conjuction with other step types, but when the finish event for the instruction cannot be detected immediately. For example, when calibrating the user goes through multiple pages and interacts with different elements, some of which have their own instructions already present. We want to detect only when calibration is finished and not these intermediate steps.
 
-![Tutorial Step Class Diagram](uploads/56d2d76eb71d52d19a47d1dfa4d98571/Documentation_manual_Tutorial_Manager_TutorialStepCD.svg)
+# Tutorial Handlers
+Handlers are the main tools the TutorialManager uses to delegate tutorial processing. Here is a UML Class Diagram showing the relevant structure:
 
-Going into more detail, the TutorialStep was envisioned to be a basis for all steps but for this first instance of the Tutorial, mainly one existing prefab was used (*Tutorial3DArrow.prefab*). For this reason the *ArrowHighlightingTutorialStep* is used as a template for all steps that use this prefab. It includes:
-- *instructionText* - The text that will be shown to the user, relevant to the Step.
-- *arrow* - The GameObject of the instantiated prefab.
-- *arrowPositionOffset* and *arrowRotationOffset* - Offsets for the arrow, used to reposition the arrow relevant to it's starting position (the position of *highlightedObject* in TutorialStep).
+![Tutorial CD-Page-2 drawio](https://github.com/user-attachments/assets/a315cbb9-15db-4dc8-ba50-df01c08623ac)
 
-The *ArrowHiglightingTutorialStep* also overrides the methods of *TutorialStep* to include the following methods:
-- Init() - Sets up all relevant listeners for the step, to know when the step should finish. Also defines the *highlightedObject*. Called in *EnterStep()*.
-- SetupArrow() - Calls the *TutorialArrowFactory* to produce a *TutorialArrow* which is then saved as a component of the *arrow* object. Called in *EnterStep()*.
-- RemoveArrow() - Removes the *arrow* object from the scene and destroys it. Called in *ExitStep()* and *CloseStep()*.
-- Detach() - Undoes *Init()*. Called in *ExitStep()* and *CloseStep()*.
+As you can see, only UI and WS steps have handlers; event-only steps are handled directly by the Tutorial Manager.
 
-While *SetupArrow()* and *RemoveArrow()* are largely the same for most *ConcreteSteps*, *Init()* and *Detach()* have to be defined in each of them, as they all listen to different events and have different highlighted objects.
+Processing of tutorials happens in the following manner:
 
-### Tutorial Arrow
+1. **StartTutorial**(TutorialType) is called. Based on the tutorial type, a tutorial model is loaded from the relevant JSON file. NextStep() is called.
+2. We go into the first **NextStep()**, which checks if there are any more steps and starts the HandleStepWithDelay(TutorialStepModel) coroutine.
+3. In the **HandleStepWithDelay**(TutorialStepModel) method, first a delay occurs, if the step defines so. Afterwards, the Tutorial Manager hands over control of the step to the relevant handler and sets the *_expectedEvent* and *_currentClosingEvents*. In the case of event-only steps, only the latter happens.
 
-In the start it was intended that the *TutorialArrowFactory* would create arrows for both 2D (Mobile UI) and 3D (Hololens) environments. Once *CreateArrow()* is called by a Step, the factory is responsible for assessing which arrow is needed based on the environment and creating a child of *TutorialArrow* to match it. So far, only the 3DArrow has been implemented.
+## Handling Worlds-space Steps
+As the Tutorial Manager handles events and step advancement, handlers' main job is to highlight interaction targets. In the case of world-space steps, these targets are mostly augmentations and world-space UI elements, which we highlight using Arrows.
 
-![Tutorial Arrow Class Diagram](uploads/83543813bd02f2917d6e120f2ebd8c66/Documentation_manual_Tutorial_Manager_TutorialArrowCD.svg)
+Arrows are created by the **TutorialArrowFactory**, a sigleton class which is tasked with generating arrows according to the given type. The factory pattern is used so that the **TutorialHandlerWS** can be agnostic of which type of arrow it is dealing with.
 
-*TutorialArrow* itself is an abstract class which inherits from MonoBehaviour, in order for it to be able to handle the instantiated prefab object. Its field, *instructionText* is the text that will be shown to the user. *PointTo(target, instructionText)* directs the arrow object to the *target*, showing the *instructionText*. *Dissapear()* makes the arrow dissables the arrow's gameobject.
+When the **Show**(TutorialStepModelWS) method is called in the WS handler, the handler simply unpacks all of the data and either uses an existing Arrow or uses the arrow factory to create a new arrow. Finally, **PointTo**(...) is called on the arrow to show it in world-space.
 
-*Tutorial3DArrow* is a concrete implementation of the *TutorialArrow* class. It is meant to be used in 3D environments such as that of Hololens. Of note in this class is the use of Unity's *Update()* method from *MonoBehaviour*. It's used in order to make the position and rotation of the arrow relevant to it's target fixed, so that if the target is moved, the arrow moves with it.
-
-## Behaviour
-
-Below is a Sequence Diagram showing how the *TutorialManager* works with two steps.
-
-![Tutorial Arrow Class Diagram](uploads/d96ebda87eac052fc7d8e57795821780/Documentation_manual_Tutorial_Manager_TutorialManagerSequenceDiagram.svg)
-
-The *TutorialManager* is started when the user clicks the *TutorialButton*. The manager first creates all predetermined steps, in this case steps 1 and 2. Once it is done creating steps it starts its first *NextStep*() call, which starts the first step by calling its *EnterStep*(). *EnterStep* first calls the step's *Init*() method, which connects its listeners to perceived exit events. Then, *SetupArrow*() starts, calling the *TutorialArrowFactory*'s *CreateArrow*() method, which creates a *Tutorial3DArrow* instance, placing it in an instantiated GameObject based on the prefab. The arrow is then set to point to the highlightedObject, with the instructionText. This segment then ends, while waiting for the step's exit event (set up in *Init*()) to occur.
-
-When the exit event occurs, the step calls its *ExitStep*(), which removes the arrow from the scene in *RemoveArrow*() and detaches the step from events in *Detach*(). Finaly, *NextStep*() is called on the *TutorialManager*.
-
-The following segment is the same as with *ConcreteStep1*, everything between *EnterStep*() and *NextStep*(). Of course, there is a difference in what object is highlighted and what text is shown. Once *NextStep*() is called on the *TutorialManager*, because there are no more steps, it ends the tutorial.
+Currently, there is only one, default, implementation of the **TutorialArrow** abstract class and that is the **Tutorial3DArrow**. Aside from the mandatory methods it also uses Unity's **Update()** to follow the target if it moves, while maintaining given offsets.
