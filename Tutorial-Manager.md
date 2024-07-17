@@ -81,4 +81,5 @@ As with world-space steps, the UI step handler also mainly deals with highlighti
 2. **TutorialMessageView** - Script for the popup that shows messages/instructions to the user.
 3. **TutorialItem** - Script that is attached to UI elements so that the element can be found by the handler.
 
-![Tutorial CD-Page-5 drawio](https://github.com/user-attachments/assets/10e5fc2b-119d-4cbd-a9dc-1cbb8b534796)
+![Tutorial CD-Page-5 drawio](https://github.com/user-attachments/assets/6e52458e-31ce-46bc-b678-fa33fc0bdac4)
+
