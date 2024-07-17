@@ -5,8 +5,18 @@ The Tutorial Manager (TM for short) is responsible for the following major funct
 3.  Showing shorter guides for specific actions. [WIP]
 4.  Prompting the user with sporadic tutorial-like hints. [WIP]
 
+# Introduction to Tutorial Systems
+Tutorials are there to guide users through a predefined scenario in order for them to learn or better understand some parts of MirageXR. While different tutorials cover different scenarios, on an abstract level they all follow the same rules. Each tutorial consists of steps, atomic intervals of interaction where the user is asked to perform some action. For each step then, the following occurs:
+
+1. The step is entered, relevant checks are made to insure that the step can be set up.
+2. If there is a target of interaction (such as a button or augmentation), a UI element is called to highlight the target.
+3. If there is a message or instruction text, it is shown. Sometimes this is combined with the highlighting UI element.
+4. Exit events are defined for the step. The TM needs to know when to advance to the next step (finish step) or exit the tutorial in case it can no longer progress (exit/close step).
+5. When the user completes the intended interaction and an exit event is invoked, the step is finished (or exited). All used UI elements to show the current step are removed from sight.
+6. The next step is called. (Go to 1.)
+
 # Tutorial Data Model
-Tutorials are stored in the MirageXR/Resources folder as JSON objects. They are loaded on demand by the Tutorial Manager. A tutorial mainly consists of its steps, as shown on the UML Class Diagram below:
+Tutorials are stored in the [MirageXR/Resources](https://github.com/WEKIT-ECS/MIRAGE-XR/tree/master/Assets/MirageXR/Resources) folder as JSON objects. They are loaded on demand by the Tutorial Manager. A tutorial mainly consists of its steps, as shown on the UML Class Diagram below:
 
 ![Tutorial CD-Page-1 drawio](https://github.com/user-attachments/assets/f027baa5-243c-4bcb-b59d-4ad55e0fb6dd)
 
@@ -17,6 +27,8 @@ The main data for tutorials is in its steps. TutorialStepModel is an abstract cl
 + **StepType** - This field holds the information on the step type through an enum. It is necessary for JSON readability as well as converting to the correct type by the NewtonsoftJSON library.
 + **DelayInMilliseconds** - Defines a delay **before** the step is set up. Mostly used when waiting for certain UI or world-space items to appear.
 + **IsValid()** - Each step type defines which fields and/or other requirements are necessary for a step to be valid.
+
+One tutorial can have multiple steps of each type, in any order, as long the objects it is targeting are loaded and visible when the steps occur.
 
 ## World-space Steps
 These steps are intended for use in World-space environments, i.e. mostly in conjuction with augmentations and AR UI. They have the following relevant fields:
@@ -61,3 +73,12 @@ Arrows are created by the **TutorialArrowFactory**, a sigleton class which is ta
 When the **Show**(TutorialStepModelWS) method is called in the WS handler, the handler simply unpacks all of the data and either uses an existing Arrow or uses the arrow factory to create a new arrow. Finally, **PointTo**(...) is called on the arrow to show it in world-space.
 
 Currently, there is only one, default, implementation of the **TutorialArrow** abstract class and that is the **Tutorial3DArrow**. Aside from the mandatory methods it also uses Unity's **Update()** to follow the target if it moves, while maintaining given offsets.
+
+## Handling User Interface Steps
+As with world-space steps, the UI step handler also mainly deals with highlighting. It uses the following classes to do so:
+
+1. **TutorialHandlerUI** - Responsible for unpacking TutorialStepUIs and organising interaction for the other classes. Also responsible for masking/unmasking highlighted targets.
+2. **TutorialMessageView** - Script for the popup that shows messages/instructions to the user.
+3. **TutorialItem** - Script that is attached to UI elements so that the element can be found by the handler.
+
+![Tutorial CD-Page-5 drawio](https://github.com/user-attachments/assets/10e5fc2b-119d-4cbd-a9dc-1cbb8b534796)
