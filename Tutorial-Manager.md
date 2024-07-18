@@ -55,7 +55,7 @@ These steps are "non-interactable", i.e. there is no UI element that shows these
 # Tutorial Handlers
 Handlers are the main tools the TutorialManager uses to delegate tutorial processing. Here is a UML Class Diagram showing the relevant structure:
 
-![Tutorial CD-Page-2 drawio](https://github.com/user-attachments/assets/a315cbb9-15db-4dc8-ba50-df01c08623ac)
+![Tutorial CD-Page-2 drawio](https://github.com/user-attachments/assets/573519d2-1c61-48a6-8c67-8f876ea73162)
 
 As you can see, only UI and WS steps have handlers; event-only steps are handled directly by the Tutorial Manager.
 
@@ -67,6 +67,8 @@ Processing of tutorials happens in the following manner:
 
 ## Handling Worlds-space Steps
 As the Tutorial Manager handles events and step advancement, handlers' main job is to highlight interaction targets. In the case of world-space steps, these targets are mostly augmentations and world-space UI elements, which we highlight using Arrows.
+
+![Tutorial CD-Page-4 drawio](https://github.com/user-attachments/assets/ce17b12d-cb46-42c0-976a-7eca61119bdf)
 
 Arrows are created by the **TutorialArrowFactory**, a sigleton class which is tasked with generating arrows according to the given type. The factory pattern is used so that the **TutorialHandlerWS** can be agnostic of which type of arrow it is dealing with.
 
@@ -81,5 +83,16 @@ As with world-space steps, the UI step handler also mainly deals with highlighti
 2. **TutorialMessageView** - Script for the popup that shows messages/instructions to the user.
 3. **TutorialItem** - Script that is attached to UI elements so that the element can be found by the handler.
 
-![Tutorial CD-Page-5 drawio](https://github.com/user-attachments/assets/6e52458e-31ce-46bc-b678-fa33fc0bdac4)
+![Tutorial CD-Page-5 drawio](https://github.com/user-attachments/assets/ded547fc-266a-48df-9224-177aee361e6e)
+
+To highlight items on-screen, the UI step handler uses the [UnmaskForUGUI library](https://github.com/mob-sakai/UnmaskForUGUI). It basically makes a hole in the otherwise unclickable background so that the element is visible and interactable. See the library for more details.
+
+The UI step system works in the following way:
+
+1. The TM gives over control to the handler through handler.**Show**(Queue<TutorialStepModelUI). It also sets the expected finish event to UI_FINISHED_QUEUE, which is fired by the handler when its queue of given steps is exhausted. _Note: While we pass on a queue, for full-length tutorials this will most likely be a queue with only a single step. Even though multiple steps could be passed at once, this is done to simplify matters as the TM deals with only one step at a time. Multiple steps in the queue can still be seen with context help and other, shorter tutorials._
+2. Show() initialises highligting and calls **Next()** which starts the first step. This checks if there are any more steps in the queue and calls **ShowItem**(TutorialStepModelUI) if there are.
+3. ShowItem(TutorialStepModelUI) first tries to find the target with **FindTutorialItem***(string), based on its ID, if given. It does so by searching through GameObjects that have **TutorialItem** as a component. When a TutorialItem with a matching ID is found, the search is over. _Note: This is why it is important to attach TutorialItems to targets beforehand, as well as giving them unique IDs._
+4. When the target is found we unmask it (highlight it) and then proceed to **MarkTarget**(TutorialItem). Here we add listeners to the target, in order to be able to catch when a user is finished interacting with it. This varies for each type of UI element that the user can interact with.
+5. Finally, **ShowMessage**(TutorialStepModelUI) is called to show the instruction text, if there is one. The **TutorialMessageView** popup is used for this purpose.
+
 
