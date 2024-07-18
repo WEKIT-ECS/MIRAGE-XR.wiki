@@ -1,4 +1,4 @@
-Since Android and Quest 3 have the same Build Target, we have added a local build pipeline under `MirageXR/Automation/`. This consists of a new Unity in-editor menu to initiate the build process programmatically.
+Since Android and Quest 3 have the same Build Target, we have added a local build pipeline under `MirageXR/Automation/`. This consists of a new Unity in-editor menu to initiate the build process programmatically. Documentation of this local build pipeline for Unity can be found [here](https://docs.unity3d.com/Packages/com.unity.xr.management@4.4/manual/EndUser.html) (scroll down to the end of the page to `Customize build and runtime settings`).
 
 The configuration for Meta Quest 3 requires:
 
