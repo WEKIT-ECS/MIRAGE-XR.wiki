@@ -17,6 +17,7 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 * [Agile Workflow in MirageXR](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/CONTRIBUTING.md) (= CONTRIBUTING.md)
 * [Compiling MirageXR](Compiling-MirageXR)
 * [CI Pipelines explained](CI-pipelines)
+* [Local Build Pipelines (Unity)](Local-Build-Pipelines)
 * [Generate Changelog](Making-a-new-Changelog.md)
 * [Tools for Code Sanitizing and Maintenance](cmd-gardening)
 
