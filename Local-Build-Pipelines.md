@@ -1,4 +1,4 @@
-Since Android and Quest 3 have the same Build Target, we have added a local build pipeline under `MirageXR/Automation/`. This consists of a new Unity in-editor menu to initiate the build process programmatically. Documentation of this local build pipeline for Unity can be found [here](https://docs.unity3d.com/Packages/com.unity.xr.management@4.4/manual/EndUser.html) (scroll down to the end of the page to `Customize build and runtime settings`). The documentation of how to activate specific features and their settings is [here](https://docs.unity3d.com/Packages/com.unity.xr.openxr@1.11/manual/index.html).
+Since Android and Quest 3 have the same Build Target, we have added a local build pipeline under `MirageXR/Automation/`. This consists of a new Unity in-editor menu to initiate the build process programmatically. Documentation of this local build pipeline for Unity can be found [here](https://docs.unity3d.com/Packages/com.unity.xr.management@4.4/manual/EndUser.html) (scroll down to the end of the page to `Customize build and runtime settings`). 
 
 The configuration for Meta Quest 3 requires:
 
@@ -13,3 +13,22 @@ The configuration for Android requires things to be set back:
 * remove the Oculus Touch Controller Profile
 * set the values back for the scene configuration
 
+The documentation of how to activate specific features and their settings is [here](https://docs.unity3d.com/Packages/com.unity.xr.openxr@1.11/manual/index.html). To activate, this is something like:
+
+```
+    var feature = OpenXRSettings.Instance.GetFeature<MockRuntime>();
+    feature.enabled = true;
+```
+
+To list all features available:
+
+```
+    BuildTargetGroup buildTargetGroup = BuildTargetGroup.Android;
+    FeatureHelpers.RefreshFeatures(buildTargetGroup);
+    var features = OpenXRSettings.Instance.GetFeatures();
+    foreach (var feature in features)
+    {
+        // Toggle feature on/off
+        feature.enabled = ...;
+    }
+```
