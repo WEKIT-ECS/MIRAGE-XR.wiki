@@ -20,7 +20,7 @@ Tutorials are stored in the [MirageXR/Resources](https://github.com/WEKIT-ECS/MI
 
 ![Tutorial CD-Page-1 drawio](https://github.com/user-attachments/assets/f027baa5-243c-4bcb-b59d-4ad55e0fb6dd)
 
-Aside from its steps, it also has a **Name** and a defined **IntendedPlatform** (mobile, hololens,...) for which it is meant. These two are there mostly for readability as these files are directly referenced in code anyway.
+Aside from its steps, it also has a **Name** and a defined **IntendedPlatform** (mobile, hololens,...) for which it is meant. These two are mostly there for readability as these files are directly referenced in code anyway.
 
 The main data for tutorials is in its steps. TutorialStepModel is an abstract class which defines the necessary items for each tutorial step:
 
@@ -36,15 +36,15 @@ These steps are intended for use in World-space environments, i.e. mostly in con
 + **FocusObject** - This is the ID of the object in focus, so that we can find the (Game)object through GameObject.Find(). This will then be the target of the step's intended interaction.
 + **ActualTarget** - If defined, it should be a child object of the FocusObject. This is used in cases where a sub-element of an object fits better as the primary target. Also, can be used to better navigate the object tree, as sometimes objects are named the same.
 + **Message** - The instruction text to show the user.
-+ **ArrowType** - The term "Arrow" is slightly there for legacy reasons, but serves as a good name for the World-space UI element used to highlight the target. The "Type" defines which kind of Arrow should be used. Currently there is only the default arrow; the field is mostly there for future-proofing.
-+ **ArrowPositionOffset** and **ArrowRotationOffset** - Offsets for the position and rotation of the arrow relative to the target. Useful, as the arrow doesn't always show up as you'd expect it; improves readability.
++ **ArrowType** - The term "Arrow" is used slightly for legacy reasons, but serves as a good name for the World-space UI element used to highlight the target. The "Type" defines which kind of Arrow should be used. Currently there is only the default arrow; the field is mostly there for future-proofing.
++ **ArrowPositionOffset** and **ArrowRotationOffset** - Offsets for the position and rotation of the arrow relative to the target. Useful, as the arrow doesn't always show up as you'd expect it; improves readability for users.
 + **FinishEvent** - Defines the event which finishes the step. Interacts with the TutorialManager's event system.
 + **CloseEvents** - Defines events that, when they occur, should close the tutorial. Interacts with the TutorialManager's event system.
 
 ## UI Steps
 These steps work in the context of the MirageXR's mobile user interface. They have the following relevant fields:
 
-+ **Id** - Defined ID of the UI element, defined by the TutorialMessageView component.
++ **Id** - Defined ID of the UI element, defined by a TutorialItem component.
 + **Message** - The instruction text to show the user.
 + **Position** - Currently there are three possible positions, based on verticality in the UI: Top, Middle, or Bottom.
 + **BtnText** - Defines what text is shown on the popup dialog's button. Default is "Cancel".
@@ -68,7 +68,7 @@ Processing of tutorials happens in the following manner:
 ## Handling Worlds-space Steps
 As the Tutorial Manager handles events and step advancement, handlers' main job is to highlight interaction targets. In the case of world-space steps, these targets are mostly augmentations and world-space UI elements, which we highlight using Arrows.
 
-![Tutorial CD-Page-4 drawio](https://github.com/user-attachments/assets/ce17b12d-cb46-42c0-976a-7eca61119bdf)
+![Tutorial CD-Page-4 drawio](https://github.com/user-attachments/assets/8ff06f47-4f30-479a-8736-d8dbff43a0a1)
 
 Arrows are created by the **TutorialArrowFactory**, a sigleton class which is tasked with generating arrows according to the given type. The factory pattern is used so that the **TutorialHandlerWS** can be agnostic of which type of arrow it is dealing with.
 
