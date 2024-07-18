@@ -8,7 +8,7 @@ The Tutorial Manager (TM for short) is responsible for the following major funct
 # Introduction to Tutorial Systems
 Tutorials are there to guide users through a predefined scenario in order for them to learn or better understand some parts of MirageXR. While different tutorials cover different scenarios, on an abstract level they all follow the same rules. Each tutorial consists of steps, atomic intervals of interaction where the user is asked to perform some action. For each step then, the following occurs:
 
-1. The step is entered, relevant checks are made to insure that the step can be set up.
+1. The step is entered, relevant checks are made to insure that the step can be set up. If there are no more steps, the tutorial finishes.
 2. If there is a target of interaction (such as a button or augmentation), a UI element is called to highlight the target.
 3. If there is a message or instruction text, it is shown. Sometimes this is combined with the highlighting UI element.
 4. Exit events are defined for the step. The TM needs to know when to advance to the next step (finish step) or exit the tutorial in case it can no longer progress (exit/close step).
