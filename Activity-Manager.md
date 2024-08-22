@@ -17,6 +17,8 @@ Some of the tasks that this class currently has and which should all be separate
 ### TODO refactoring:
 
 - [ ] WorkplaceManager: LoadWorkplace() now triggers an event, but this still required to update in the WorkplaceViewUpdater.cs
+- [ ] WorkplaceManager: CalibrateWorkplace now triggers an event, but the two original method calls to `PerformEditModeCalibration()` and `PerformPlayModeCalibration()` still need to be fixed, and added to the WorkplaceController.cs
+
 
 ### Diagram
 
