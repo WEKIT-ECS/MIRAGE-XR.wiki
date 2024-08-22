@@ -14,6 +14,10 @@ Some of the tasks that this class currently has and which should all be separate
    - Viewer: initialization; move back / next between action steps; resuming activities (```restoreState```); keeping track of the current action step; Handling the GameObject shifting to switch from one step to another ('Keep Alive')
    - Editing the activity: adding and removing activity steps; adding and removing augmentations for a step - or would we keep this with the ActivityController?
 
+### TODO refactoring:
+
+- [ ] WorkplaceManager: LoadWorkplace() now triggers an event, but this still required to update in the WorkplaceViewUpdater.cs
+
 ### Diagram
 
 ```mermaid
