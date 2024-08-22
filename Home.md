@@ -21,6 +21,10 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 * [Generate Changelog](Making-a-new-Changelog.md)
 * [Tools for Code Sanitizing and Maintenance](cmd-gardening)
 
+# Events
+
+* [Events](Events)
+
 # Components
 
 * [Activity Manager](Activity-Manager)
