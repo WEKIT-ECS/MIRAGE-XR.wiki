@@ -20,6 +20,7 @@ Some of the tasks that this class currently has and which should all be separate
 - [ ] WorkplaceManager: CalibrateWorkplace now triggers an event, but the two original method calls to `PerformEditModeCalibration()` and `PerformPlayModeCalibration()` still need to be fixed, and added to the WorkplaceController.cs
 - [ ] WorkplaceManager: InitContainers commented out, needs to move to a view / controller
 - [ ] ActionEditor needs to listen to event EventManager.OnDisableAllPoiEditors and then do `Object.FindObjectOfType<ActionEditor>().DisableAllPoiEditors();`
+- [ ] ActionEditor: would need to implement OnShowUploadWarningPanel and OnShowCloneWarningPanel listeners to then call the ShowCloneWarningPanel and ShowUploadWarningPanel routines
 
 ### Diagram
 
