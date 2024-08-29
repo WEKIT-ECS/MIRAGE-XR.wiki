@@ -5,6 +5,9 @@ Developers have to configure a few things before being able to compile. Addition
 - [Assets Mapping Table](#assets-mapping-table)
 - [Build](#build)
 
+> [!Caution]
+> Don't forget to set the desired build target (at the moment preferably Android!)
+
 # API keys
 
 > [!CAUTION]
@@ -141,3 +144,6 @@ Moreover, there are asset mapping tables to be set up which allow reducing resou
 # Build
 
 Once all is configured, you switch the build target to either iOS, Android, or Universal Windows (target: Hololens) and build.
+
+> [!Caution]
+> Don't forget to set the desired build target (at the moment preferably Android!)
