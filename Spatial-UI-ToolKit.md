@@ -9,6 +9,8 @@
 
 * Create new **controller script**: should contain business logic for functionality (e.g., `OnCaptureImage`)
 
+* Attach controller and view scripts to the prefab root GameObject
+
 # How to use
 
 UI_Kit_Spatial is intended for creating spatial AR user interfaces. UI_Kit_Spatial provides a collection of user interface elements that can be added to a scene through the GameObject context menu, similar to Unity's standard elements.
