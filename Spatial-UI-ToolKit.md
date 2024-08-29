@@ -11,11 +11,13 @@ When setting up `screens` as prefabs, you need to:
     * our own complex UI elements (residing in /Assets/MirageXR/Design/MobileUI/Prefabs/UI_KIT_Spatial)
     * (maybe fallback UI elements from the mobile, but probably better not)
 
-* Create new **view script**: The view script should contain listeners for all UI interaction that triggers controller functionality (e.g. `OnToggleOrientationValueChanged`: this should call the controller method for changing the value in the data model) 
+* Create new **view script**: The view script should contain listeners for all UI interaction that triggers controller functionality (e.g. `OnToggleOrientationValueChanged`: this should call the controller method for changing the value in the data model) ![view-script](https://github.com/user-attachments/assets/96b278fd-2d1e-48df-9b68-4da41068c594)
 
 * Create new **controller script**: should contain business logic for functionality (e.g., `OnCaptureImage`)
 
-* Attach controller and view scripts to the prefab root GameObject
+* Attach controller and view scripts to the prefab root GameObject ![attachScriptToRootGO](https://github.com/user-attachments/assets/48f9e912-36ac-4277-b6e3-44afd5f4280d)
+
+For now, store all main screens into ![screens-path](https://github.com/user-attachments/assets/a651b5c4-39a1-4883-b8f2-f5f8bf2279fc) or with ContentType/[theType]/Editors/Hololens (we will rename these editor paths to Spatial soon)
 
 # Example screen
 
