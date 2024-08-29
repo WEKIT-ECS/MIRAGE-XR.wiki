@@ -1,32 +1,21 @@
-Developers have to configure a few things before being able to compile, and there are some additional optional settings that are good to know about. 
-
-The system utilises several APIs which require API secrets to be configured. This includes IBM Watson and SketchFab. 
-
-If these are not configured, the character and the model augmentation will not work properly: characters cannot use AI mode and model search will not work.
-
-The user interface and app presentation can be skinned via config files and mapping tables.
-
-Default server URLs for learning management can be changed.
-
-Terms and conditions of use can be specified via a text file.
+Developers have to configure a few things before being able to compile. Additionally, there are optional (!) Corporate Design settings that are good to know about. The system utilises several APIs which require API secrets to be configured -- like IBM Watson and SketchFab. If these are not configured, some or all functionality will not work properly. For example, if IBM Watson credentials are not provided, Character Augmentations cannot use AI mode.
 
 - [API keys](#api-keys)
-- [Configure Corporate Design and Identity with the BrandManager](#configure-corporate-design-and-identity-with-the-brandmanager)
+- [(Optional) Configure Corporate Design and Identity with the BrandManager](#configure-corporate-design-and-identity-with-the-brandmanager)
 - [Assets Mapping Table](#assets-mapping-table)
-- [Default servers](#default-servers)
-- [End User License Agreement](#end-user-license-agreement)
 - [Build](#build)
 
 # API keys
 
 > [!CAUTION]
-> For all APIs to work when compiling, you will require the keys to be set up accordingly. If you have been invited to contribute, you should have received these keys as files, or should have been granted access to the files. 
+> For all APIs to work when compiling, you will require the keys to be set up accordingly. If you have been invited to contribute, you should have received these keys as a set of files, or should have been granted access to the files. 
 
 The API keys need to be set up as follows:
 
 * SketchFab: The API id and secret need to be stored. To see how to generate these, see [API documentation](https://sketchfab.com/developers). You have to copy over three files you can obtain from the project team into this folder (which is in .gitignore and will not be syndicated!): `/Assets/MirageXR/Common/Resources/Credentials`. The three files are: ```SketchfabClient.asset```, ```SketchfabClient.json```, and ```SketchfabClientWithPassword.asset```. Subsequently, the ```sketchfab data object``` and the ```sketchfab login with password data``` object need to be assigned: ![sketchfab-setup](https://user-images.githubusercontent.com/183296/172896678-f5b5ea91-83c7-40a1-9352-96dd0d68723e.png)
 
 * IBM Watson: you need to put a non-tracked `ibm-credentials.env` file into the `root` folder to be able to build the natural language processing capabilities for the character models. You will need to add the API secret key credentials for the following IBM Watson services: Tone Analyzer, Assistant, Speech-to-text, Text-to-speech, and the language translator (optional) services. The file is listed below, just replace the %KEY% values with the according API secrets for each service provided by the IBM Watson dashboard.  As with release 2.6 (develop branch from Feb 15 2024 onwards), we have phased out the assistant service and replaced it by openAI chatGPT support.
+
 ```bash
 TONE_ANALYZER_APIKEY=%KEY%
 TONE_ANALYZER_IAM_APIKEY=%KEY%
@@ -76,7 +65,7 @@ AI_PASSWORD=password
 
 # Configure corporate design and identity with the BrandManager
 
-MirageXR supports white labelling. This is implemented via the [`BrandManager` class](https://github.com/WEKIT-ECS/lib-lee/blob/master/Runtime/ConfigManagement/BrandManager.cs) in [lib-lee](https://github.com/WEKIT-ECS/lib-lee/). The `lib-lee` class `Settings` provides an editor window under the Unity menu `MirageXR/Settings/`, which helps setting the key corporate design elements into a configuration file residing in [`Assets/MirageXR/Config/Resources/MirageXRconfig.json`](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/Assets/MirageXR/Resources/MirageXRConfig.json). This is what the resulting file should look like:
+MirageXR supports white labelling: The user interface and app presentation can be skinned via config files and mapping tables. This is implemented via the [`BrandManager` class](https://github.com/WEKIT-ECS/lib-lee/blob/master/Runtime/ConfigManagement/BrandManager.cs) in [lib-lee](https://github.com/WEKIT-ECS/lib-lee/). The `lib-lee` class `Settings` provides an editor window under the Unity menu `MirageXR/Settings/`, which helps setting the key corporate design elements into a configuration file residing in [`Assets/MirageXR/Config/Resources/MirageXRconfig.json`](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/Assets/MirageXR/Resources/MirageXRConfig.json). This is what the resulting file should look like:
 
 ```json
 {
@@ -129,9 +118,6 @@ This includes:
 * Calibration marker file as PDF (for print)
 * List of Content Augmentations to offer in the editor (this allows restricting editing to specific types only)
 
-## Assets Mapping Table
-
-Moreover, there are asset mapping tables to be set up which allow reducing resource load in the application. As a side effect, this allows rapid adaptation of the UI on a deep level. To set up this required mapping table for prefab assets (using the addressable methods), Unity will automatically prompt developers to configure ("build") a mapping table for where to load asset prefabs from.
 
 ## Default servers
 
@@ -143,6 +129,10 @@ The servers are set via the BrandManager (see above). This includes:
 ## End User License Agreement
 
 Terms of Use: The end user license agreement is stored in [Assets/MirageXR/Resources/TermsOfUseDefault.txt](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/master/Assets/MirageXR/Resources/TermsOfUseDefault.txt) and is filed in by the BrandConfiguration class.
+
+# Assets Mapping Table
+
+Moreover, there are asset mapping tables to be set up which allow reducing resource load in the application. As a side effect, this allows rapid adaptation of the UI on a deep level. To set up this required mapping table for prefab assets (using the addressable methods), Unity will automatically prompt developers to configure ("build") a mapping table for where to load asset prefabs from.
 
 # Build
 
