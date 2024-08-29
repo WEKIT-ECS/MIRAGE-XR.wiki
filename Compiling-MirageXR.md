@@ -118,15 +118,16 @@ MirageXR supports white labelling. This is implemented via the [`BrandManager` c
 ## Configurable elements:
 
 This includes: 
-* app name
-* version number
-* splash screen image
-* logo image
-* primary colours
+* App name
+* Version number
+* Splash Screen image
+* Logo image
+* Primary colours
 * Repository server (MoodleURL)
 * Learning Analytics server (xAPI LRS)
-* calibration marker file as image (for screen)
-* calibration marker file as PDF (for print)
+* Calibration marker file as image (for screen)
+* Calibration marker file as PDF (for print)
+* List of Content Augmentations to offer in the editor (this allows restricting editing to specific types only)
 
 ## Assets Mapping Table
 
