@@ -6,7 +6,8 @@ When setting up `screens` as prefabs, you need to:
 
 * Create the view prefab using:
 
-    * the UI elements from JetStyle (Menu GameObject/VisionUI), see also [JetStyle UI ToolKit](https://github.com/jetstyle/Apple-Vision-Pro-UI-Kit)
+    * the UI elements from JetStyle (Menu GameObject/VisionUI), see also [JetStyle UI ToolKit](https://github.com/jetstyle/Apple-Vision-Pro-UI-Kit) ![jetstyleUIelements](https://github.com/user-attachments/assets/4115086e-ed67-45c2-9a9e-5ec7c3579c35)
+
     * our own complex UI elements (residing in /Assets/MirageXR/Design/MobileUI/Prefabs/UI_KIT_Spatial)
     * (maybe fallback UI elements from the mobile, but probably better not)
 
