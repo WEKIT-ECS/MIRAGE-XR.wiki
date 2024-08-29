@@ -58,6 +58,14 @@ OPENAI_API_KEY=
 OPENAI_ORGANIZATION=
 ```
 
+* AI_server: place file `AI_Server.txt` into the folder `Assets/Resources/` which contains the following:
+
+```
+AI_API_URL=http://127.0.0.1:8000
+AI_USERNAME=username
+AI_PASSWORD=password
+```
+
 * Sentry: place the `SentryOptions.asset` into the folder `Assets/Resources/Sentry/` so that the settings are loaded correctly. If you are creating the Sentry configuration by hand, make sure you set a valid DSN and turn off debug logging, so that no in-editor error messages get tracked through to Sentry. Once the file has been added, you can check that its settings were correctly read by opening `Tools>Sentry` - if this shows a DSN, then Sentry is correctly configured:
 
 ![sentry-dsn](https://github.com/WEKIT-ECS/MIRAGE-XR/assets/183296/04c866f6-8f52-4bdc-8ccc-871963a791f5)
