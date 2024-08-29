@@ -33,7 +33,7 @@ Below is an example layout of the main screen using a sidebar menu, the activity
 
 <img width="654" alt="Screenshot 2024-07-04 at 02 09 20" src="https://github.com/WEKIT-ECS/MIRAGE-XR/assets/34060044/737c71e6-dfb2-49e3-9f9c-5f569b451d4c">
 
-# UI Elements List
+# List of own UI Elements
 
 1. Button: A simple round button with an icon.
 2. ProgressBar: A pseudo progress bar that displays the percentage of elements. Use with the script `CustomHorizontalProgressBar.cs`. Pass the number of elements to the method `UpdateProgressBar(int A, int B, int C)`.
