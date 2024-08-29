@@ -123,7 +123,6 @@ This includes:
 * Calibration marker file as PDF (for print)
 * List of Content Augmentations to offer in the editor (this allows restricting editing to specific types only)
 
-
 ## Default servers
 
 The servers are set via the BrandManager (see above). This includes:
@@ -133,11 +132,11 @@ The servers are set via the BrandManager (see above). This includes:
 
 ## End User License Agreement
 
-Terms of Use: The end user license agreement is stored in [Assets/MirageXR/Resources/TermsOfUseDefault.txt](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/master/Assets/MirageXR/Resources/TermsOfUseDefault.txt) and is filed in by the BrandConfiguration class.
+Terms of Use: The end user license agreement is stored in [Assets/MirageXR/Config/Resources/TermsOfUseDefault.txt](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/master/Assets/MirageXR/Config/Resources/TermsOfUseDefault.txt) and is filed in by the `BrandParser` class.
 
 # Assets Mapping Table
 
-Moreover, there are asset mapping tables to be set up which allow reducing resource load in the application. As a side effect, this allows rapid adaptation of the UI on a deep level. To set up this required mapping table for prefab assets (using the addressable methods), Unity will automatically prompt developers to configure ("build") a mapping table for where to load asset prefabs from.
+Moreover, there are asset mapping tables to be set up which allow reducing resource load in the application. To set up this required mapping table for prefab assets (using the addressable methods), Unity will automatically prompt developers to configure ("build") a mapping table for where to load asset prefabs from.
 
 # Build
 
