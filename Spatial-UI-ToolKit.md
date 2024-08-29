@@ -1,11 +1,7 @@
-## Based on
-
-[JetStyle UI ToolKit](https://github.com/jetstyle/Apple-Vision-Pro-UI-Kit)
-
-## How to Create new UI dialogues
+# How to Create new spatial User Interface dialogues
 
 * Create the view prefab, using:
-    * the UI elements from JetStyle (Menu GameObject/VisionUI)
+    * the UI elements from JetStyle (Menu GameObject/VisionUI), see also [JetStyle UI ToolKit](https://github.com/jetstyle/Apple-Vision-Pro-UI-Kit)
     * our own complex UI elements (residing in /Assets/MirageXR/Design/MobileUI/Prefabs/UI_KIT_Spatial)
     * (maybe fallback UI elements from the mobile, but probably better not)
 
@@ -13,9 +9,9 @@
 
 * Create new **controller script**: should contain business logic for functionality (e.g., `OnCaptureImage`)
 
-## How to use
+# How to use
 
-UI_Kit_Spatial is an addition to the mobile version of UI_Kit. It is intended for creating spatial AR user interfaces. UI_Kit_Spatial provides a collection of user interface elements that can be added to a scene through the GameObject context menu, similar to Unity's standard elements.
+UI_Kit_Spatial is intended for creating spatial AR user interfaces. UI_Kit_Spatial provides a collection of user interface elements that can be added to a scene through the GameObject context menu, similar to Unity's standard elements.
 
 ## UI Elements List
 
@@ -32,7 +28,6 @@ UI_Kit_Spatial is an addition to the mobile version of UI_Kit. It is intended fo
 <img width="270" alt="Screenshot 2024-07-04 at 01 56 23" src="https://github.com/WEKIT-ECS/MIRAGE-XR/assets/34060044/b41d1677-a95d-4281-b175-5304d709672c">
 <img width="439" alt="Screenshot 2024-07-04 at 02 29 21" src="https://github.com/WEKIT-ECS/MIRAGE-XR/assets/34060044/5b970969-dc0e-4e4e-b842-a7021d0e84cb">
 
-
 4. Slider_closed: A collapsed version of Sidebar_Spatial.
 <img width="125" alt="Screenshot 2024-07-04 at 02 00 29" src="https://github.com/WEKIT-ECS/MIRAGE-XR/assets/34060044/dec0ef51-cbeb-457f-9356-39bc1763e96a">
 
@@ -42,25 +37,25 @@ UI_Kit_Spatial is an addition to the mobile version of UI_Kit. It is intended fo
     * ToggleGroup_Spatial: Use with the script `SwitchToggleImageAndText_Spatial.cs`.
 <img width="596" alt="Screenshot 2024-07-04 at 02 05 09" src="https://github.com/WEKIT-ECS/MIRAGE-XR/assets/34060044/fb85d8be-0e2b-4762-b7ae-c52ebef0ed11">
 
-
 6. InputField_Search_Spatial
 <img width="808" alt="Screenshot 2024-07-04 at 02 05 54" src="https://github.com/WEKIT-ECS/MIRAGE-XR/assets/34060044/0dc688bb-e247-42a1-b494-b2c71afeb829">
-
 
 7. Texts:
     * TitleText_Spatial: Text for headers.
     * MainLabelText_Spatial: Standard text.
     * GrayUnderlinedText_Spatial: Underlined text for activity items.
+
 8. ActivityItem_Spatial: An element for the activity list. Use inside the standard Scroll Rect.
 <img width="805" alt="Screenshot 2024-07-04 at 02 06 55" src="https://github.com/WEKIT-ECS/MIRAGE-XR/assets/34060044/1bbaf50d-d6e5-4579-9e7b-7657aac7041c">
 
 9. AddNewActivity_Spatial: An element for adding a new activity.
 <img width="531" alt="Screenshot 2024-07-04 at 02 07 46" src="https://github.com/WEKIT-ECS/MIRAGE-XR/assets/34060044/bd27326f-5ae3-4f02-a285-ac2168ad35d6">
 
-Note: Elements not included in UI_Kit_Spatial can be found in the mobile UI_Kit.
+> [!Note]
+> Elements not included in UI_Kit_Spatial can be found in the mobile UI_Kit and under Gameobject/VisionUI.
 
 ## Showcases
-Below is an example layout of a main screen with a sidebar menu, activity list, search bar, and tab switching functionality:
+Below is an example layout of a main screen with a sidebar menu, activity list, search bar, and tab-switching functionality:
 
 <img width="654" alt="Screenshot 2024-07-04 at 02 09 20" src="https://github.com/WEKIT-ECS/MIRAGE-XR/assets/34060044/737c71e6-dfb2-49e3-9f9c-5f569b451d4c">
 
