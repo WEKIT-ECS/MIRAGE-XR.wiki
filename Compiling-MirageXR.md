@@ -79,7 +79,40 @@ AI_PASSWORD=password
 MirageXR supports white labelling. This is implemented via the [`BrandManager` class](https://github.com/WEKIT-ECS/lib-lee/blob/master/Runtime/ConfigManagement/BrandManager.cs) in [lib-lee](https://github.com/WEKIT-ECS/lib-lee/). The `lib-lee` class `Settings` provides an editor window under the Unity menu `MirageXR/Settings/`, which helps setting the key corporate design elements into a configuration file residing in [`Assets/MirageXR/Config/Resources/MirageXRconfig.json`](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/Assets/MirageXR/Resources/MirageXRConfig.json). This is what the resulting file should look like:
 
 ```json
-{"Version":"$appVersion","CompanyName":"WEKIT ECS","ApplicationName":"MirageXR","MoodleURL":"https://learn.wekit-ecs.com","XApiURL":"https://lrs.wekit-ecs.com/data/xAPI","SplashScreenPath":"Assets/MirageXR/Logo/wekit-logo-v7.png","LogoPath":"Assets/MirageXR/Logo/wekit-logo-v7.png","SplashBackgroundColor":"000000","PrimaryColor":"2EC4B6","SecondaryColor":"FF9F1C","TextColor":"FFFFFF","TaskStationColor":"FF9F1C","IconColor":"FFFFFF","PathColor":"FFFFFF","CalibrationMarkerPath":"Assets/MirageXR/Config/Resources/CalibrationImage/MirageXR_calibration_image_scaled.jpg","PdfCalibrationMarkerPath":"Assets/MirageXR/Config/Resources/CalibrationImage/MirageXR_calibration_image_pdf","TermsOfUsePath":"Assets/MirageXR/Config/Resources/TermsOfUseDefault.txt","ContentTypes":["image","audio","video","ghosttracks","label","act","effect","model","char","pickandplace","plugin","imagemarker","virtualinstructor"]}
+{
+    "Version": "$appVersion",
+    "CompanyName": "WEKIT ECS",
+    "ApplicationName": "MirageXR",
+    "MoodleURL": "https://learn.wekit-ecs.com",
+    "XApiURL": "https://lrs.wekit-ecs.com/data/xAPI",
+    "SplashScreenPath": "Assets/MirageXR/Logo/wekit-logo-v7.png",
+    "LogoPath": "Assets/MirageXR/Logo/wekit-logo-v7.png",
+    "SplashBackgroundColor": "000000",
+    "PrimaryColor": "2EC4B6",
+    "SecondaryColor": "FF9F1C",
+    "TextColor": "FFFFFF",
+    "TaskStationColor": "FF9F1C",
+    "IconColor": "FFFFFF",
+    "PathColor": "FFFFFF",
+    "CalibrationMarkerPath": "Assets/MirageXR/Config/Resources/CalibrationImage/MirageXR_calibration_image_scaled.jpg",
+    "PdfCalibrationMarkerPath": "Assets/MirageXR/Config/Resources/CalibrationImage/MirageXR_calibration_image_pdf",
+    "TermsOfUsePath": "Assets/MirageXR/Config/Resources/TermsOfUseDefault.txt",
+    "ContentTypes": [
+        "image",
+        "audio",
+        "video",
+        "ghosttracks",
+        "label",
+        "act",
+        "effect",
+        "model",
+        "char",
+        "pickandplace",
+        "plugin",
+        "imagemarker",
+        "virtualinstructor"
+    ]
+}
 ```
 
 ## Configurable elements:
