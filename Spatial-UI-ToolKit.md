@@ -1,6 +1,11 @@
-# How to Create new spatial User Interface dialogues
+# How to create new spatial User Interface dialogues
 
-* Create the view prefab, using:
+`UI_Kit_Spatial` is intended for creating spatial Augmented Reality user interfaces (UIs) and thus provides a collection of UI elements that can be added to a scene as prefabs or directly through the GameObject context menu, similar to Unity's standard elements. 
+
+When setting up `screens` as prefabs, you need to:
+
+* Create the view prefab using:
+
     * the UI elements from JetStyle (Menu GameObject/VisionUI), see also [JetStyle UI ToolKit](https://github.com/jetstyle/Apple-Vision-Pro-UI-Kit)
     * our own complex UI elements (residing in /Assets/MirageXR/Design/MobileUI/Prefabs/UI_KIT_Spatial)
     * (maybe fallback UI elements from the mobile, but probably better not)
@@ -10,10 +15,6 @@
 * Create new **controller script**: should contain business logic for functionality (e.g., `OnCaptureImage`)
 
 * Attach controller and view scripts to the prefab root GameObject
-
-# How to use
-
-UI_Kit_Spatial is intended for creating spatial AR user interfaces. UI_Kit_Spatial provides a collection of user interface elements that can be added to a scene through the GameObject context menu, similar to Unity's standard elements.
 
 ## UI Elements List
 
