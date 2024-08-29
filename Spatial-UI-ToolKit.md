@@ -21,7 +21,7 @@ When setting up `screens` as prefabs, you need to:
 
 ![attachScriptToRootGO](https://github.com/user-attachments/assets/b526fdfd-c902-4a7e-8c20-a48b1d29fd56)
 
-For now, store all main screens into ![screens-path](https://github.com/user-attachments/assets/a651b5c4-39a1-4883-b8f2-f5f8bf2279fc) or with ContentType/[theType]/Editors/Hololens (we will rename these editor paths to Spatial soon)
+For now, store all main screens into `/Assets/MirageXR/Design/MobileUI/Prefabs/UI_KIT_Spatial` or with `/Assets/MirageXR/ContentType/[theType]/Editors/Hololens` (we will rename these editor paths to `Spatial` soon)
 
 # Example screen
 
