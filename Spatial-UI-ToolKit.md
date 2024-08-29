@@ -54,7 +54,8 @@ UI_Kit_Spatial is intended for creating spatial AR user interfaces. UI_Kit_Spati
 > [!Note]
 > Elements not included in UI_Kit_Spatial can be found in the mobile UI_Kit and under Gameobject/VisionUI.
 
-## Showcases
+# Example
+
 Below is an example layout of a main screen with a sidebar menu, activity list, search bar, and tab-switching functionality:
 
 <img width="654" alt="Screenshot 2024-07-04 at 02 09 20" src="https://github.com/WEKIT-ECS/MIRAGE-XR/assets/34060044/737c71e6-dfb2-49e3-9f9c-5f569b451d4c">
