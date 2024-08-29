@@ -74,45 +74,39 @@ AI_PASSWORD=password
 
 ![sentry-authtoken](https://github.com/WEKIT-ECS/MIRAGE-XR/assets/183296/bfffd45a-42ec-4a20-96b0-8b357cb5e41e)
 
+# Configure corporate design and identity with the BrandManager
 
-# Configure Corporate Design and Identity with the BrandManager
+MirageXR supports white labelling. This is implemented via the [`BrandManager` class](https://github.com/WEKIT-ECS/lib-lee/blob/master/Runtime/ConfigManagement/BrandManager.cs) in [lib-lee](https://github.com/WEKIT-ECS/lib-lee/). The `lib-lee` class `Settings` provides an editor window under the Unity menu `MirageXR/Settings/`, which helps setting the key corporate design elements into a configuration file residing in [`Assets/MirageXR/Config/Resources/MirageXRconfig.json`](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/Assets/MirageXR/Resources/MirageXRConfig.json). This is what the resulting file should look like:
 
-MirageXR supports white labelling. This is implemented via the [BrandManager](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/master/Assets/MirageXR/Player/Scripts/Managers/BrandManager.cs) class and the BrandConfiguration Editor window class, which determine key corporate design elements from settings in a configuration file. Most notably, this includes: app name, version number, splash screen image, logo image, a set of primary colours, servers set (Moodle, xAPI LRS), calibration marker file (both for screen and as printable PDF).
-
-These classes allow configuring all key UI elements centrally. The values are stored in [Assets/MirageXR/Resources/MirageXRConfig.txt](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/Assets/MirageXR/Resources/MirageXRConfig.txt) and will be filed in upon start of the app.
-
-```C#
-companyName:WEKIT ECS
-productName:MirageXR
-moodleUrl:learn.wekit-ecs.com
-xApiUrl:lrs.wekit-ecs.com/data/xAPI
-version:$appVersion
-splashScreen:Assets/MirageXR/Logo/wekit-logo-v7.png
-logo:Assets/MirageXR/Logo/wekit-logo-v7.png
-SplashBackgroundColor:#000000FF
-primaryColor:#2EC4B6FF
-secondaryColor:#FF9F1CFF
-textColor:#FFFFFFFF
-iconColor:#FFFFFFC8
-taskStationColor:#FF9F1CFF
-pathColor:#FFFFFFB5
-nextPathColor:#00FFE7C8
-calibrationMarker:Assets/MirageXR/Player/Resources/CalibrationImage/target.png
-pdfCalibrationMarker:Assets/MirageXR/Player/Resources/CalibrationImage/MirageXR_calibration_image_pdf.bytes
+```json
+{"Version":"$appVersion","CompanyName":"WEKIT ECS","ApplicationName":"MirageXR","MoodleURL":"https://learn.wekit-ecs.com","XApiURL":"https://lrs.wekit-ecs.com/data/xAPI","SplashScreenPath":"Assets/MirageXR/Logo/wekit-logo-v7.png","LogoPath":"Assets/MirageXR/Logo/wekit-logo-v7.png","SplashBackgroundColor":"000000","PrimaryColor":"2EC4B6","SecondaryColor":"FF9F1C","TextColor":"FFFFFF","TaskStationColor":"FF9F1C","IconColor":"FFFFFF","PathColor":"FFFFFF","CalibrationMarkerPath":"Assets/MirageXR/Config/Resources/CalibrationImage/MirageXR_calibration_image_scaled.jpg","PdfCalibrationMarkerPath":"Assets/MirageXR/Config/Resources/CalibrationImage/MirageXR_calibration_image_pdf","TermsOfUsePath":"Assets/MirageXR/Config/Resources/TermsOfUseDefault.txt","ContentTypes":["image","audio","video","ghosttracks","label","act","effect","model","char","pickandplace","plugin","imagemarker","virtualinstructor"]}
 ```
 
-# Assets Mapping Table
+## Configurable elements:
 
-Moreover, there are asset mapping tables to be set up which allow reducing resource load in  the application. As a side effect, this allows rapid adaptation of the UI on a deep level. To set up this required mapping table for prefab assets (using the addressable methods), Unity will automatically prompt developers to configure ("build") a mapping table for where to load asset prefabs from.
+This includes: 
+* app name
+* version number
+* splash screen image
+* logo image
+* primary colours
+* Repository server (MoodleURL)
+* Learning Analytics server (xAPI LRS)
+* calibration marker file as image (for screen)
+* calibration marker file as PDF (for print)
 
-# Default servers
+## Assets Mapping Table
+
+Moreover, there are asset mapping tables to be set up which allow reducing resource load in the application. As a side effect, this allows rapid adaptation of the UI on a deep level. To set up this required mapping table for prefab assets (using the addressable methods), Unity will automatically prompt developers to configure ("build") a mapping table for where to load asset prefabs from.
+
+## Default servers
 
 The servers are set via the BrandManager (see above). This includes:
 
 * xAPI: The learning record store URL (LRS URL) is set in MirageXRServiceBootstrapper.cs
 * LMS: The URL to Moodle is set
 
-# End User License Agreement
+## End User License Agreement
 
 Terms of Use: The end user license agreement is stored in [Assets/MirageXR/Resources/TermsOfUseDefault.txt](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/master/Assets/MirageXR/Resources/TermsOfUseDefault.txt) and is filed in by the BrandConfiguration class.
 
