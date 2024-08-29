@@ -2,6 +2,12 @@
 
 [JetStyle UI ToolKit](https://github.com/jetstyle/Apple-Vision-Pro-UI-Kit)
 
+## How to Create new UI dialogues
+
+* Create Prefab, using the UI elements in mobile / spatial UI Kit
+* Create new view script: should contain listeners for all interactive UI elements to trigger controller functionality (e.g. `OnToggleOrientationValueChanged`) 
+* Create new controller script: should contain business logic for functionality (e.g., `OnCaptureImage`)
+
 ## How to use
 
 UI_Kit_Spatial is an addition to the mobile version of UI_Kit. It is intended for creating spatial AR user interfaces. UI_Kit_Spatial provides a collection of user interface elements that can be added to a scene through the GameObject context menu, similar to Unity's standard elements.
