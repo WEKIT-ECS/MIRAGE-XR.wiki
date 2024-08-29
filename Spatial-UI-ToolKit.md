@@ -6,14 +6,14 @@ When setting up `screens` as prefabs, you need to:
 
 1. Create the view prefab using:
 
-    * the UI elements from JetStyle (Menu GameObject/VisionUI), see also [JetStyle UI ToolKit](https://github.com/jetstyle/Apple-Vision-Pro-UI-Kit) ![jetstyleUIelements](https://github.com/user-attachments/assets/4115086e-ed67-45c2-9a9e-5ec7c3579c35)
+    * UI elements from JetStyle (Menu GameObject/VisionUI), see also [JetStyle UI ToolKit](https://github.com/jetstyle/Apple-Vision-Pro-UI-Kit) ![jetstyleUIelements](https://github.com/user-attachments/assets/4115086e-ed67-45c2-9a9e-5ec7c3579c35)
 
-    * our own complex UI elements (residing in /Assets/MirageXR/Design/MobileUI/Prefabs/UI_KIT_Spatial)
-    * (maybe fallback UI elements from the mobile, but probably better not)
+    * Our own complex UI elements (residing in /Assets/MirageXR/Design/MobileUI/Prefabs/UI_KIT_Spatial)
+    * (Maybe fallback UI elements from the mobile, but probably better not)
 
 2. Create new **view script** 
 
-![view-script](https://github.com/user-attachments/assets/96b278fd-2d1e-48df-9b68-4da41068c594)
+    * ![view-script](https://github.com/user-attachments/assets/96b278fd-2d1e-48df-9b68-4da41068c594)
 
 > [!Note]
 > The view script should contain listeners for all UI interaction that triggers controller functionality (e.g. `OnToggleOrientationValueChanged`: this then should call the controller method for changing the value in the data model, so the views can be switched easily between platforms) 
@@ -22,7 +22,7 @@ When setting up `screens` as prefabs, you need to:
 
 4. Attach controller and view scripts to the prefab root GameObject 
 
-![attachScriptToRootGO](https://github.com/user-attachments/assets/b526fdfd-c902-4a7e-8c20-a48b1d29fd56)
+    * ![attachScriptToRootGO](https://github.com/user-attachments/assets/b526fdfd-c902-4a7e-8c20-a48b1d29fd56)
 
 > [!Note]
 > For now, store all main screens into `/Assets/MirageXR/Design/MobileUI/Prefabs/UI_KIT_Spatial` or with `/Assets/MirageXR/ContentType/[theType]/Editors/Hololens` (we will rename these editor paths to `Spatial` soon)
