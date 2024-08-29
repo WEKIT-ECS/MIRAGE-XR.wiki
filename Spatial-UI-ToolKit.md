@@ -11,7 +11,8 @@ When setting up `screens` as prefabs, you need to:
     * our own complex UI elements (residing in /Assets/MirageXR/Design/MobileUI/Prefabs/UI_KIT_Spatial)
     * (maybe fallback UI elements from the mobile, but probably better not)
 
-* Create new **view script**: The view script should contain listeners for all UI interaction that triggers controller functionality (e.g. `OnToggleOrientationValueChanged`: this should call the controller method for changing the value in the data model) ![view-script](https://github.com/user-attachments/assets/96b278fd-2d1e-48df-9b68-4da41068c594)
+* Create new **view script**: The view script should contain listeners for all UI interaction that triggers controller functionality (e.g. `OnToggleOrientationValueChanged`: this should call the controller method for changing the value in the data model) 
+![view-script](https://github.com/user-attachments/assets/96b278fd-2d1e-48df-9b68-4da41068c594)
 
 * Create new **controller script**: should contain business logic for functionality (e.g., `OnCaptureImage`)
 
