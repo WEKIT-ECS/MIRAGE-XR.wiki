@@ -4,8 +4,13 @@
 
 ## How to Create new UI dialogues
 
-* Create Prefab, using the UI elements in mobile / spatial UI Kit
+* Create the view prefab, using:
+** the UI elements from JetStyle (Menu GameObject/VisionUI)
+** our own complex UI elements (residing in /Assets/MirageXR/Design/MobileUI/Prefabs/UI_KIT_Spatial)
+** (maybe fallback UI elements from the mobile, but probably better not)
+
 * Create new view script: should contain listeners for all interactive UI elements to trigger controller functionality (e.g. `OnToggleOrientationValueChanged`) 
+
 * Create new controller script: should contain business logic for functionality (e.g., `OnCaptureImage`)
 
 ## How to use
