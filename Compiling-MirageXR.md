@@ -20,7 +20,7 @@ For this, a UnityEditor window is available via `MirageXR>Assets>Build AssetBund
 
 # Build
 
-Switch the build target to either iOS, Android, or Universal Windows (target: Hololens) and `File>Build Settings>Build`. Sometimes, the files of previous builds will need to be removed to force Unity to compile everything fresh, and not use cached versions of earlier builds.
+Switch the build target to either `iOS`, `Android`, or `Universal Windows` (target: Hololens) and `File>Build Settings>Build`. Sometimes, the files of previous builds will need to be removed to force Unity to compile everything fresh, and not use cached versions of earlier builds.
 
 # Future Outlook: Local Build Pipelines
 
