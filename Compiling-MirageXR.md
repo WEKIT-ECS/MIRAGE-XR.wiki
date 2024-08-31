@@ -34,4 +34,4 @@ We are working on local build pipelines, available via the menu `MirageXR/Build/
 
 # GitHub Actions
 
-We have set up various [CI pipelines](CI-pipelines) in this GitHub project that assist in building preview versions online and announcing them to the slack channel #preview-releases in the MirageXR community. 
+We have set up various [CI pipelines](CI-pipelines) in this GitHub project that assist in building preview versions online and announcing them to the slack channel #preview-releases in the MirageXR community. These have ups and downs, but include also executing the set of unit tests. The actions are available [here](https://github.com/WEKIT-ECS/MIRAGE-XR/actions).
