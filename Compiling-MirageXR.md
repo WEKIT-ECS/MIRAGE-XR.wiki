@@ -21,6 +21,10 @@ There are asset mapping tables to be set up which allow for reducing resource lo
 
 For this, a UnityEditor window is available via `MirageXR>Assets>Build AssetBundles`, which will initiate building the AssetBundles for iOS, Android, and Hololens (WSAPlayer build target). In some cases, it may require opening the native `Window>Asset Management>Adressables>Groups` to create a `Build>New Build`.
 
+# Shaders to include
+
+Since some gameobjects are only created programmatically, the builds not always get it right to include all required shaders. To circumvent this, it is possible to add under `Project Settings>Graphics>Shader Loading>Preloaded Shaders` an asset with the `TrackedShaderVariants` (which can be stored in the same sub group to an asset using `Save to asset...`). The `TrackerShaderVariants` asset is stored in the path `Assets/MirageXR/Rendering`.
+
 # Build
 
 Switch the build target to either `iOS`, `Android`, or `Universal Windows` (target: Hololens) and `File>Build Settings>Build`. Sometimes, the files of previous builds will need to be removed to force Unity to compile everything fresh, and not use cached versions of earlier builds.
