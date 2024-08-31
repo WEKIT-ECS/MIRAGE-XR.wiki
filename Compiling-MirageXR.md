@@ -30,7 +30,7 @@ Switch the build target to either `iOS`, `Android`, or `Universal Windows` (targ
 We are working on local build pipelines, available via the menu `MirageXR/Build/`. This is experimental and not sufficiently configured, but it will, in the future, allow overriding build settings programmatically by code using the UnityEditor window class [`LocalBuildPipeline.cs`](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/Assets/MirageXR/Automation/Editor/LocalBuildPipeline.cs).
 
 > [!Caution]
-> The pipelines are not fully configured yet. Don't use.
+> The local build pipelines are not fully configured yet. Don't use.
 
 # GitHub Actions
 
