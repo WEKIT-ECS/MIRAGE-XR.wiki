@@ -14,7 +14,10 @@ After MirageXR has been configured (see [Setup](Setting-up-MirageXR), different 
 
 # Assets Mapping Table
 
-There are asset mapping tables to be set up which allow reducing resource load in the application. To set up this required mapping table for prefab assets (using the addressable methods), Unity will need developers to configure ("build") a mapping table for where to load asset prefabs from.
+> [!Caution]
+> This step is not needed for every build and the cached version is sufficient. Should you experience strange effects (old zombie prefabs showing in a build despite them already being changed and not showing in Unity editor play mode, a fresh build of the AssetBundles will help.
+
+There are asset mapping tables to be set up which allow for reducing resource load in the application. To set up this required mapping table for prefab assets (using the addressable methods), Unity will need developers to configure ("build") a mapping table for where to load asset prefabs from.
 
 For this, a UnityEditor window is available via `MirageXR>Assets>Build AssetBundles`, which will initiate building the AssetBundles for iOS, Android, and Hololens (WSAPlayer build target). In some cases, it may require opening the native `Window>Asset Management>Adressables>Groups` to create a `Build>New Build`.
 
