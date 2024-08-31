@@ -15,6 +15,7 @@ flowchart LR
 Software is only as good as the team that makes it, so we have adopted an agile development process to help an open community in developing MirageXR, its systems, and components. In this section, we describe what you need to do to contribute, compile, integrate, and release code in our repository. Compiling requires several config files to be set up (or shared from the core development team) with API keys, credentials, etc. to allow all services to run successfully. MirageXR will still run in editor (and probably compile), though it will gracefully degrade and switch off some of its core services.
 
 * [Agile Workflow in MirageXR](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/CONTRIBUTING.md) (= CONTRIBUTING.md)
+* [Mandatory Unity project setup](Setting-up-MirageXR)
 * [Compiling MirageXR](Compiling-MirageXR)
 * [Local Build Pipelines (Unity)](Local-Build-Pipelines)
 * [Configuring Corporate Design settings (Brand Manager)](Configuring-Corporate-Design-settings)
