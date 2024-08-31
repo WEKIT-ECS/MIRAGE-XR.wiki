@@ -4,7 +4,7 @@ MirageXR is an experience engine written in C# in Unity, which is built for crea
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
-    create-->serialize;
+    edit-->serialize;
     serialize-->transmit;
     transmit-->deserialize;
     deserialize-->play;
