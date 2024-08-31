@@ -9,7 +9,7 @@ After MirageXR has been configured (see [Setup](Setting-up-MirageXR), different 
 > Don't forget to set the desired build target to either `Android`, `iOS`, or `Universal Windows` (Hololens). The build target `Universal Windows` is only available on Windows machines, not on macOS. As alternative, to at least get the edit mode preview, the `Windows, Mac, Linux` build target is set to show the spatial UI.
 
 > [!Note]
-> If you want to build a localised version of MirageXR, don't forget to setup your own [Brand Configuration](Configuring-Corporate-Design-settings).
+> If you want to build a branded version of MirageXR, don't forget to setup your own [Brand Configuration](Configuring-Corporate-Design-settings).
 
 
 # Assets Mapping Table
