@@ -6,10 +6,10 @@ After MirageXR has been configured (see [Setup](Setting-up-MirageXR), different 
 - [Outlook: Local Build Pipelines](#future-outlook-local-build-pipelines)
 
 > [!Caution]
-> Don't forget to set the desired build target (at the moment preferably Android!)
+> Don't forget to set the desired build target.
 
 > [!Note]
-> If you want to build a localised version of MirageXR, don't forget to setup your own [Brand Configuration](Configuring-Corporate-Design-settings)!
+> If you want to build a localised version of MirageXR, don't forget to setup your own [Brand Configuration](Configuring-Corporate-Design-settings).
 
 
 # Assets Mapping Table
