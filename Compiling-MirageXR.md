@@ -6,7 +6,7 @@ After MirageXR has been configured (see [Setup](Setting-up-MirageXR), different 
 - [Outlook: Local Build Pipelines](#future-outlook-local-build-pipelines)
 
 > [!Caution]
-> Don't forget to set the desired build target.
+> Don't forget to set the desired build target to either Android, iOS, or Universal Windows (Hololens).
 
 > [!Note]
 > If you want to build a localised version of MirageXR, don't forget to setup your own [Brand Configuration](Configuring-Corporate-Design-settings).
