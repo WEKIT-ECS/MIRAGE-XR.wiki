@@ -12,7 +12,7 @@ The system utilises several APIs and packages that require API secrets etc. to b
 
 # Initialise git submodule
 
-Some code is moved into a core engine library, lib-lee, short for Learning Experience Engine library. This requires initialisation:
+Some code moved to a separate 'core engine' library, lib-lee (short for Learning Experience Engine library). This requires initialisation of git:
 
 ```
 git submodule init
