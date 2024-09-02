@@ -2,6 +2,7 @@ Developers have to configure a few things before being able to run Unity-play or
 
 The system utilises several APIs and packages that require API secrets etc. to be configured -- like IBM Watson, SketchFab, or Sentry. If these are not properly configured the way MirageXR expects them, some or all functionality will not work properly. For example, if IBM Watson credentials are not provided, Character Augmentations cannot use AI mode, and the app start will likely trigger some non-fatal errors.
 
+- [Initialise git submodule](#initialise-git-submodule)
 - [API keys](#api-keys)
 - [Assets Mapping Table](#assets-mapping-table)
 - [Build](#build)
@@ -9,7 +10,7 @@ The system utilises several APIs and packages that require API secrets etc. to b
 > [!Caution]
 > Don't forget to set the desired build target (at the moment preferably Android!)
 
-# Learning Experience Engine library package (lib-lee)
+# Initialise git submodule
 
 Some code is moved into a core engine library, lib-lee, short for Learning Experience Engine library. This requires initialisation:
 
