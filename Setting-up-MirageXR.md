@@ -9,6 +9,15 @@ The system utilises several APIs and packages that require API secrets etc. to b
 > [!Caution]
 > Don't forget to set the desired build target (at the moment preferably Android!)
 
+# Learning Experience Engine library package (lib-lee)
+
+Some code is moved into a core engine library, lib-lee, short for Learning Experience Engine library. This requires initialisation:
+
+```
+git submodule init
+git submodule update
+```
+
 # API keys
 
 > [!CAUTION]
