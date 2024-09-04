@@ -6,7 +6,7 @@ The `View.prefab` is a wrapper for `mobileUI_v2.prefab`, and can be found in `As
 
 # World Space (Spatial) UI
 
-Currently, loading the Assets/MirageXR/Scenes/ActivitySelection` scene via the PlatformManager's private variable `ActivitySelectionScene` --instantiating in `Assets/MirageXR/Scripts/AppStart.cs` the scene into the hierarchy:
+Currently, loading the `Assets/MirageXR/Scenes/ActivitySelection` scene via the PlatformManager's private variable `ActivitySelectionScene` --instantiating in `Assets/MirageXR/Scripts/AppStart.cs` the scene into the hierarchy:
 
 ```
     private static IEnumerator LoadScene()
