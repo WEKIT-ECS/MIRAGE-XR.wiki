@@ -19,4 +19,4 @@ Currently, loading the Assets/MirageXR/Scenes/ActivitySelection` scene via the P
     }
 ```
 
-In the future, this will be instantiated the same way as the Mobile UI.
+In the future, this will be instantiated the same style as the Mobile UI, using the `World Space Objects`.
