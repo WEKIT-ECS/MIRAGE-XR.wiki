@@ -29,7 +29,7 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 
 # Adapting MirageXR to specific platforms
 
-* [Platform Manager][Platform-Manager]
+* [Platform Manager](Platform-Manager)
 
 # Components
 
