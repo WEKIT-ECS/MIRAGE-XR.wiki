@@ -2,6 +2,10 @@
 
 All good things start with cloning, so grab the link from the repository start page and clone into a local directory. If developing on Windows, remember that there is a 255-character limit to file paths, so you would want to clone into a directory high up in the hierarchy, if not top level.
 
+```
+git clone git@github.com:WEKIT-ECS/MIRAGE-XR.git
+```
+
 > [!Caution]
 > At the moment, only ssh git is supported. This means setting up your own private ssh key and [adding its public key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to your github account.
 
