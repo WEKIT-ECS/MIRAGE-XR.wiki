@@ -1,3 +1,12 @@
+# Clone
+
+All good things start with cloning, so grab the link from the repository start page and clone into a local directory. If developing on Windows, remember that there is a 255-character limit to file paths, so you would want to clone into a directory high up in the hierarchy, if not top level.
+
+> [!Caution]
+> At the moment, only ssh git is supported. This means setting up your own private ssh key and [adding its public key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to your github account.
+
+# Configure
+
 Developers have to configure a few things before being able to run Unity-play or to compile apps for specific Build Targets. Additionally, there are optional (!) [Corporate Design settings](Configuring-Corporate-Design-settings) that are good to know about and that allow configuring different apps from the same build project. 
 
 The system utilises several APIs and packages that require API secrets etc. to be configured -- like IBM Watson, SketchFab, or Sentry. If these are not properly configured the way MirageXR expects them, some or all functionality will not work properly. For example, if IBM Watson credentials are not provided, Character Augmentations cannot use AI mode, and the app start will likely trigger some non-fatal errors.
@@ -9,9 +18,6 @@ The system utilises several APIs and packages that require API secrets etc. to b
 
 > [!Caution]
 > Don't forget to set the desired build target (at the moment preferably Android!)
-
-> [!Caution]
-> At the moment, only ssh git is supported. This means setting up your own private ssh key and [adding its public key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to your github account.
 
 # Install git lfs
 
