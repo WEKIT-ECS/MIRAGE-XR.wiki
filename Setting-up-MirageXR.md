@@ -10,6 +10,12 @@ The system utilises several APIs and packages that require API secrets etc. to b
 > [!Caution]
 > Don't forget to set the desired build target (at the moment preferably Android!)
 
+# Install git lfs (large file system support)
+
+```
+git lfs install
+```
+
 # Initialise git submodule
 
 Some code moved to a separate 'core engine' library, lib-lee (short for Learning Experience Engine library). This requires initialisation of git:
