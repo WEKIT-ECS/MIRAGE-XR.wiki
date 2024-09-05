@@ -26,11 +26,11 @@ The LearningExperienceEngine GameObject has a `LearningExperience.cs` script att
 
 It starts up the following managers:
 
-* BrandManager: Handles Configuration
-* ActivityManager: Handles storage, retrieval, and instantiation of activities
-* AugmentationManager: Handles storage, retrieval, and instantiation of content game objects on augmentation level
-* MoodleManager: Deals with Moodle communication
-* WorkplaceManager: Handles storage, retrieval, and instantiation of content game objects into the scene on learning environment level
-* ExceptionManager: Hooks into the global exception handling routines to report Debug log info to Sentry automatically
-* AuthManager: OpenID connect login management for the [lxr](https://github.com/WEKIT-ECS/lxr) repository service 
-* UserSettings (static): Handles storage and retrieval of user settings (such as grid width or persisting login data)
+* `BrandManager`: Handles Configuration
+* `ActivityManager`: Handles storage, retrieval, and instantiation of activities
+* `AugmentationManager`: Handles storage, retrieval, and instantiation of content game objects on augmentation level
+* `MoodleManager`: Deals with Moodle communication
+* `WorkplaceManager`: Handles storage, retrieval, and instantiation of content game objects into the scene on learning environment level
+* `ExceptionManager`: Hooks into the global exception handling routines to report Debug log info to Sentry automatically
+* `AuthManager`: OpenID connect login management for the [lxr](https://github.com/WEKIT-ECS/lxr) repository service 
+* `UserSettings` (static): Handles storage and retrieval of user settings (such as grid width or persisting login data)
