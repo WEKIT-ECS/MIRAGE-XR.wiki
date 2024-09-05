@@ -32,12 +32,15 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 * [Start Scene](start-scene)
 * [Platform Manager](Platform-Manager)
 
-# Components
+# Content Management
 
 * [Implementing Augmentations](Augmentations)
 * [Activities](Activity-Manager)
 * [Workplaces](Workplaces)
-* [xAPI Manager](Experience-Manager)
+* [xAPI Manager: Logging user behaviour](Experience-Manager)
+
+# Components
+
 * [Tutorial Manager](Tutorial-Manager)
 * [Tutorial Manager UI](TutorialManager-dialogue-system)
 * [Image Target Manager](ImageTargetManager)
