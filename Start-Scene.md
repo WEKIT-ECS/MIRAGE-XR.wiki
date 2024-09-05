@@ -4,21 +4,21 @@ The main scene of MirageXR is [Start](https://github.com/WEKIT-ECS/MIRAGE-XR/blo
 
 The Root GameObject has a `RootObject.cs` script attached to it. It instantiates the following managers:
 
-* [Platform Manager](Platform-Manager)
-* MirageXRServiceBootstrapper
-* ImageTargetManagerWrapper
-* CalibrationManager
-* FloorManagerWrapper 
+* [Platform Manager](Platform-Manager): In charge of instantiating the platform-specific UI (world space Spatial UI or mobile UI)
+* MirageXRServiceBootstrapper: Instantiates i5 services (xAPI, sketchfab login)
+* ImageTargetManagerWrapper: Wrapper for AR image tracking functionality branching off to platform-specific implementations
+* CalibrationManager: Wrapper for workplace calibration routines, branching for platform-specific code 
+* FloorManagerWrapper
 * PlaneManagerWrapper 
 * PointCloudManager
 * GridManager
 * CameraCalibrationChecker
 * EditorSceneService
-* WorkplaceController
-* ContentAugmentationController 
-* AIManager
-* OpenAIManager
-* VirtualInstructorManager (about to be renamed VirtualInstructorOrchestrator)
+* WorkplaceController: Key script for instantiating the environment views as described in IEEE p1589-2020 ARLEM workplace models
+* ContentAugmentationController: Key script for instantiating the content augmentation views as described in IEEE p1589-2020 ARLEM workplace models
+* AIManager: Wrapper for AI services on [lxr](https://github.com/WEKIT-ECS/lxr) repository
+* OpenAIManager: Wrapper for chatGPT services (legacy)
+* VirtualInstructorManager (about to be renamed VirtualInstructorOrchestrator): Manager to orchestrate activity of multiple AIs
 
 # Managers (LearningExperienceEngine)
 
