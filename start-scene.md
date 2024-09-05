@@ -1,0 +1,1 @@
+The main scene of MirageXR is [Start](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/Assets/MirageXR/Scenes/Start.unity). It features all key GameObjects, including a Root object and a LearningExperienceEngine object, to which the main logic of the app is attached in various manager scripts.
