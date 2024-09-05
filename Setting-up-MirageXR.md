@@ -10,6 +10,9 @@ The system utilises several APIs and packages that require API secrets etc. to b
 > [!Caution]
 > Don't forget to set the desired build target (at the moment preferably Android!)
 
+> [!Caution]
+> At the moment, only ssh git is supported. This means setting up your own private ssh key and [adding its public key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to your github account.
+
 # Install git lfs
 
 Some files in the repository are very large. This requires [git lfs](https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage) support. Install lfs support globally with this command:
