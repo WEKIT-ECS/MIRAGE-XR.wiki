@@ -10,7 +10,7 @@ The system utilises several APIs and packages that require API secrets etc. to b
 > [!Caution]
 > Don't forget to set the desired build target (at the moment preferably Android!)
 
-# git lfs
+# Install git lfs
 
 Some files in the repository are very large. This requires [git lfs](https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage) support. Install lfs support globally with this command:
 
