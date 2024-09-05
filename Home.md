@@ -34,14 +34,13 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 
 # Components
 
-* [Activity Manager](Activity-Manager)
-* [Experience Manager](Experience-Manager)
+* [Implementing Augmentations](Augmentations)
+* [Activities](Activity-Manager)
 * [Workplaces](Workplaces)
-* [Augmentations](Augmentations)
+* [xAPI Manager](Experience-Manager)
 * [Tutorial Manager](Tutorial-Manager)
 * [Tutorial Manager UI](TutorialManager-dialogue-system)
 * [Image Target Manager](ImageTargetManager)
-* [Sharing with Orkestra](Sharing-with-Orkestra)
 
 # UI/Ux
 
