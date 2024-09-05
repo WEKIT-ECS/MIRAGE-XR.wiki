@@ -22,7 +22,6 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 * [CI Pipelines explained](CI-pipelines)
 * [Generate Changelog](Making-a-new-Changelog.md)
 * [Tools for Code Sanitizing and Maintenance](cmd-gardening)
-* [Start Scene](start-scene)
 
 # Events
 
@@ -30,6 +29,7 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 
 # Adapting MirageXR to specific platforms
 
+* [Start Scene](start-scene)
 * [Platform Manager](Platform-Manager)
 
 # Components
