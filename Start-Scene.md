@@ -22,5 +22,5 @@ The Root GameObject has a `RootObject.cs` script attached to it. It instantiates
 
 # Managers (LearningExperienceEngine)
 
-The LearningExperienceEngine GameObject has a `LearningExperience.cs` script attached to it. It is instantiated and initialized in the above Root object, first thing. This script comes from lib-lee and sources are available as embedded package in `/Packages/com.wekit-ecs.lib-lee/`.
+The LearningExperienceEngine GameObject has a `LearningExperience.cs` script attached to it. It is instantiated and initialized in the above Root object, first thing. This script comes from [lib-lee](https://github.com/WEKIT-ECS/lib-lee) and sources are available as embedded package in `/Packages/com.wekit-ecs.lib-lee/`.
 
