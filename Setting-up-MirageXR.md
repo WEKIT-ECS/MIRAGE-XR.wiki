@@ -5,9 +5,9 @@ Developers have to configure a few things before being able to run Unity-play or
 The system utilises several APIs and packages that require API secrets etc. to be configured -- like IBM Watson, SketchFab, or Sentry. If these are not properly configured the way MirageXR expects them, some or all functionality will not work properly. For example, if IBM Watson credentials are not provided, Character Augmentations cannot use AI mode, and the app start will likely trigger some non-fatal errors.
 
 - [Clone](#clone)
-- [The right Unity version](#right-unity-version)
 - [Install git lfs](#install-git-lfs)
 - [Initialise git submodule](#initialise-git-submodule)
+- [The right Unity version](#right-unity-version)
 - [API keys](#api-keys)
 - [Assets Mapping Table](#assets-mapping-table)
 - [Build](#build)
