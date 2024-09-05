@@ -2,7 +2,24 @@ The main scene of MirageXR is [Start](https://github.com/WEKIT-ECS/MIRAGE-XR/blo
 
 # Managers (RootObject)
 
-The Root GameObject has a `RootObject.cs` script attached to it.
+The Root GameObject has a `RootObject.cs` script attached to it. It instantiates the following managers:
+
+* [Platform Manager](Platform-Manager)
+* LearningExperienceEngine (to initialise the below)
+* MirageXRServiceBootstrapper
+* ImageTargetManagerWrapper
+* CalibrationManager
+* FloorManagerWrapper 
+* PlaneManagerWrapper 
+* PointCloudManager
+* GridManager
+* CameraCalibrationChecker
+* EditorSceneService
+* WorkplaceController
+* ContentAugmentationController 
+* AIManager
+* OpenAIManager
+* VirtualInstructorManager
 
 # Managers (LearningExperienceEngine)
 
