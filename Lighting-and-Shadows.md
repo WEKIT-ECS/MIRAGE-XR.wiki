@@ -10,6 +10,11 @@ Rendering time is reduced, if non-point lights are used, as only the set directi
 
 * `PlaneManager`: The PlaneManager `ARFoundationPlaneBehaviour.cs` has now a new shadow material, set to `AdditionalDirectionalShadowReceiver`, which uses the shader graph for receiving shadows from the DevDunkStudio package.
 
+* `ARFeatheredPlane` prefab: has an additional mesh renderer material `AdditionalDirectionalShadowReceiver`:
+
+![image](https://github.com/user-attachments/assets/47cca4b2-c982-4465-bd67-0f0d2eb6ccc9)
+
 * Light settings: Shadows are configured in the directional light GameObject settings of `UserTorchLight`, setting shadows to `hard`.
 
-* URP settings: Additionally, the `Universal Render Pipeline Asset` prefab has been configured to set the `Max Distance` to 7, the smallest value that had a reasonable amount of shadows for the given lighting conditions, with shadow cascades activated.
+* URP settings: The `Universal Render Pipeline Asset` prefab has been configured to set the `Max Distance` to 7, the smallest value that had a reasonable amount of shadows for the given lighting conditions, with shadow cascades activated.
+
