@@ -12,4 +12,4 @@ The PlaneManager `ARFoundationPlaneBehaviour.cs` has now a new shadow material, 
 
 Shadows are configured in both the directional light GameObject settings, settings shadows to `hard`.
 
-Additionally, the `Universal Render Pipeline Asset` prefab has been configured to set the `Max Distance` to 5, the smallest value that had a reasonable amount of shadows for the given lighting conditions, with shadow cascades activated.
+Additionally, the `Universal Render Pipeline Asset` prefab has been configured to set the `Max Distance` to 7, the smallest value that had a reasonable amount of shadows for the given lighting conditions, with shadow cascades activated.
