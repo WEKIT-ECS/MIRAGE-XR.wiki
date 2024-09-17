@@ -8,9 +8,9 @@ Rendering time is reduced, if non-point lights are used, as only the set directi
 
 # Shadows
 
-* `PlaneManager`: The PlaneManager `ARFoundationPlaneBehaviour.cs` has now a new shadow material, set to `AdditionalDirectionalShadowReceiver`, which uses the shader graph for receiving shadows from the DevDunkStudio package.
+* `PlaneManager`: the PlaneManager has an `ARFeatheredPlane` prefab with an `ARFoundationPlaneBehaviour` component script. This script has now a new shadow material, set to `AdditionalDirectionalShadowReceiver`, which uses the shader graph for receiving shadows from the DevDunkStudio package.
 
-* `ARFeatheredPlane` prefab: has an additional mesh renderer material `AdditionalDirectionalShadowReceiver`:
+* `ARFeatheredPlane` prefab: The prefab additionally has a second mesh renderer material `AdditionalDirectionalShadowReceiver`:
 
 ![image](https://github.com/user-attachments/assets/47cca4b2-c982-4465-bd67-0f0d2eb6ccc9)
 
