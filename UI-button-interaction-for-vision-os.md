@@ -4,10 +4,11 @@ The start scene will need to contain a manager with the **SpatialUIManager** scr
 The **PolySpatialInputActions** input actions should look like this: 
 ![image](https://github.com/user-attachments/assets/75017483-1ca2-4a4f-ab19-a88f3cb54ff2)
 
-Currently a button need the **SpatialUIButton** script found in the polyspatial samples in order to register clicks. The regular Button component will not work for triggering onClick events but can be left enabled as the hover effects still work. A box collider may also be needed. To trigger an event when the button is pressed you will need a script to subscribe to the `WasPressed` action from the `SpatialUIButton` script.
-Example:
-![image](https://github.com/user-attachments/assets/332bf63c-b571-4271-b8c2-8ded4d501dee)
+Buttons can use the simple script **VisionOSButtonInteraction** to invoke a unity event. The script looks like this:
+![image](https://github.com/user-attachments/assets/9832fae8-56a1-4305-9de8-6cef9c219665)
 
+The script can be assigned like this in one of the spatial view scripts (you may want to move this logic):
+![image](https://github.com/user-attachments/assets/6cea4ad2-4d9b-4eac-9784-5151ddc450fe)
 
-The button should look like this:
-![image](https://github.com/user-attachments/assets/ca6181dc-6cb6-46f3-800a-d56e7a5a43c4)
+MRTK config data providers:
+![image](https://github.com/user-attachments/assets/19cc27df-544f-4bee-953b-b40f6335cfd7)
