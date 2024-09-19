@@ -5,7 +5,7 @@ The **PolySpatialInputActions** input actions should look like this:
 ![image](https://github.com/user-attachments/assets/75017483-1ca2-4a4f-ab19-a88f3cb54ff2)
 
 Buttons can use the simple script **VisionOSButtonInteraction** to invoke a unity event. The script looks like this:
-`
+```
 using System;
 using UnityEngine;
 using UnityEngine.Events;
@@ -25,10 +25,10 @@ namespace MirageXR
 
     }
 }
-`
+```
 
 The script can be assigned like this in one of the spatial view scripts (you may want to move this logic):
-`
+```
 #if UNITY_VISIONOS
         void Start()
         {
@@ -51,7 +51,7 @@ The script can be assigned like this in one of the spatial view scripts (you may
         public void SetActionOnButtonAddNewActivityClick(UnityAction action) => _buttonAddNewActivity.SafeSetListener(action);
         public void SetActionOnInputFieldSearchValueChanged(UnityAction<string> action) => _searchField.SafeSetListener(action);
 #endif
-`
+```
 
 MRTK config data providers:
 ![image](https://github.com/user-attachments/assets/19cc27df-544f-4bee-953b-b40f6335cfd7)
