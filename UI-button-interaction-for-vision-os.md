@@ -13,4 +13,4 @@ The script can be assigned like this in one of the spatial view scripts (you may
 MRTK config data providers:
 ![image](https://github.com/user-attachments/assets/19cc27df-544f-4bee-953b-b40f6335cfd7)
 
-Check branch herman1412/visionos-build-test for working button interaction
+Check branch **herman1412/visionos-build-test** for working button interaction
