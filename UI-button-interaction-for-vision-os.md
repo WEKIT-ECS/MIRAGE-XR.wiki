@@ -27,7 +27,7 @@ namespace MirageXR
 }
 ```
 
-The script can be assigned like this in one of the spatial view scripts (you may want to move this logic):
+The script can be assigned like this in one of the spatial view scripts, this is from the **MainScreenSpatialView** script:
 ```
 #if UNITY_VISIONOS
         void Start()
