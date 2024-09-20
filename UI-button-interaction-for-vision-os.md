@@ -1,8 +1,14 @@
-The start scene will need to contain a manager with the **SpatialUIManager** script and the **PolySpatialInputActions** input actions reference assigned to it. You may also need the **XRTouchSpaceInteractor** script with the same input action reference.
-![image](https://github.com/user-attachments/assets/e409b64e-6593-42cc-b686-04aad10297b0)
+# Set up the PolySpatialInputAction mappings
+
+PolySpatial provides an InputMap in `Assets/Samples/PolySpatial/InputMaps`. Select the **PolySpatialInputActions** and assign them via button click as project-wide input actions.
 
 The **PolySpatialInputActions** input actions should look like this: 
 ![image](https://github.com/user-attachments/assets/75017483-1ca2-4a4f-ab19-a88f3cb54ff2)
+
+# Scene set up
+
+The start scene will need to contain a manager with the **SpatialUIManager** script and the **PolySpatialInputActions** input actions reference assigned to it. You may also need the **XRTouchSpaceInteractor** script with the same input action reference.
+![image](https://github.com/user-attachments/assets/e409b64e-6593-42cc-b686-04aad10297b0)
 
 Buttons can use the simple script **VisionOSButtonInteraction** to invoke a unity event. The script looks like this:
 ```
