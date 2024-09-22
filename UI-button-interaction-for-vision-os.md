@@ -75,9 +75,9 @@ unchanged:
 
 OLD:
 
-# Scene set up
+# Alternative script injection
 
-The start scene will need to contain a manager with the **SpatialUIManager** script and the **PolySpatialInputActions** input actions reference assigned to it. You may also need the **XRTouchSpaceInteractor** script with the same input action reference.
+You may also need the **XRTouchSpaceInteractor** script with the same input action reference.
 
 ![image](https://github.com/user-attachments/assets/e409b64e-6593-42cc-b686-04aad10297b0)
 
@@ -129,6 +129,10 @@ The script can be assigned like this in one of the spatial view scripts, this is
         public void SetActionOnInputFieldSearchValueChanged(UnityAction<string> action) => _searchField.SafeSetListener(action);
 #endif
 ```
+
+# Remove MRTk data providers
+
+Most (all?) data providers can be removed as we phase it out.
 
 MRTK config data providers:
 ![image](https://github.com/user-attachments/assets/19cc27df-544f-4bee-953b-b40f6335cfd7)
