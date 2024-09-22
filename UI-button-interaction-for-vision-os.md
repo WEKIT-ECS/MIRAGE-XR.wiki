@@ -44,7 +44,13 @@ and
 
 ![image](https://github.com/user-attachments/assets/ad57df6d-2945-4cde-9b5d-caef0385e54c)
 
-Also, the `Eye Gaze Interaction Profile` needs to be added to the `OpenXR` settings:
+And `PolySpatialXRHMD` should be added to the Settings panel:
+
+![image](https://github.com/user-attachments/assets/3b555b65-e619-4ce1-9ea0-f75a6862f692)
+
+## OpenXR settings
+
+`Eye Gaze Interaction Profile` needs to be added to the `OpenXR` settings:
 
 ![image](https://github.com/user-attachments/assets/9e8938c7-b5e8-46c2-a087-a2aa1531529a)
 
