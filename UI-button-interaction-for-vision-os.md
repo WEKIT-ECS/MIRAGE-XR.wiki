@@ -1,9 +1,60 @@
-# Set up the PolySpatialInputAction mappings
+# Scene setup required
+
+## XR origin, ray cast, plane management
+
+In scene `Start`, the GameObject `MixedRealityPlayspace` needs to have an `XROrigin`, the `ARRaycastManager` (from AR Foundation), `ARPlaneManager` (from AR Foundation), and `InputActionManager` (from XR Interaction). The InputActionManager needs to have `XRI Default Input Actions` (XR Interaction Samples - Starter Assets) and `XRI PolySpatial Input Actions` to be added (from XR Interaction Samples from the VisionOS sample) -- add the Samples via Package Manager!
+
+![image](https://github.com/user-attachments/assets/fd86007a-3924-445b-ab04-2e1c4d47ba68)
+
+## Camera setup
+
+Next, `MainCamera` needs to also have a `VolumeCamera` attached, with `Unbounded_VolumeCameraConfiguration` selected. Consequently also a `VolumeCameraResizer` with `Scale to fit`. `MixedRealityInputModule` might have to be inactivated, same as `ConeCastGazeProvider`. 
+
+![image](https://github.com/user-attachments/assets/6ff9c2cb-9b97-4c9b-bbea-c0f84786dcc1)
+
+Two `Tracked Pose Driver` game objects complement this: the first one from the `Input System` package, the second one is system-level (coming from XR legacy input helpers package, probably not needed). They both set up XR device position/rotation/state information for the `Input System`.
+
+![image](https://github.com/user-attachments/assets/63f5f63f-08b1-4708-b4bf-6a379a4eef02)
+
+## XR rig
+
+The `XRI_simple_rig` prefab from the XR Interaction samples needs to be added to the `Root` game object, removing the `Scene Camera`. Since XR origin and AR session are already initiated somewhere else, they can be removed / deactivated. This leaves only the `XRInteractionManager` component here - and the child game objects setting up input mappings.
+
+![image](https://github.com/user-attachments/assets/fbc55701-e12c-48df-ab27-beee5e7954d3)
+
+`Primary Interaction Group` and `Secondary Interaction Group Variant` can have the XRInteractionManager directly assigned:
+
+![image](https://github.com/user-attachments/assets/2f87839d-25bc-4a33-9bf7-c2097c89495f)
+
+Poke and NearFarInteractors should allow for UI interaction:
+
+![image](https://github.com/user-attachments/assets/d389929f-2b16-438a-a215-ea58fb3f8e4f)
+
+![image](https://github.com/user-attachments/assets/6fb090bc-7bc1-4a13-af52-56728a183855)
+
+# Set up the PolySpatialInputAction mappings in project settings
 
 PolySpatial provides an InputMap in `Assets/Samples/PolySpatial/InputMaps`. Select the **PolySpatialInputActions** and assign them via button click as project-wide input actions.
 
 The **PolySpatialInputActions** input actions should look like this: 
-![image](https://github.com/user-attachments/assets/75017483-1ca2-4a4f-ab19-a88f3cb54ff2)
+
+![image](https://github.com/user-attachments/assets/00f0f396-bdf9-44cb-9385-00f8a1a42080)
+
+and
+
+![image](https://github.com/user-attachments/assets/ad57df6d-2945-4cde-9b5d-caef0385e54c)
+
+Also, the `Eye Gaze Interaction Profile` needs to be added to the `OpenXR` settings:
+
+![image](https://github.com/user-attachments/assets/9e8938c7-b5e8-46c2-a087-a2aa1531529a)
+
+The `Apple visionOS` settings remain unchanged:
+
+![image](https://github.com/user-attachments/assets/bc77c019-71c8-4139-826d-9b7c72524cd5)
+
+Mind it that the setting `Upper Limb Visibility` currently is not set by the play-to-device mode for unbounded volume cameras, but only is enforced when building (PolySpatial 1.3.9).
+
+
 
 # Scene set up
 
