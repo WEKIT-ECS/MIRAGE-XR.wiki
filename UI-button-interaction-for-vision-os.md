@@ -60,7 +60,20 @@ The `Apple visionOS` settings remain unchanged:
 
 Mind it that the setting `Upper Limb Visibility` currently is not set by the play-to-device mode for unbounded volume cameras, but only is enforced when building (PolySpatial 1.3.9).
 
+## PolySpatial settings
 
+unchanged:
+
+![image](https://github.com/user-attachments/assets/9de10485-7800-4aa5-ab50-0c915a5b8648)
+
+# Make GameObject interactable
+
+![image](https://github.com/user-attachments/assets/90322b10-4da9-4f5c-b3e9-00090eed2216)
+
+
+----
+
+OLD:
 
 # Scene set up
 
