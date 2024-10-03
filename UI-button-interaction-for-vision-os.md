@@ -71,6 +71,12 @@ unchanged:
 ![image](https://github.com/user-attachments/assets/90322b10-4da9-4f5c-b3e9-00090eed2216)
 
 
+# Fix broken shader
+
+If there is a shader errors flagged in line 146, replace this line with 
+`#if defined(SHADOWS_SHADOWMASK) && (UNITY_ALLOWED_MRT_COUNT > 4)`
+in the the Unity shader core package.
+
 ----
 
 OLD:
