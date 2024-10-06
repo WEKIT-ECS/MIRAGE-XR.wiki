@@ -74,7 +74,7 @@ unchanged:
 
 If there is a shader errors flagged in line 146, replace this line with 
 `#if defined(SHADOWS_SHADOWMASK) && (UNITY_ALLOWED_MRT_COUNT > 4)`
-in the the Unity shader graph core package.
+in the the Unity shader graph core package. File name: `PBRDeferredPass.hlsl`
 
 # Packages
 
