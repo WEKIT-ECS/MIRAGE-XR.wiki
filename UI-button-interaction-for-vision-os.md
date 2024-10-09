@@ -34,9 +34,9 @@ Poke and NearFarInteractors should allow for UI interaction:
 
 # Set up the PolySpatialInputAction mappings in project settings
 
-PolySpatial provides an InputMap in `Assets/Samples/PolySpatial/InputMaps`. Select the **PolySpatialInputActions** and assign them via button click as project-wide input actions.
+PolySpatial and XRInteraction samples both provide InputMaps (in `Assets/Samples/PolySpatial/InputMaps` and in `Assets/Samples/XRInteractionToolkit/3.0.5/VisionOS/Input`). Select the **XRIPolySpatialInputActions** and assign them via button click as project-wide input actions.
 
-The **PolySpatialInputActions** input actions should look like this: 
+The **XRIPolySpatialInputActions** input actions should look like this: 
 
 ![image](https://github.com/user-attachments/assets/00f0f396-bdf9-44cb-9385-00f8a1a42080)
 
