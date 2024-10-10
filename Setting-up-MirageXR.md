@@ -9,8 +9,7 @@ The system utilises several APIs and packages that require API secrets etc. to b
 - [Initialise git submodule](#initialise-git-submodule)
 - [The right Unity version](#right-unity-version)
 - [API keys](#api-keys)
-- [Assets Mapping Table](#assets-mapping-table)
-- [Build](#build)
+- [Photon](#photon)
 
 > [!Caution]
 > Don't forget to set the desired build target (at the moment preferably Android!)
@@ -101,3 +100,7 @@ AI_PASSWORD=password
 * Sentry client token: Place the file `SentryCliOptions.asset` into the folder `Assets/Plugins/Sentry/`. It seems that you could potentially do a lot with the auth token, depending on the allowed scopes that were checked when generating it, e.g., changing settings in the workspace or reading the error logs (see also https://github.com/expo/sentry-expo/issues/321#issuecomment-1464335081). We therefore have excluded this file as well via the .gitignore and you will have to place it as `Assets/Plugins/Sentry/SentryCliOptions.asset` manually. Once the file has been added, you can validate that its settings were correctly read by opening `Tools>Sentry` and checking if it shows an Auth token: 
 
 ![sentry-authtoken](https://github.com/WEKIT-ECS/MIRAGE-XR/assets/183296/bfffd45a-42ec-4a20-96b0-8b357cb5e41e)
+
+# Photon
+
+If you do not have a license key for Photon Fusion and Photon Voice, then remove the four compiler directives `READY_PLAYER_ME`, `XRSHARED_ADDON_AVAILABLE`, `FUSION_WEAVER`, and `FUSION2` from the current/desired build target in `Edit` > `Project Settings` > `Player`.
