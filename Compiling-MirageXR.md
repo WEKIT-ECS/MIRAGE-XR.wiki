@@ -1,6 +1,7 @@
 After MirageXR has been configured (see [Setup](Setting-up-MirageXR), different builds can be generated. This includes the possibility to run the build process multiple times with different [Brand configurations](Configuring-Corporate-Design-settings), generating different apps with different name, look, and selection of content types to be made available in the editor.
 
 - [Set Build Target](#set-build-target)
+- [Set XR Managers back to default](#set-xr-managers-default-values)
 - [Assets Mapping Table](#assets-mapping-table)
 - [Build](#build)
 - [Outlook: Local Build Pipelines](#future-outlook-local-build-pipelines)
@@ -41,6 +42,10 @@ For this, a UnityEditor window is available via `MirageXR>Assets>Build AssetBund
         "XboxOne"
     ],
 ```
+
+# Set XR managers default values
+
+If you have changed any of the settings to force UI (PlatformManager) or force a specific XR management (PlaneManager, FloorManager, ImageTargetManager, ...), then now is a good time to turn off or set them back to default.
 
 # Shaders to include
 
