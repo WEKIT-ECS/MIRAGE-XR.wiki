@@ -29,6 +29,27 @@ Since some gameobjects are only created programmatically, the builds not always 
 
 Switch the build target to either `iOS`, `Android`, or `Universal Windows` (target: Hololens) and `File>Build Settings>Build`. Sometimes, the files of previous builds will need to be removed to force Unity to compile everything fresh, and not use cached versions of earlier builds.
 
+> [!IMPORTANT]  
+> Vuforia is missing the exclude build target for visionOS and for iOS, we are only using it on `WSA`. This has to be manually patched in the Unity package cache at `Library/PackageCache/com.ptc.vuforia.engine@b724a8714d15/Vuforia/Scripts/VuforiaScripts.asmdef`:
+
+```
+    "excludePlatforms": [
+        "GameCoreScarlett",
+        "GameCoreXboxOne",
+        "iOS",
+        "LinuxStandalone64",
+        "CloudRendering",
+        "PS4",
+        "PS5",
+        "Stadia",
+        "Switch",
+        "tvOS",
+        "visionOS",
+        "WebGL",
+        "XboxOne"
+    ],
+```
+
 # Future Outlook: Local Build Pipelines
 
 We are working on local build pipelines, available via the menu `MirageXR/Build/`. This is experimental and not sufficiently configured, but it will, in the future, allow overriding build settings programmatically by code using the UnityEditor window class [`LocalBuildPipeline.cs`](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/Assets/MirageXR/Automation/Editor/LocalBuildPipeline.cs).
