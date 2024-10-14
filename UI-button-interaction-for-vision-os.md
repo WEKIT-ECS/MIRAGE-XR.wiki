@@ -2,7 +2,7 @@
 
 ## XR origin, ray cast, plane management
 
-In scene `Start`, the GameObject `MixedRealityPlayspace` needs to have an `XROrigin`, the `ARRaycastManager` (from AR Foundation), `ARPlaneManager` (from AR Foundation), and `InputActionManager` (from XR Interaction). The InputActionManager needs to have `XRI Default Input Actions` (XR Interaction Samples - Starter Assets) and `XRI PolySpatial Input Actions` to be added (from XR Interaction Samples from the VisionOS sample) -- add the Samples via Package Manager!
+In scene `Start`, the GameObject `MixedRealityPlayspace` needs to have an `XROrigin`, the `ARRaycastManager` (from AR Foundation), `ARPlaneManager` (from AR Foundation), and `InputActionManager` (from XR Interaction). The InputActionManager should only have the `XRI PolySpatial Input Actions` (from XR Interaction Samples from the VisionOS sample). The input action is included in the project.
 
 ![image](https://github.com/user-attachments/assets/fd86007a-3924-445b-ab04-2e1c4d47ba68)
 
