@@ -7,12 +7,7 @@ In scene `Start`, the GameObject `MixedRealityPlayspace` needs to have an `XROri
 ![image](https://github.com/user-attachments/assets/fd86007a-3924-445b-ab04-2e1c4d47ba68)
 
 ## Camera setup
-
-Next, `MainCamera` needs to also have a `VolumeCamera` attached, with `Unbounded_VolumeCameraConfiguration` selected. Consequently also a `VolumeCameraResizer` with `Scale to fit`. `MixedRealityInputModule` might have to be inactivated, same as `ConeCastGazeProvider`. 
-
-![image](https://github.com/user-attachments/assets/6ff9c2cb-9b97-4c9b-bbea-c0f84786dcc1)
-
-Two `Tracked Pose Driver` game objects complement this: the first one from the `Input System` package, the second one is system-level (coming from XR legacy input helpers package, probably not needed). They both set up XR device position/rotation/state information for the `Input System`.
+Two `Tracked Pose Driver` game objects should be included on the main camera: the first one from the `Input System` package, the second one is system-level (coming from XR legacy input helpers package, probably not needed). They both set up XR device position/rotation/state information for the `Input System`.
 
 ![image](https://github.com/user-attachments/assets/63f5f63f-08b1-4708-b4bf-6a379a4eef02)
 
