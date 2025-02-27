@@ -264,3 +264,15 @@ Now you can create an admin account. Change the email and password:
 ```console
 docker compose exec worker cd learninglocker && node learninglocker/cli/dist/server createSiteAdmin EMAIL Main PASSWORD 
 ```
+
+# Server Update
+
+The back-end lxr (both develop and production) are running as systemd services (lxr.service and lxr-develop.service), see lxr Wiki.
+
+The other services (keycloak, minio, rethinkdb, the moodle's, the lrs) may require manual starting, see start.sh in root, with
+
+```
+docker compose up -d
+```
+
+to be executed in each of their directories.
