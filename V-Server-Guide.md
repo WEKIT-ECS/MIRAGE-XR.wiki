@@ -2,7 +2,7 @@
 
 The back-end lxr (both develop and production) are running as systemd services (lxr.service and lxr-develop.service), see lxr Wiki.
 
-The other services (keycloak, minio, rethinkdb, the moodle's, the lrs) may require manual starting, see start.sh in root, with
+The other services (keycloak, minio, rethinkdb, the moodle's, the lrs) may require manual (re-)starting, see start.sh in root, with
 
 ```
 docker compose up -d
