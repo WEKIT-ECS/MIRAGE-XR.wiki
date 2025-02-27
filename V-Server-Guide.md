@@ -1,4 +1,4 @@
-# Server Update
+# Server Maintenance
 
 The back-end lxr (both develop and production) are running as systemd services (lxr.service and lxr-develop.service), see lxr Wiki.
 
