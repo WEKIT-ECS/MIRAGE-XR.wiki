@@ -38,6 +38,7 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 * [Activities](Activity-Manager)
 * [Workplaces](Workplaces)
 * [xAPI Manager: Logging user behaviour](Experience-Manager)
+* [Deep Links](Deep-Links)
 
 # Components
 
