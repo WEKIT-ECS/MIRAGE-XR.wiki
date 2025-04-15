@@ -51,7 +51,7 @@ If you have changed any of the settings to force UI (PlatformManager) or force a
 
 Since some gameobjects are only created programmatically, the builds not always get it right to include all required shaders. To circumvent this, it is possible to add under `Project Settings>Graphics>Shader Loading>Preloaded Shaders` an asset with the `TrackedShaderVariants` (which can be stored in the same sub group to an asset using `Save to asset...`). The `TrackerShaderVariants` asset is stored in the path `Assets/MirageXR/Rendering`.
 
-There are other settings that might be relevant in URP:
+There are other settings that might be relevant in URP, though this has not had the desired effect of dealing with the black textures on VisionPro:
 
 ![image](https://github.com/user-attachments/assets/197559a8-e96d-4ef5-a0dc-52ea4ecdc22d)
 
