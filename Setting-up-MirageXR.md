@@ -32,7 +32,7 @@ git lfs install
 
 # Initialise git submodule
 
-Some code moved to a separate 'core engine' library, lib-lee (short for Learning Experience Engine library). This requires initialisation of git:
+Some code moved to a separate 'core engine' library, lib-lee (short for Learning Experience Engine library), and to a separate MirageXR-Conciliator library (which contains closed source code and config files). This requires initialisation of git:
 
 ```
 git submodule init
