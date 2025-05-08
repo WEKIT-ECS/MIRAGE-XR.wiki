@@ -32,7 +32,7 @@ git lfs install
 
 # Initialise git submodule
 
-Some code moved to a separate 'core engine' library, lib-lee (short for Learning Experience Engine library), and to a separate MirageXR-Conciliator library (which contains closed source code and config files). This requires initialisation of git:
+Some code moved to a separate 'core engine' library, lib-lee (short for Learning Experience Engine library), and to a separate MirageXR-Conciliator library (which contains closed source third party sources and general config data with API secrets). This requires initialisation of git:
 
 ```
 git submodule init
@@ -46,7 +46,7 @@ You can look up, which Unity version the project runs on by checking the [Projec
 # API keys
 
 > [!CAUTION]
-> For all APIs to work when compiling, you will require the keys to be set up accordingly. If you have been invited to contribute, you should have received these keys as a set of files, or should have been granted access to the files. 
+> For all APIs to work when compiling, you will require the keys to be set up accordingly. If you have been invited to contribute, you should have received these keys as a set of files, or should have been granted access to MirageXR-conciliator. 
 
 The API keys need to be set up as follows:
 
