@@ -2,6 +2,7 @@
 * [Agile Workflow](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/CONTRIBUTING.md)
 * [Setup](Setting-up-MirageXR)
 * [Compiling](Compiling-MirageXR)
+* [Build guide for VisionOS](Build-guide-for-VisionOS)
 
 **Functional logic**
 * [Events](Events)
