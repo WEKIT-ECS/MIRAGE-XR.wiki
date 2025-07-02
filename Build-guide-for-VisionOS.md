@@ -53,6 +53,7 @@ This section will go through the build process step by step.
 > The Addressables build is not required every time there are changes.
 > However if there is no time pressure and as a sanity check it is good to preform.
 > For more info on the asset bundles check `Assets Mapping Table` under the `Compiling MirageXR` page.
+> If the Library folder is deleted the addressables will have to be rebuilt
 
 ---
 
@@ -144,3 +145,41 @@ This section will go through the build process step by step.
 ---
 
 ## 🛠 Common Issues/Errors
+<table>
+<tr>
+<th>Errors</th>
+<th>How to Fix</th>
+</tr>
+<tr>
+<td>
+
+**Missing provisioning profile error in Xcode**
+</td>
+<td>
+
+Ensure your Apple Developer account is configured in Xcode. And the app is properly signed.
+
+![image](https://github.com/user-attachments/assets/dde80cec-fc0f-4104-b00b-fcff8003dbde)
+</td>
+</tr>
+<tr>
+<td>
+
+**Undefined symbols for architecture arm64**
+</td>
+<td>
+
+Clean the build folder (`Cmd+Shift+K`) and rebuild. Rebuilding the Unity project may also help (You may need to modify a script to force Unity to re-initialize the scrips). Lastly deleting the library folder and reopening Unity and rebuilding the Unity project should fix it and most other things.
+</td>
+</tr>
+<tr>
+<td>
+
+Vuforia errors in unity console when building addressables.
+</td>
+<td>
+
+Find the Vuforia scripts folder in Packages and edit the assembly definitions folder to exclude "visionOS".
+</td>
+</tr>
+</table>
