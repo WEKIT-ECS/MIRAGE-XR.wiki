@@ -26,7 +26,8 @@ This section will go through the build process step by step.
 
 2. Moving into Unity, in the top left find `File > Build Profiles` and check that you are on the correct platform and have the correct target SDK set. It should look something like this:
 
-![image](https://github.com/user-attachments/assets/a02394ef-d783-4a56-ab61-807c1f132f38)
+![image](https://github.com/user-attachments/assets/74ce160f-6cc5-48cf-9860-223b29c1cb3a)
+
 
 ---
 
@@ -57,17 +58,49 @@ This section will go through the build process step by step.
 
 ### Unity Build
 
+1. After the addressables are built navigate back to the build profiles (`File > Build Profiles`) and click **Build**. Select a directory to build the project to, preferably an empty directory or one that already has a previous build in it.
 
+![Screenshot 2025-07-02 at 07 36 32](https://github.com/user-attachments/assets/bab9124a-fd9d-487f-a17b-1f5bf4ed4afc)
 
+2. If the build was successful it should open the files in a Finder window. Double click the **.xcodeproj** file.
+
+![image](https://github.com/user-attachments/assets/5e68095e-f360-4b96-b651-90c82e4e5c49)
+
+---
 
 ### Xcode build
 
+1. Navigate to the general tab by opening up the **Project Navigator** in the top left and selecting **Unity-VisionOS**:
 
-### Upplaoding to TestFlight
+![image](https://github.com/user-attachments/assets/017a2794-a486-452b-bd85-71a8fdceb8fb)
 
+2. Under the **General** page check that the **version number** is correct and increment it if needed.
+
+![image](https://github.com/user-attachments/assets/3f80fd19-a3a8-4f10-9677-9cec5fab8062)
+
+3. Navigate to the **Signing and capabilities** tab and select **Automatically manage signing**.
+
+![image](https://github.com/user-attachments/assets/c7df8e3b-4f5a-41f9-8547-b5c6aa347743)
+
+4. For **Team** select **WEKIT EXPERIENCE CAPTURING SOLUTIONS LIMITED**
+
+![image](https://github.com/user-attachments/assets/da830843-bb2d-4dab-b952-9443356c82d4)
+
+5. To archive the build got to the top menu bar and select `Product > Archive`. The build should now start.
+
+![image](https://github.com/user-attachments/assets/84b57695-eed7-4d1b-aaaa-2bcac1c435eb)
+
+
+---
+
+### Upploading to TestFlight
+
+
+---
 
 ### Managing TestFlight build
 
 
+---
 
 ## 🛠 Common Issues/Errors
