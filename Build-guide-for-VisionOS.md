@@ -182,4 +182,14 @@ Vuforia errors in unity console when building addressables.
 Find the Vuforia scripts folder in Packages and edit the assembly definitions folder to exclude "visionOS".
 </td>
 </tr>
+<tr>
+<td>
+
+GLTF errors that do not disappear when clearing the console.
+</td>
+<td>
+
+Remove the Andreas Atteneder GLTF package from **Package manager**. Re install it, then update the dependency installed Unity GLTF package. Once it is updated to the latest **Remove** the package. The latest version should be removed and replaced with a unity GLTF 6.0.1.
+</td>
+</tr>
 </table>
