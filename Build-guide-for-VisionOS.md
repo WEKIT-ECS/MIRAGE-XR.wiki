@@ -1,5 +1,17 @@
 # MirageXR – Build & Ship to TestFlight for VisionOS
 
+## Contents
+
+- [📋 Prerequisites](#-prerequisites)
+- [🛠 Build process](#-build-process)
+  - [Before building](#before-building)
+  - [Addressable build](#addressable-build)
+  - [Unity Build](#unity-build)
+  - [Xcode build](#xcode-build)
+  - [Upploading to TestFlight](#upploading-to-testflight)
+  - [Managing TestFlight build](#managing-testflight-build)
+- [🛠 Common Issues/Errors](#-common-issueserrors)
+
 ---
 
 ## 📋 Prerequisites
