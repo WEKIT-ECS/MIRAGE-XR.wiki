@@ -28,17 +28,36 @@ This section will go through the build process step by step.
 
 ![image](https://github.com/user-attachments/assets/a02394ef-d783-4a56-ab61-807c1f132f38)
 
-3. 
-
 ---
-
 
 ### Addressable build
 
+1. To build the addressables on VisionOS navigate to `Window > Asset Management > Addressables > Groups`.
+   It should open a floating window that can be pinned to any collection of windows. 
+
+2. In the addressables groups window click on `Play Mode Script` and ensure it is set to `Use Existing Build (VisionOS)`. Then click `Build > New Build > Default Build Script`
+
+![Screenshot 2025-07-02 at 06 56 50](https://github.com/user-attachments/assets/d48bae0c-dd9b-4ec1-9dfa-960c6643c113)
+
+![image](https://github.com/user-attachments/assets/ddfce8d9-8d84-4756-831f-af6cba7decd0)
+
+
+
+3. If the build is successful you can find a message in the console saying the Addressable content build was a success and the addressables report window should show up with the time since last successful build started. (Should be around 10-12 minutes for an M2 Mac)
+
+![image](https://github.com/user-attachments/assets/94a0443a-1acc-41e9-a748-ca070b0e57f8)
+
+
+> ⚠️ **Note:**  
+> The Addressables build is not required every time there are changes.
+> However if there is no time pressure and as a sanity check it is good to preform.
+> For more info on the asset bundles check `Assets Mapping Table` under the `Compiling MirageXR` page.
 
 ---
 
 ### Unity Build
+
+
 
 
 ### Xcode build
