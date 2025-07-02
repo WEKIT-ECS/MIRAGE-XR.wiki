@@ -24,7 +24,7 @@ This section will go through the build process step by step.
 * MirageXR-conciliator
 > From MirageXR root: `cd Packages/com.wekit-ecs.MirageXR-conciliator `
 
-2. Moving into Unity, in the top left find `File > Build Profiles` and check that you are on the correct platform and have the correct target SDK set. It should look something like this:
+2. Moving into Unity, in the top left find `File > Build Profiles` and check that you are on the correct **platform** and have the correct **target SDK** set. It should look something like this:
 
 ![image](https://github.com/user-attachments/assets/74ce160f-6cc5-48cf-9860-223b29c1cb3a)
 
@@ -36,7 +36,7 @@ This section will go through the build process step by step.
 1. To build the addressables on VisionOS navigate to `Window > Asset Management > Addressables > Groups`.
    It should open a floating window that can be pinned to any collection of windows. 
 
-2. In the addressables groups window click on `Play Mode Script` and ensure it is set to `Use Existing Build (VisionOS)`. Then click `Build > New Build > Default Build Script`
+2. In the **addressables groups** window click on `Play Mode Script` and ensure it is set to `Use Existing Build (VisionOS)`. Then click `Build > New Build > Default Build Script`
 
 ![Screenshot 2025-07-02 at 06 56 50](https://github.com/user-attachments/assets/d48bae0c-dd9b-4ec1-9dfa-960c6643c113)
 
@@ -44,7 +44,7 @@ This section will go through the build process step by step.
 
 
 
-3. If the build is successful you can find a message in the console saying the Addressable content build was a success and the addressables report window should show up with the time since last successful build started. (Should be around 10-12 minutes for an M2 Mac)
+3. If the build is successful you can find a message in the console saying the Addressable content build was a success and the **Addressables Report** window should show up with the time since last successful build started. (Should be around 10-12 minutes for an M2 Mac)
 
 ![image](https://github.com/user-attachments/assets/94a0443a-1acc-41e9-a748-ca070b0e57f8)
 
@@ -90,15 +90,55 @@ This section will go through the build process step by step.
 
 ![image](https://github.com/user-attachments/assets/84b57695-eed7-4d1b-aaaa-2bcac1c435eb)
 
-
 ---
 
 ### Upploading to TestFlight
 
+1. Once the build have completed the **Organizer** window should open showing all the saved archived builds. If it does not open you can find it under `Window > Organizer`.
+
+![image](https://github.com/user-attachments/assets/ed2c2b9f-adb9-478f-9517-d5d4c69a5dd7)
+
+2. In the **Organizer** window select the latest build and press **Distribute App**
+
+![image](https://github.com/user-attachments/assets/3f354cbd-3f4d-45af-804f-eca9c7a71559)
+
+3. A window should pop up, **App Store Connect** should already be selected and you can press distribute. 
+
+![image](https://github.com/user-attachments/assets/da090fb5-b9cd-4b55-84ab-796088ee367a)
+
+4. A progress bar will show up and show when the build has been uploaded successfully.
+
+![image](https://github.com/user-attachments/assets/501e9fab-d3a7-4ca6-bf72-2650da1c4c62)
 
 ---
 
 ### Managing TestFlight build
+
+1. Log into [App Store Connect](https://appstoreconnect.apple.com/) and select Apps. Then select **MirageXR XRDevelop**.
+
+![image](https://github.com/user-attachments/assets/abc678ce-0fc0-4f9f-a3f3-7cbe09f2128b)
+
+2. Select the **TestFlight** page.
+
+![image](https://github.com/user-attachments/assets/bfbf064b-c899-49ec-b979-797e7361a304)
+
+3. Once on the **TestFlight** page find the build by the version number. Initially the build will show up as depicted below.
+
+![image](https://github.com/user-attachments/assets/d8fcba70-61cd-454f-b07f-f11420c01109)
+
+4. After some time (this might be anywhere from 10 seconds to 10 minutes) it should show up like this.
+
+![image](https://github.com/user-attachments/assets/985d40c5-3c86-4bf4-8f74-1292aa84fa55)
+
+5. Click **Manage** and select **None of the algorithms mentioned above** then press **Save**.
+
+![image](https://github.com/user-attachments/assets/7459e190-ad19-4a82-8493-6eb3844b3e61)
+
+6. Click the build number to be able to write a description once done press **Save**.
+
+![image](https://github.com/user-attachments/assets/be69e15e-59db-49b3-b725-cfb49f05210c)
+
+![image](https://github.com/user-attachments/assets/6131798f-9773-416b-8deb-58dc733a97f8)
 
 
 ---
