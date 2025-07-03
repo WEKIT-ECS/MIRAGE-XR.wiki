@@ -216,7 +216,7 @@ The VisisonOS build has no interaction (impossible to press any buttons or inter
 </td>
 <td>
 
-Open **Project settings**, under **XR Plugin MAnagement** make sure the VisionOS settings looks like this:
+Open **Project settings**, under **XR Plugin Management** make sure the VisionOS settings looks like this:
 
 ![image](https://github.com/user-attachments/assets/bdaa717b-c957-43f3-967e-5e3b64097eb6)
 
