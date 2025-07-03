@@ -201,7 +201,12 @@ GLTF errors that do not disappear when clearing the console.
 </td>
 <td>
 
-Remove the Andreas Atteneder GLTF package from **Package manager**. Re-install it, then update the dependency installed Unity GLTF package. Once it is updated to the latest **Remove** the package. The latest version should be removed and replaced with a unity GLTF 6.0.1.
+Remove the **Andreas Atteneder GLTF** package from **Package manager**. Re-install it, then update the dependency installed Unity GLTF package. Once it is updated to the latest **Remove** the package. The latest version should be removed and replaced with a unity GLTF 6.0.1.
+
+To re-install the **Andreas Atteneder GLTF** package, navigate as shown and paste this: `https://github.com/HoloLabInc/glTFast.git#polyspatial-urp-transparent`
+
+![image](https://github.com/user-attachments/assets/fb327d36-c015-4f38-a041-cb201f410222)
+
 </td>
 </tr>
 </table>
