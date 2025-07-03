@@ -209,4 +209,21 @@ To re-install the **Andreas Atteneder GLTF** package, navigate as shown and past
 
 </td>
 </tr>
+<tr>
+<td>
+
+The VisisonOS build has no interaction (impossible to press any buttons or interact with anything).
+</td>
+<td>
+
+Open **Project settings**, under **XR Plugin MAnagement** make sure the VisionOS settings looks like this:
+
+![image](https://github.com/user-attachments/assets/bdaa717b-c957-43f3-967e-5e3b64097eb6)
+
+</td>
+</tr>
 </table>
+
+> ⚠️ **Note:**  
+> If the Unity or the Xcode build fails it can often be fixed by closing unity, deleting the **Library** folder and starting the build process from the top.
+> The **Library** folder is in the MirageXR root and can be deleted from finder or in MirageXR root: `rm -rf Library/`
