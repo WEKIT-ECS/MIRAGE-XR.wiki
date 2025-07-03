@@ -222,6 +222,19 @@ Open **Project settings**, under **XR Plugin Management** make sure the VisionOS
 
 </td>
 </tr>
+<tr>
+<td>
+
+The VisionOS build does not open/crashes on start.
+</td>
+<td>
+
+This is more often than not caused by errors in the code, however if there is a **splash image** set and Show Splash Screen is turned on make sure this is turned of in `Project Settings > Player > Splash Image`.
+
+![image](https://github.com/user-attachments/assets/783c36fa-f0f9-465f-a103-6919e7f4ae83)
+
+</td>
+</tr>
 </table>
 
 > ⚠️ **Note:**  
