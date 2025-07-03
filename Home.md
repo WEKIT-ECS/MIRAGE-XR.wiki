@@ -17,7 +17,7 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 * [Agile Workflow in MirageXR](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/CONTRIBUTING.md) (= CONTRIBUTING.md)
 * [Mandatory Unity project setup](Setting-up-MirageXR)
 * [Compiling MirageXR](Compiling-MirageXR)
-* [Build Guide MirageXR (new)](Build-guide-for-VisionOS)
+* [Build Guide MirageXR (Mac OsX)](Build-guide-for-VisionOS)
 * Unfinished: [Local Build Pipelines (Unity)](Local-Build-Pipelines)
 * [Configuring Corporate Design settings (Brand Manager)](Configuring-Corporate-Design-settings)
 * [CI Pipelines explained](CI-pipelines)
