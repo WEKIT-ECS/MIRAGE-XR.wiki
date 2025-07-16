@@ -5,3 +5,4 @@
 # API documentation
 
 * [Model Library](Server-Model-Library)
+* [WebSocket support](Server-Websocket-Support) for realtime updates in collaborative editing and viewing
