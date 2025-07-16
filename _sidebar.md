@@ -18,6 +18,6 @@
 * [UI button interaction for vision os](UI-button-interaction-for-vision-os)
 
 **Servers**
-* [Server Installation Guide](V-Server-Installation-Guide)
+* [Server Wiki](Server-Wiki)
 
 [Index](pages)
