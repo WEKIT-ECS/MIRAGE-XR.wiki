@@ -26,6 +26,16 @@ Closes [#6](https://github.com/WEKIT-ECS/lxr/issues/6): Retrieve incremental upd
 
 ## Data
 
+### Javascript usage example
+```
+const socket = new WebSocket(`ws://127.0.0.1:8000/ws/activities/63b76319-68ef-4412-9dd4-bb2a13315ee2/`);
+
+socket.onmessage = function(event) {
+    const data = JSON.parse(event.data);
+    console.log(`Activity ${data.activity_id} ${data.action}:`, data.data);
+};
+```
+
 ### Reserved event IDs 
 
 | **ID Range**  | **Category**                  | **Description**                                   |
