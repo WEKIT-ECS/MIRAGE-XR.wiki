@@ -1,6 +1,7 @@
 # Setup Guide
 
 * [Server Setup Guide](V-Server-Guide)
+* [Environment Variables](Server-Environment-Variables)
 
 # API documentation
 
