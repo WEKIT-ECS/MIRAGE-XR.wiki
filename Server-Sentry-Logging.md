@@ -4,7 +4,7 @@ Sentry support has been added to the project, reporting log statements based on 
 > Only the production server (from the master branch) has reporting activated, to avoid running out of quota on Sentry. 
 
 > [!NOTE]  
-> The log level is hard-coded to 'errors only'.
+> The log level is [hard-coded](https://github.com/WEKIT-ECS/lxr/blob/development/cfehome/settings/production.py) to 'errors only'.
 
 The Sentry key is configured as environment variable in the .gitignore'd `.env` file, which is refreshed in the CI pipeline action to be written out into `.env` as part of the deployment step. To change the secret, change the action secret `SENTRY_URL` in github.
 
