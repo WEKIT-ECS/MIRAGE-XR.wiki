@@ -62,4 +62,4 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 
 For those with differing privacy and security needs, the community server may not be the right solution, as it is shared with others. In this case, we recommend setting-up a dedicated infrastructure.
 
-* [Server Guide](V-Server-Guide)
+* [Server Wiki](Server-Wiki)
