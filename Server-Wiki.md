@@ -6,4 +6,5 @@
 
 * [Model Library](Server-Model-Library)
 * [WebSocket support](Server-Websocket-Support) for realtime updates in collaborative editing and viewing
-* [Sentry Logging](Server-Sentry-Logging)
+* [Sentry logging](Server-Sentry-Logging)
+* [Multi-Processor support](Server-Multiprocessor)
