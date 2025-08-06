@@ -20,4 +20,7 @@
 **Servers**
 * [Server Wiki](Server-Wiki)
 
+**Folio**
+* [Folio Wiki](Folio-Wiki)
+
 [Index](pages)
