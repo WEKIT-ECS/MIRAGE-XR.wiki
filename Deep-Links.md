@@ -19,6 +19,18 @@ wekit://avatar?id=67d348b2b0c9c30fd1442a12
 wekit://rpm?id=67d348b2b0c9c30fd1442a12
 ```
 
+# loading activities per deeplink
+
+```
+wekit://load?activity=07aa86d7-6f1e-4b0d-b0a5-fe6fdeb11248
+```
+
+# new activity per deeplink
+
+```
+wekit://new
+```
+
 # Redirects on the web
 
 Not all apps allow for these deep links, so we have set up redirects from our regular web server.
