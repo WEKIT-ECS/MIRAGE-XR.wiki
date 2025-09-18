@@ -19,6 +19,8 @@ wekit://avatar?id=67d348b2b0c9c30fd1442a12
 wekit://rpm?id=67d348b2b0c9c30fd1442a12
 ```
 
+[Here](Avatars) is a list of avatars.
+
 # loading activities per deeplink
 
 ```
