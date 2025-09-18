@@ -1,8 +1,8 @@
 # Virtual Instructors
 
-[Female, pink hair, black clothing](https://repository.wekit-ecs.com/deeplink/?rpm=67d348b2b0c9c30fd1442a12)
+[Female, blonde hair, business attire](https://repository.wekit-ecs.com/deeplink/?rpm=68cc167a2502835277fe7ba8)
 
-[Female, blond, black clothing](https://repository.wekit-ecs.com/deeplink/?rpm=68cc0cce7a525019309acc35)
+[Female, blonde, black clothing](https://repository.wekit-ecs.com/deeplink/?rpm=68cc0cce7a525019309acc35)
 
 [female? red hair?](https://repository.wekit-ecs.com/deeplink/?rpm=67d3478f15151efc82228669)
 
