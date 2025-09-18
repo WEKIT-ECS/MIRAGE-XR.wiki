@@ -1,6 +1,6 @@
 # Virtual Instructors
 
-[Female/pink hair/black clothing](wekit://rpm?id=67d348b2b0c9c30fd1442a12)
+Female/pink hair/black clothing [link](wekit://rpm?id=67d348b2b0c9c30fd1442a12)
 
 [Female, blond, black clothing](wekit://rpm?id=68cc0cce7a525019309acc35)
 
