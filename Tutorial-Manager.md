@@ -4,6 +4,7 @@ The Tutorial Manager (TM for short) is responsible for the following major funct
 2.  Providing context-relevant help for users.
 3.  Showing shorter guides for specific actions. [WIP]
 4.  Prompting the user with sporadic tutorial-like hints. [WIP]
+[Here](TutorialManager-dialogue-system) is more information about how UI components need to be set up to work with the TutorialManager.
 
 # Introduction to Tutorial Systems
 Tutorials are there to guide users through a predefined scenario in order for them to learn or better understand some parts of MirageXR. While different tutorials cover different scenarios, on an abstract level they all follow the same rules. Each tutorial consists of steps, atomic intervals of interaction where the user is asked to perform some action. For each step then, the following occurs:
