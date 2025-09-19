@@ -12,7 +12,7 @@
 * [Tutorial Manager](Tutorial-Manager)
 * [Exception Manager](ExceptionManager)
 * Plan: [Interaction](Interaction)
-* [Repository Manager (Legacy)](Repository-Manager)
+* Legacy: [Repository Manager](Repository-Manager)
 
 **User Interface**
 * [New UI 2.0](UI2)
