@@ -24,7 +24,7 @@ Pay close attention when renaming folders, as some need to have special names fo
 | Scripts | Grid, Logger, Polyspatial Utilities, new mobile UI, and a lot of legacy? |
 | Search | Some Grid functionality here |
 | Services | xAPI, Watson, MQTT, Sketchfab (legacy), openAI (legacy) |
-| StyleCop.Analyzers | |
+| StyleCop.Analyzers | Config for Stylecop, which we use to check formatting etc. in automated PR reports |
 | Tests | Some Tests (legacy?) |
 | Tutorial | Tutorial Manager and components |
 | UnitTests | The unit testing framework and test scripts |
