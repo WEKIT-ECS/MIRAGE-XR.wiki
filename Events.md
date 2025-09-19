@@ -1,3 +1,6 @@
+> [!WARNING]  
+> Documentation from before the rewrite, so this may have changed. Check lib-lee for details.
+
 # EventManager (lib-lee)
 
 At the moment, the `EventManager` class works as a central dispatcher for all events. In the future, we seek to move these events into the relevant Managers themselves (new ActivityManager). 
