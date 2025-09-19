@@ -3,7 +3,7 @@
 * [Setup](Setting-up-MirageXR)
 * [Compiling](Compiling-MirageXR)
 * [Build guide for VisionOS](Build-guide-for-VisionOS)
-* [Files & Folders](Files-and-Folders-Structure)
+* [Files & Folders](Files-and-Folders)
 * [Error logging](Exception-Manager)
 
 
