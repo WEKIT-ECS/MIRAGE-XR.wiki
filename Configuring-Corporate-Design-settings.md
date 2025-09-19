@@ -1,9 +1,9 @@
-MirageXR supports white labelling: The user interface and app presentation can be skinned via config files and mapping tables. This is implemented via the [`BrandManager` class](https://github.com/WEKIT-ECS/lib-lee/blob/master/Runtime/ConfigManagement/BrandManager.cs) in [lib-lee](https://github.com/WEKIT-ECS/lib-lee/). 
+MirageXR supports white labelling: The user interface and app presentation can be skinned via config files and mapping tables. This is implemented via the [`BrandManager`](https://github.com/WEKIT-ECS/lib-lee/blob/master/Runtime/ConfigManagement/BrandManager.cs) class in [lib-lee](https://github.com/WEKIT-ECS/lib-lee/). 
 
 > [!CAUTION]
 > The default configuration for Hololens and for mobile is different for the list of ContentTypes (Hololens includes type 'Drawing'). To reset to default configuration, delete the config.json file, and it will be filed out automatically when run.
 
-The `lib-lee` class `Settings` provides an editor window under the Unity menu `MirageXR/Settings/`, which helps setting the key corporate design elements into a configuration file residing in [`Assets/MirageXR/Config/Resources/MirageXRconfig.json`](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/Assets/MirageXR/Resources/MirageXRConfig.json). This is what the resulting file should look like:
+The `lib-lee` class `Settings` provides an editor window under the Unity menu `MirageXR>lib-lee>Settings`, which helps setting the key corporate design elements into a configuration file residing in [`Assets/MirageXR/Config/Resources/MirageXRconfig.json`](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/Assets/MirageXR/Resources/MirageXRConfig.json). This is what the resulting file should look like:
 
 ```json
 {
