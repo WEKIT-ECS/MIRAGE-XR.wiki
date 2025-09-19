@@ -16,6 +16,7 @@
 * [New UI 2.0](UI2)
 * [New Spatial UI](Spatial-UI-ToolKit)
 * [UI button interaction for vision os](UI-button-interaction-for-vision-os)
+* [Avatars Deep Links](https://github.com/WEKIT-ECS/MIRAGE-XR/wiki/Avatars)
 
 **Servers**
 * [Server Wiki](Server-Wiki)
