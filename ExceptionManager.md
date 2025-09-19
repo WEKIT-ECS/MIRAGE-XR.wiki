@@ -13,3 +13,5 @@ It uses the `Sentry Unity SDK` to notify the online performance monitoring tool 
 ```
 
 The `ExceptionManager` is attached to the `RootView` gameobject and initialised in the `RootView_v2` class.
+
+The `AuthorizationManager` adds user details for logging once the user is logged in.
