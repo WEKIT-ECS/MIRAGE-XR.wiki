@@ -25,10 +25,6 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 * [Generate Changelog](Making-a-new-Changelog.md)
 * [Tools for Code Sanitizing and Maintenance](cmd-gardening)
 
-# Events
-
-* [Events](Events)
-
 # Adapting MirageXR to specific platforms
 
 * [Start Scene](start-scene)
@@ -40,6 +36,7 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 * [Activities](Activity-Manager)
 * [Workplaces](Workplaces)
 * [Triggers](Triggers)
+* [Events](Events)
 
 # Functional logic
 
