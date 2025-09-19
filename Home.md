@@ -18,7 +18,7 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 * [Mandatory Unity project setup](Setting-up-MirageXR)
 * [Compiling MirageXR](Compiling-MirageXR)
 * [Build Guide MirageXR (Mac OsX)](Build-guide-for-VisionOS)
-* [Files & Folders](Files-and-Folders-Structure)
+* [Files & Folders](Files-and-Folders)
 * Unfinished: [Local Build Pipelines (Unity)](Local-Build-Pipelines)
 * [Configuring Corporate Design settings (Brand Manager)](Configuring-Corporate-Design-settings)
 * [CI Pipelines explained](CI-pipelines)
