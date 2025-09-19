@@ -11,6 +11,7 @@
 * [New Activity Manager](Activity-Manager)
 * [Tutorial Manager](Tutorial-Manager)
 * [Exception Manager](ExceptionManager)
+* Plan: [Interaction](https://github.com/WEKIT-ECS/MIRAGE-XR/wiki/Interaction)
 
 **User Interface**
 * [New UI 2.0](UI2)
