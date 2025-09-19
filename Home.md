@@ -41,8 +41,6 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 
 # Functional logic
 
-* [Start Scene](Start-Scene)
-* [Events](Events)
 * [xAPI Manager: Logging user behaviour](Experience-Manager)
 * [Tutorial Manager](Tutorial-Manager)
 * [Tutorial Manager UI](TutorialManager-dialogue-system)
