@@ -42,9 +42,8 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 * [xAPI Manager: Logging user behaviour](Experience-Manager)
 * [Deep Links](Deep-Links)
 
-# Components
+# Functional logic
 
-**Functional logic**
 * [Start Scene](Start-Scene)
 * [Events](Events)
 * [New Activity Manager](Activity-Manager)
