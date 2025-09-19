@@ -39,23 +39,20 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 * [Implementing Augmentations](Augmentations)
 * [Activities](Activity-Manager)
 * [Workplaces](Workplaces)
-* [xAPI Manager: Logging user behaviour](Experience-Manager)
-* [Deep Links](Deep-Links)
+* [Triggers](Triggers)
 
 # Functional logic
 
 * [Start Scene](Start-Scene)
 * [Events](Events)
-* [New Activity Manager](Activity-Manager)
-* [Augmentations](Augmentations)
-* [Triggers](Triggers)
-* [Experience Manager](Experience-Manager)
+* [xAPI Manager: Logging user behaviour](Experience-Manager)
 * [Tutorial Manager](Tutorial-Manager)
 * [Tutorial Manager UI](TutorialManager-dialogue-system)
 * [Exception Manager](ExceptionManager)
 * Plan: [Interaction](Interaction)
 * Legacy: [Repository Manager](Repository-Manager)
 * [Image Target Manager](ImageTargetManager)
+* [Deep Links](Deep-Links)
 
 # UI/Ux
 
