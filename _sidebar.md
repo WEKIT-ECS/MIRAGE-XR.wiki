@@ -8,12 +8,16 @@
 **Functional logic**
 * [Events](Events)
 * [Augmentations](Augmentations)
+* [Triggers](Triggers)
 * [Experience Manager](Experience-Manager)
 * [New Activity Manager](Activity-Manager)
 * [Tutorial Manager](Tutorial-Manager)
 * [Exception Manager](ExceptionManager)
 * Plan: [Interaction](Interaction)
 * Legacy: [Repository Manager](Repository-Manager)
+
+**Data Model**
+* New [Data Model](Data-Model)
 
 **User Interface**
 * [New UI 2.0](UI2)
