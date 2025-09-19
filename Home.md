@@ -27,7 +27,6 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 
 # Adapting MirageXR to specific platforms
 
-* [Start Scene](start-scene)
 * [Platform Manager](Platform-Manager)
 
 # Content Management
@@ -53,6 +52,7 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 
 # UI/Ux
 
+* [Start Scene](start-scene)
 * [Mobile UI ToolKit 2.0](UI2)
 * [Spatial UI Toolkit](Spatial-UI-ToolKit)
 * [Lighting and Shadows](Lighting-and-Shadows)
