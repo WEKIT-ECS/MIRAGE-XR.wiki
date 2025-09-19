@@ -44,8 +44,18 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 
 # Components
 
+**Functional logic**
+* [Start Scene](Start-Scene)
+* [Events](Events)
+* [New Activity Manager](Activity-Manager)
+* [Augmentations](Augmentations)
+* [Triggers](Triggers)
+* [Experience Manager](Experience-Manager)
 * [Tutorial Manager](Tutorial-Manager)
 * [Tutorial Manager UI](TutorialManager-dialogue-system)
+* [Exception Manager](ExceptionManager)
+* Plan: [Interaction](Interaction)
+* Legacy: [Repository Manager](Repository-Manager)
 * [Image Target Manager](ImageTargetManager)
 
 # UI/Ux
