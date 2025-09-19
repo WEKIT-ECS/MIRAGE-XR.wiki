@@ -1,9 +1,12 @@
 # Tutorial Manager [v2.0]
+
 The Tutorial Manager (TM for short) is responsible for the following major functionalities:
+
 1.  Facilitating multi-step tutorials for all supported platforms.
 2.  Providing context-relevant help for users.
 3.  Showing shorter guides for specific actions. [WIP]
 4.  Prompting the user with sporadic tutorial-like hints. [WIP]
+
 [Here](TutorialManager-dialogue-system) is more information about how UI components need to be set up to work with the TutorialManager.
 
 # Introduction to Tutorial Systems
