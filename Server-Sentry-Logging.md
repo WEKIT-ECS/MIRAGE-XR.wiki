@@ -1,4 +1,4 @@
-Sentry support has been added to the project, reporting log statements based on error level set to Sentry online.
+Sentry support has been added to [lxr]((https://github.com/WEKIT-ECS/lxr/) to report log statements to our Sentry.io account, based on the error level that is set.
 
 > [!IMPORTANT]  
 > Only the production server (from the master branch) has reporting activated, to avoid running out of quota on Sentry. 
