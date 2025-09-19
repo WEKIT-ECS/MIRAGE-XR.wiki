@@ -39,7 +39,7 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 * Plan: [Interaction](Interaction)
 * Legacy: [Repository Manager](Repository-Manager)
 
-# Functional logic
+# Other functional logic
 
 * [xAPI Manager: Logging user behaviour](Experience-Manager)
 * [Tutorial Manager](Tutorial-Manager)
