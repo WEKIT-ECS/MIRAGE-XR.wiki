@@ -21,8 +21,9 @@
 * [UI button interaction for vision os](UI-button-interaction-for-vision-os)
 * [Avatars Deep Links](https://github.com/WEKIT-ECS/MIRAGE-XR/wiki/Avatars)
 
-**Authentication**
-* [OIDC](OIDC)
+**Identity Management**
+* [OIDC Authentication](OIDC)
+* [User Settings](User-Settings)
 
 **Servers**
 * [Server Wiki](Server-Wiki)
