@@ -1,7 +1,7 @@
 >![warning]
 > Be careful about the placement of the `asmdef` files, as they determine into which DLL the script is compiled (and whether the DLL needs to be updated and compiled fresh). All scripts in the same folder as the asmdef file or in child folders are grouped together for the compilation. 
 
-Pay close attention when renaming folders, as some need to have special names for Unity to pick up on. We removed the top-level 'Editor' as it is ambiguous and Unity uses this as a special name for UI elements inside the Unity editor. Objects in a 'Resources' folder are loadable by script with a special method, but these assets are also always compiled into the build, no matter whether we use them or not. So, check carefully whether assets actually need to be in such Resources folder when placing them, and sort them into the according Resources sub-folders of folders to have it nice and tidy (e.g. 'Config/Resources').
+Pay close attention when renaming folders, as some need to have special names for Unity to pick up on. We removed the top-level `Editor` as it is ambiguous and Unity uses this as a special name for UI elements inside the Unity editor. Objects in a `Resources` folder are loadable by script with a special method, but these assets are also always compiled into the build, no matter whether we use them or not. So, check carefully whether assets actually need to be in such Resources folder when placing them, and sort them into the according Resources sub-folders of folders to have it nice and tidy (e.g. `Config/Resources`).
 
 | File | Description |
 |----|----|
