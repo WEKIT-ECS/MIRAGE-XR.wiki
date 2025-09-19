@@ -11,6 +11,7 @@
 * [Events](Events)
 * [Augmentations](Augmentations)
 * [Triggers](Triggers)
+* [Start Scene](Start-Scene)
 * [Experience Manager](Experience-Manager)
 * [New Activity Manager](Activity-Manager)
 * [Tutorial Manager](Tutorial-Manager)
