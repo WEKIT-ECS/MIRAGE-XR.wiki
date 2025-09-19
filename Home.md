@@ -36,6 +36,8 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 * [Workplaces](Workplaces)
 * [Triggers](Triggers)
 * [Events](Events)
+* Plan: [Interaction](Interaction)
+* Legacy: [Repository Manager](Repository-Manager)
 
 # Functional logic
 
@@ -45,8 +47,6 @@ Software is only as good as the team that makes it, so we have adopted an agile 
 * [Tutorial Manager](Tutorial-Manager)
 * [Tutorial Manager UI](TutorialManager-dialogue-system)
 * [Exception Manager](ExceptionManager)
-* Plan: [Interaction](Interaction)
-* Legacy: [Repository Manager](Repository-Manager)
 * [Image Target Manager](ImageTargetManager)
 * [Deep Links](Deep-Links)
 
