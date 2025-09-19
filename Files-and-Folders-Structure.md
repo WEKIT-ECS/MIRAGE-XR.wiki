@@ -6,22 +6,28 @@ We paid close attention to renaming folders, as some need to have special names 
 
 | File | Description |
 |----|----|
-| Common |  |
-| Config |  |
-| ContentTypes |  |
-| Controllers |  |
-| DataModel |  |
-| Design |  |
-| GeneralMedia |  |
-| Logo |  |
-| Managers |  |
-| Player |  |
-| Prefabs |  |
-| Resources |  |
-| Scenes |  |
-| Scripts |  |
-| Search |  |
-| Services |  |
-| Tests |  |
-| Tiltbrush |  |
-| Tutorial |  |
+| Automation | This is where build scripts etc. belong |
+| Common | Common images, shaders, models |
+| Config | Home to the design time configuration files (including calibration images and deep links class) |
+| ContentTypes | Each augmentation content type has its own folder here (e.g. 3DModel, Image, VirtualInstructor) |
+| Controllers | Mostly legacy, but some important classes (Login)? |
+| Design | Models, fonts, Materials; Mobile and Spatial UI prefabs; common UI elements |
+| GeneralMedia | Fonts |
+| Logo | App icons, splash screen |
+| Managers | Core functionalities (all attached to Start scene and RootObject |
+| Networking | The XR collaboration functionality with avatar system |
+| Player | Mobile and Spatial business logic scripts; and a lot of legacy |
+| Prefabs | Spatial UI prefabs (some); Unused XR keyboard (prep for Android XR) |
+| ReadyPlayerMe | RPM business logic |
+| Rendering | Universal Rendering Pipeline config and shaders list |
+| Resources | Camera prefabs, Diamond prefab, some legacy? |
+| Scenes | Start resides here (and some others) |
+| Scripts | Grid, Logger, Polyspatial Utilities, new mobile UI, and a lot of legacy? |
+| Search | Some Grid functionality here |
+| Services | xAPI, Watson, MQTT, Sketchfab (legacy), openAI (legacy) |
+| StyleCop.Analyzers | |
+| Tests | Some Tests (legacy?) |
+| Tutorial | Tutorial Manager and components |
+| UnitTests | The unit testing framework and test scripts |
+| Utility.UiKit | More spatial and mobile UI - generic components (buttons, etc.)|
+| View | Some views for mobile/spatial UI? |
