@@ -21,6 +21,7 @@
 
 **Data Model**
 * New [Data Model](Data-Model)
+* [VIs & Avatar Deep Links](Avatars)
 
 **User Interface**
 * [New UI 2.0](UI2)
