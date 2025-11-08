@@ -95,6 +95,10 @@ OPENAI_ORGANIZATION=
 
 ![sentry-authtoken](https://github.com/WEKIT-ECS/MIRAGE-XR/assets/183296/bfffd45a-42ec-4a20-96b0-8b357cb5e41e)
 
+# API keys after release v2.7 (including develop)
+
+All relevant API keys are contained in the private `MirageXR-Conciliator` package. When you clone the project (and have the right access privileges), it will automatically pull the package in to `Packages/com.wekit-ecs.MirageXR-Conciliator`.
+
 # Photon (develop branch)
 
 If you do not have a license key for Photon Fusion and Photon Voice, then remove the four compiler directives `READY_PLAYER_ME`, `XRSHARED_ADDON_AVAILABLE`, `FUSION_WEAVER`, and `FUSION2` from the current/desired build target in `Edit` > `Project Settings` > `Player`.
