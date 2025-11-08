@@ -50,11 +50,11 @@ You can look up, which Unity version the project runs on by checking the [Projec
 
 The API keys need to be set up as follows:
 
-* OLD, IGNORE: SketchFab: The API id and secret need to be stored. To see how to generate these, see [API documentation](https://sketchfab.com/developers). You have to copy over three files you can obtain from the project team into this folder (which is in .gitignore and will not be syndicated!): `/Assets/MirageXR/Common/Resources/Credentials`. The three files are: ```SketchfabClient.asset```, ```SketchfabClient.json```, and ```SketchfabClientWithPassword.asset```. Subsequently, the ```sketchfab data object``` and the ```sketchfab login with password data``` object need to be assigned: ![sketchfab-setup](https://user-images.githubusercontent.com/183296/172896678-f5b5ea91-83c7-40a1-9352-96dd0d68723e.png)
+* Release 2.7: SketchFab: The API id and secret need to be stored. To see how to generate these, see [API documentation](https://sketchfab.com/developers). You have to copy over three files you can obtain from the project team into this folder (which is in .gitignore and will not be syndicated!): `/Assets/MirageXR/Common/Resources/Credentials`. The three files are: ```SketchfabClient.asset```, ```SketchfabClient.json```, and ```SketchfabClientWithPassword.asset```. Subsequently, the ```sketchfab data object``` and the ```sketchfab login with password data``` object need to be assigned: ![sketchfab-setup](https://user-images.githubusercontent.com/183296/172896678-f5b5ea91-83c7-40a1-9352-96dd0d68723e.png)
 
 * OLD, IGNORE?: new Sketchfab: place `SketchfabSettings.asset` into `Assets/Resources/`
 
-* OLD, IGNORE?: IBM Watson: you need to put a non-tracked `ibm-credentials.env` file into the `root` folder to be able to build the natural language processing capabilities for the character models. You will need to add the API secret key credentials for the following IBM Watson services: Tone Analyzer, Assistant, Speech-to-text, Text-to-speech, and the language translator (optional) services. The file is listed below, just replace the %KEY% values with the according API secrets for each service provided by the IBM Watson dashboard.  As with release 2.6 (develop branch from Feb 15 2024 onwards), we have phased out the assistant service and replaced it by openAI chatGPT support.
+* Release 2.7: IBM Watson: you need to put a non-tracked `ibm-credentials.env` file into the `root` folder to be able to build the natural language processing capabilities for the character models. You will need to add the API secret key credentials for the following IBM Watson services: Tone Analyzer, Assistant, Speech-to-text, Text-to-speech, and the language translator (optional) services. The file is listed below, just replace the %KEY% values with the according API secrets for each service provided by the IBM Watson dashboard.  As with release 2.6 (develop branch from Feb 15 2024 onwards), we have phased out the assistant service and replaced it by openAI chatGPT support.
 
 ```bash
 TONE_ANALYZER_APIKEY=%KEY%
@@ -79,7 +79,7 @@ LANGUAGE_TRANSLATOR_URL=https://api.eu-gb.language-translator.watson.cloud.ibm.c
 LANGUAGE_TRANSLATOR_AUTH_TYPE=iam
 ```
 
-* OpenAI: place file `openai.txt` into the folder `Assets/Resources/` folder which contains the following
+* Release 2.7: OpenAI: place file `openai.txt` into the folder `Assets/Resources/` folder which contains the following
 
 ```
 OPENAI_KEY=
@@ -87,11 +87,11 @@ OPENAI_API_KEY=
 OPENAI_ORGANIZATION=
 ```
 
-* Sentry: place the `SentryOptions.asset` into the folder `Assets/Resources/Sentry/` so that the settings are loaded correctly. If you are creating the Sentry configuration by hand, make sure you set a valid DSN and turn off debug logging, so that no in-editor error messages get tracked through to Sentry. Once the file has been added, you can check that its settings were correctly read by opening `Tools>Sentry` - if this shows a DSN, then Sentry is correctly configured:
+* Release 2.7: Sentry: place the `SentryOptions.asset` into the folder `Assets/Resources/Sentry/` so that the settings are loaded correctly. If you are creating the Sentry configuration by hand, make sure you set a valid DSN and turn off debug logging, so that no in-editor error messages get tracked through to Sentry. Once the file has been added, you can check that its settings were correctly read by opening `Tools>Sentry` - if this shows a DSN, then Sentry is correctly configured:
 
 ![sentry-dsn](https://github.com/WEKIT-ECS/MIRAGE-XR/assets/183296/04c866f6-8f52-4bdc-8ccc-871963a791f5)
 
-* Sentry client token: Place the file `SentryCliOptions.asset` into the folder `Assets/Plugins/Sentry/`. It seems that you could potentially do a lot with the auth token, depending on the allowed scopes that were checked when generating it, e.g., changing settings in the workspace or reading the error logs (see also https://github.com/expo/sentry-expo/issues/321#issuecomment-1464335081). We therefore have excluded this file as well via the .gitignore and you will have to place it as `Assets/Plugins/Sentry/SentryCliOptions.asset` manually. Once the file has been added, you can validate that its settings were correctly read by opening `Tools>Sentry` and checking if it shows an Auth token: 
+* Release 2.7: Sentry client token: Place the file `SentryCliOptions.asset` into the folder `Assets/Plugins/Sentry/`. It seems that you could potentially do a lot with the auth token, depending on the allowed scopes that were checked when generating it, e.g., changing settings in the workspace or reading the error logs (see also https://github.com/expo/sentry-expo/issues/321#issuecomment-1464335081). We therefore have excluded this file as well via the .gitignore and you will have to place it as `Assets/Plugins/Sentry/SentryCliOptions.asset` manually. Once the file has been added, you can validate that its settings were correctly read by opening `Tools>Sentry` and checking if it shows an Auth token: 
 
 ![sentry-authtoken](https://github.com/WEKIT-ECS/MIRAGE-XR/assets/183296/bfffd45a-42ec-4a20-96b0-8b357cb5e41e)
 
