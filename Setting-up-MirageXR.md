@@ -43,7 +43,7 @@ git submodule update
 
 You can look up, which Unity version the project runs on by checking the [ProjectSettings.txt (develop)](https://github.com/WEKIT-ECS/MIRAGE-XR/blob/develop/ProjectSettings/ProjectVersion.txt). No other version is acceptable and you need to install exactly this version through UnityHub.
 
-# API keys (master)
+# API keys up to release v2.7
 
 > [!CAUTION]
 > For all APIs to work when compiling, you will require the keys to be set up accordingly. If you have been invited to contribute, you should have received these keys as a set of files, or should have been granted access to MirageXR-conciliator. 
