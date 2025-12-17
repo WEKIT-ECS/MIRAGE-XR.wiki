@@ -1,4 +1,7 @@
-Photon Voice and Photon Fusion are set up as part of the private repository [MirageXR-Conciliator](https://github.com/WEKIT-ECS/MirageXR-conciliator). Any updates to these two unity packages have to be done there, which typically overwrites the configuration assets, requiring re-configuration. 
+> [!IMPORTANT]  
+> Photon Voice and Photon Fusion are already set up as part of the private repository [MirageXR-Conciliator](https://github.com/WEKIT-ECS/MirageXR-conciliator), so configuration is not normally required -- only when there are package updates, as part of updating, configuration files are overwritten and they need to be reconfigured. 
+
+Any updates to the Photon packages Fusion and Voice will have to be done via the private Conciliator repo. When updating, typically the configuration assets are overwriten, requiring re-configuration. 
 
 The best way to update Fusion is:
 
