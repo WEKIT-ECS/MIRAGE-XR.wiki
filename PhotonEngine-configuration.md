@@ -34,6 +34,8 @@ Set AppIdFusion and AppIdVoice to the API keys from the dashboard (use the live 
 
 # Errors that can be ignored
 
-Because the Photon packages are moved to the Conciliator package (and thus not part of the Assets/ directory), an editor runtime routine will throw errors that can be ignored (in builds, settings are written out into an Application.DataPath, which in editor is `Assets/`, so it does not seem to affect builds). Would be nice if the Photon packages would fix this at some point.
+Because the Photon packages are moved to the Conciliator package in `Packages/com.wekit-ecs.MirageXR-Conciliator/` (and thus not at their original location in the `Assets/` folder), a Photon editor runtime routine throws an errors that can safely be ignored (it is trying to write the settings file). The routine writes the settings out to an Application.DataPath location, which in editor is `Assets/`, but in on other targets is somewhere in a more accessible path, so far it does not seem to affect builds. 
+
+Would be nice if the Photon packages would fix this at some point.
 
 <img width="818" height="80" alt="image" src="https://github.com/user-attachments/assets/3d943ff2-bc63-4d09-8b2c-8c943ec97432" />
