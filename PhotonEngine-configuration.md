@@ -9,6 +9,11 @@ The best way to update Fusion is:
 * import the package (this will likely overwrite some additional libraries in the conciliator in the PhotonLibs folder - Websocket and NetStandard2.0)
 * move all files under Photon/Fusion down to Packages/com.wekit-ecs.MirageXR-Conciliator/Fusion
 
+The last package update for Photon Voice was straightforward:
+* import the package, and it updates all files
+* patch `Photon/PhotonVoice/PhotonVoiceLibs/VisionOS/device/Libopus_egpv` and select `CPU` > `ARM64` under `Platform settings`
+* patch `Photon/PhotonVoice/PhotonVoiceLibs/VisionOS/simulator/Libopus_egpv` and select `CPU` > `X64` under `Platform settings`
+
 The assets to configure are two, network project config (build / runtime config) and photon app settings (API keys).
 Additionally, it might require to update the API keys in [PhotonServerSettings.asset](https://github.com/WEKIT-ECS/MirageXR-conciliator/blob/develop/Photon/PhotonUnityNetworking/Resources/PhotonServerSettings.asset)
 
