@@ -31,3 +31,9 @@ Check if the settings are still the same:
 [PhotonAppSettings.asset](https://github.com/WEKIT-ECS/MirageXR-conciliator/blob/develop/Photon/Fusion/Resources/PhotonAppSettings.asset)
 
 Set AppIdFusion and AppIdVoice to the API keys from the dashboard (use the live keys, not the develop keys for builds)
+
+# Errors that can be ignored
+
+Because the Photon packages are moved to the Conciliator package (and thus not part of the Assets/ directory), an editor runtime routine will throw errors that can be ignored (in builds, settings are written out into an Application.DataPath, which in editor is `Assets/`, so it does not seem to affect builds). Would be nice if the Photon packages would fix this at some point.
+
+<img width="818" height="80" alt="image" src="https://github.com/user-attachments/assets/3d943ff2-bc63-4d09-8b2c-8c943ec97432" />
