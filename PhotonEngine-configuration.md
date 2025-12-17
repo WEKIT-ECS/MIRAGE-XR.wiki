@@ -1,6 +1,11 @@
-Photon Voice and Photon Fusion are set up as part of the private repository [MirageXR-Conciliator](https://github.com/WEKIT-ECS/MirageXR-conciliator). Any updates to these two unity packages have to be done there, which typically overwrites the configuration assets, requiring re-configuration.
+Photon Voice and Photon Fusion are set up as part of the private repository [MirageXR-Conciliator](https://github.com/WEKIT-ECS/MirageXR-conciliator). Any updates to these two unity packages have to be done there, which typically overwrites the configuration assets, requiring re-configuration. 
 
-The assets to configure are:
+The best way to do this is to:
+* delete the old library, clearing out the `Packages/com.wekit-ecs.MirageXR-Conciliator/Fusion` folder
+* import the package (this will likely overwrite some additional libraries in the conciliator in the photon voice folder)
+* move all files under Photon/Fusion down to Packages/com.wekit-ecs.MirageXR-Conciliator/Fusion
+
+The assets to configure are two, network project config (build / runtime config) and photon app settings (API keys).
 
 # Network Project Configuration
 
