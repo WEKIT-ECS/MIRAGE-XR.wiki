@@ -20,10 +20,10 @@ After MirageXR has been configured (see [Setup](Setting-up-MirageXR), different 
 
 There are asset mapping tables to be set up which allow for reducing resource load in the application. To set up this required mapping table for prefab assets (using the addressable methods), Unity will need developers to configure ("build") a mapping table for where to load asset prefabs from.
 
-For this, a UnityEditor window is available via `MirageXR>Assets>Build AssetBundles`, which will initiate building the AssetBundles for iOS, Android, and Hololens (WSAPlayer build target). In some cases, it may require opening the native `Window>Asset Management>Adressables>Groups` to create a `Build>New Build`.
+For this, a UnityEditor window is available via `MirageXR>Assets>Build AssetBundles`, which will initiate building the AssetBundles for iOS, Android, and VisionOS. In some cases, it may require opening the native `Window>Asset Management>Adressables>Groups` to create a `Build>New Build`.
 
 > [!IMPORTANT]  
-> Vuforia is missing the exclude build target for visionOS and for iOS, we are only using it on `WSA`. This has to be manually patched before building / building assets in the Unity package cache at `Library/PackageCache/com.ptc.vuforia.engine@b724a8714d15/Vuforia/Scripts/VuforiaScripts.asmdef`:
+> Might not be needed anymore: Vuforia is missing the exclude build target for visionOS and for iOS, we are only using it on `WSA`. This has to be manually patched before building / building assets in the Unity package cache at `Library/PackageCache/com.ptc.vuforia.engine@b724a8714d15/Vuforia/Scripts/VuforiaScripts.asmdef`:
 
 ```
     "excludePlatforms": [
@@ -58,7 +58,7 @@ There are other settings that might be relevant in URP, though this has not had 
 
 # Build
 
-Switch the build target to either `iOS`, `Android`, or `Universal Windows` (target: Hololens) and `File>Build Settings>Build`. Sometimes, the files of previous builds will need to be removed to force Unity to compile everything fresh, and not use cached versions of earlier builds.
+Switch the build target to either `iOS`, `Android`, or `VisionOS` and `File>Build Settings>Build`. Sometimes, the files of previous builds will need to be removed to force Unity to compile everything fresh, and not use cached versions of earlier builds.
 
 # Future Outlook: Local Build Pipelines
 
@@ -70,3 +70,9 @@ We are working on local build pipelines, available via the menu `MirageXR/Build/
 # GitHub Actions
 
 We have set up various [CI pipelines](CI-pipelines) in this GitHub project that assist in building preview versions online and announcing them to the slack channel #preview-releases in the MirageXR community. These have ups and downs, but include also executing the set of unit tests. The actions are available [here](https://github.com/WEKIT-ECS/MIRAGE-XR/actions).
+
+# Trouble Shooting
+
+Every once in a while, underlying packages require updates. Be careful with this, as there are a lot of dependencies:
+ 
+* [PhotonEngine updates](https://github.com/WEKIT-ECS/MIRAGE-XR/wiki/PhotonEngine-configuration)
