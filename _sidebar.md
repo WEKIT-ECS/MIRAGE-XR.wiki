@@ -35,6 +35,7 @@
 
 **Servers**
 * [Server Wiki](Server-Wiki)
+* [Avatars](lxr:-Avatars)
 
 **Folio**
 * [Folio Wiki](Folio-Wiki)
