@@ -22,6 +22,7 @@
 **Data Model**
 * New [Data Model](Data-Model)
 * [VIs & Avatar Deep Links](Avatars)
+* [Avatars](Avatars-on-lxr)
 
 **User Interface**
 * [New UI 2.0](UI2)
@@ -35,8 +36,6 @@
 
 **Servers**
 * [Server Wiki](Server-Wiki)
-* [Avatars](Avatars-on-lxr)
-* [Avatars (list)](Avatars)
 
 **Folio**
 * [Folio Wiki](Folio-Wiki)
