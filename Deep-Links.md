@@ -41,6 +41,7 @@ This one loads an activity (make sure you have a valid ID, otherwise it gets stu
 ```
 https://repository.wekit-ecs.com/deeplink/?activity=07aa86d7-6f1e-4b0d-b0a5-fe6fdeb11248
 https://repository.wekit-ecs.com/deeplink/?activity=c1a17e59-6b43-4f01-9bcf-13df0b2a6a2e
+https://repository.wekit-ecs.com/deeplink/?activity=79108c4a-fe42-432d-94cb-06c5a3e9c41b
 ```
 
 These load rpm avatars:
