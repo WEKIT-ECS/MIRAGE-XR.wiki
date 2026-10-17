@@ -1,22 +1,11 @@
-For configuring ReadyPlayerMe avatars, there are two deeplinks available. The first one configures the user avatar:
+A deep link is available to configure the user avatar:
 ```
 wekit://avatar?id=abcd
 ```
 
-whereas the second one configures additional avatars for the Virtual Instructor augmentation.
-
+Hereby, `id` should be the GUID on the lxr server. For example,
 ```
-wekit://rpm?id=abcd
-```
-
-In both cases, `id` should be the ReadyPlayerMe id expressed in the permalink. For example,
-```
-https://models.readyplayer.me/67d348b2b0c9c30fd1442a12.glb
-```
-gets translated to:
-```
-wekit://avatar?id=67d348b2b0c9c30fd1442a12
-wekit://rpm?id=67d348b2b0c9c30fd1442a12
+wekit://avatar?id=fridolin
 ```
 
 [Here](Avatars) is a list of avatars.
@@ -44,16 +33,12 @@ https://repository.wekit-ecs.com/deeplink/?activity=c1a17e59-6b43-4f01-9bcf-13df
 https://repository.wekit-ecs.com/deeplink/?activity=79108c4a-fe42-432d-94cb-06c5a3e9c41b
 ```
 
-These load rpm avatars:
-```
-https://repository.wekit-ecs.com/deeplink/?rpm=67d348b2b0c9c30fd1442a12
-https://repository.wekit-ecs.com/deeplink/?rpm=67d3478f15151efc82228669
-https://repository.wekit-ecs.com/deeplink/?rpm=670645c0c8bf0b5a9f60d204
-```
-
 This one configures the personal avatar:
 ```
-https://repository.wekit-ecs.com/deeplink/?avatar=670645c0c8bf0b5a9f60d204
+https://repository.wekit-ecs.com/deeplink/?avatar=fridolin
+https://repository.wekit-ecs.com/deeplink/?avatar=benedikt
+https://repository.wekit-ecs.com/deeplink/?avatar=mikhail
+
 ```
 
 This one should work, but seems broken somehow: 
