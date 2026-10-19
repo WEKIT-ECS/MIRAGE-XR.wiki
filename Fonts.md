@@ -2,15 +2,15 @@
 
 Depending on operating system, different fonts come to use, see table below.
 
-| Font Group | Location | Planned Action |
+| Font Group | Location | Comment |
 | :--- | :--- | :--- |
-| **Apple Font TTFs** | `SFProDisplay/*.ttf` & `SFProText-Regular.ttf` | Move to `Assets/MirageXR/Design/Fonts/SFPro/Editor/` (strict Editor-only folder so Unity and PolySpatial NEVER bundle them). Set `includeFontData: 0`. |
-| **MRTK & Legacy Icon Fonts** | `Assets/CSE.MRTK.Toolkit/Common/Fonts/` & `Assets/MirageXR/GeneralMedia/Fonts/Fonts/` | **Leave untouched in their current locations.** |
-| **LiberationSans** | `Assets/TextMesh Pro/Fonts/` | Move to `Assets/MirageXR/Design/Fonts/LiberationSans/` with its `.meta` files. |
-| **Roboto** | `Assets/MirageXR/Design/Fonts/Roboto/` | Keep in place as open-source fallback. |
-| **New Dynamic Font Asset** | `Assets/MirageXR/Design/Fonts/TextMeshPro/SystemFont_OS_Dynamic_SDF.asset` | Create dynamic OS font asset with fallback chain `[.AppleSystemUIFont, SF Pro, Roboto, Helvetica Neue, Arial]`. |
+| **Apple Font TTFs** | `SFProDisplay/*.ttf` & `SFProText-Regular.ttf` | `includeFontData: 0` |
+| **MRTK & Legacy Icon Fonts** | `Assets/CSE.MRTK.Toolkit/Common/Fonts/` & `Assets/MirageXR/GeneralMedia/Fonts/Fonts/` | Untouched legacy |
+| **LiberationSans** | `Assets/TextMesh Pro/Fonts/` |  |
+| **Roboto** | `Assets/MirageXR/Design/Fonts/Roboto/` | open-source fallback |
+| **New Dynamic Font Asset** | `Assets/MirageXR/Design/Fonts/TextMeshPro/SystemFont_OS_Dynamic_SDF.asset` | Dynamic OS font asset with fallback chain `[.AppleSystemUIFont, SF Pro, Roboto, Helvetica Neue, Arial]`. |
 | **TMP Settings** | `Assets/TextMesh Pro/Resources/TMP Settings.asset` | Assign `SystemFont_OS_Dynamic_SDF` as Default Font Asset and configure global fallbacks. |
-| **Prefabs & Scenes** | Mobile & Spatial prefabs referencing old static SFPro SDFs | Update references to use `SystemFont_OS_Dynamic_SDF`. |
+| **Prefabs & Scenes** | Any Mobile & Spatial prefabs referencing old static font SDFs | Update references to use `SystemFont_OS_Dynamic_SDF`. |
 
 These are referenced in one dynamic system font asset:
 
