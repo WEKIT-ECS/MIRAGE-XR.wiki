@@ -226,9 +226,6 @@ We audited all repositories across `WEKIT-ECS` (`lxr`, `MIRAGE-XR`, `lib-lee`, a
 
 ---
 
-## Ready to Proceed?
+Decision Points:
 
-Please confirm:
-1. Would you like me to proceed with this **3-phase plan** (starting with **Phase 1: LXR `/ws/realtime/` + immediate retirement of `/ws/llm/`, `/ws/stt/`, `/ws/tts/`**)?
-2. Should I open a **separate branch/PR per repo** and **pause after each phase** for review/testing, or execute through all 3 phases continuously?
-3. For Phase 3 on open-speaker XR headsets without headphones, are you happy with supporting both `HandsFreeFullDuplex` (OS AEC / headphones) and an `EchoProtectedBargeIn` toggle?
+For Phase 3 on open-speaker XR headsets without headphones, are you happy with supporting both `HandsFreeFullDuplex` (OS AEC / headphones) and an `EchoProtectedBargeIn` toggle?
