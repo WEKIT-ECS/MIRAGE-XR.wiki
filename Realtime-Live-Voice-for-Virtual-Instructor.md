@@ -1,4 +1,4 @@
-# Full-Duplex Realtime Voice (STT + LLM + TTS) with Barge-In — End-to-End Plan
+# Full-Duplex Realtime Voice (STT + LLM + TTS) with Barge-In
 
 ## 1. Architectural Overview
 
